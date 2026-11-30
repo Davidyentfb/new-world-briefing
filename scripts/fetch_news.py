@@ -51,6 +51,35 @@ SYMBOLS = [
 
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
+IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+MRSS = {"m": "http://search.yahoo.com/mrss/", "a": "http://www.w3.org/2005/Atom"}
+
+
+def find_image(node):
+    """Best-effort image URL for a feed item; '' when none. Never raises."""
+    try:
+        for tag in ("m:content", "m:thumbnail"):
+            for el in node.findall(tag, MRSS):
+                url = (el.get("url") or "").strip()
+                medium = (el.get("medium") or "").lower()
+                etype = (el.get("type") or "").lower()
+                if url and (medium in ("", "image") or etype.startswith("image")):
+                    return url
+        for el in node.findall("enclosure"):
+            if (el.get("type") or "").lower().startswith("image") and el.get("url"):
+                return el.get("url").strip()
+        for el in node.findall("a:link", MRSS):
+            if el.get("rel") == "enclosure" and (el.get("type") or "").lower().startswith("image") and el.get("href"):
+                return el.get("href").strip()
+        for tag in ("description", "summary", "content", "a:summary", "a:content"):
+            el = node.find(tag, MRSS)
+            if el is not None and el.text:
+                m = IMG_RE.search(el.text)
+                if m:
+                    return m.group(1).strip()
+    except Exception:
+        pass
+    return ""
 
 
 def clean(text, limit=280):
@@ -110,6 +139,7 @@ def parse_feed(xml_bytes, source, category, per_feed=8):
                 "title": title,
                 "link": link,
                 "summary": summary,
+                "image": find_image(node),
                 "source": source,
                 "category": category,
                 "published": ts.isoformat() if ts else None,
@@ -140,6 +170,7 @@ def fetch_news():
                     "title": clean(row.get("headline", ""), 200),
                     "link": row.get("url", ""),
                     "summary": clean(row.get("summary", "")),
+                    "image": (row.get("image") or "").strip(),
                     "source": "Finnhub · " + (row.get("source") or "Wire"),
                     "category": "Markets & Money",
                     "published": datetime.fromtimestamp(ts, timezone.utc).isoformat() if ts else None,

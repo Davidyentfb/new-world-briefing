@@ -3,197 +3,239 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>New World Briefing — Read It Early. Say It Plainly.</title>
-<meta name="description" content="New World Briefing: live world news, markets, and AI coverage from the briefing house that reads it early and says it plainly. Live rooms 10:00 p.m.–2:00 a.m. ET on Clubhouse.">
+<title>New World Briefing — The World, Read Early</title>
+<meta name="description" content="New World Briefing: live world news, markets, and AI & tech — read early and said plainly. No spin. No noise.">
 <link rel="icon" href="assets/nwb-logo.png">
 <style>
   :root{
-    --bg:#0a0a10; --panel:#12121c; --panel2:#171726; --line:#26263a;
-    --gold:#d4af37; --pink:#ff4d8d; --cyan:#3fd2f2;
-    --text:#f2f0e9; --muted:#a7a5b8; --green:#3ddc84; --red:#ff5c5c;
+    --cream:#f7f1e3; --ink:#141414; --gold:#b8912a; --gold2:#d4af37;
+    --muted:#6b6557; --line:#d8d0bd; --up:#1a7f37; --down:#b02a2a;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5}
   a{color:inherit;text-decoration:none}
+  a:hover{text-decoration:underline}
   .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-  /* Header */
-  header{border-bottom:2px solid var(--gold);background:linear-gradient(180deg,#10101c,#0a0a10);position:sticky;top:0;z-index:10}
-  .head-in{display:flex;align-items:center;gap:16px;padding:14px 0}
-  .head-in img{width:56px;height:56px;border-radius:10px;border:1px solid var(--line)}
-  .brand h1{font-size:1.35rem;letter-spacing:.14em;font-weight:900}
-  .brand h1 span{color:var(--gold)}
-  .brand p{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.68rem;letter-spacing:.22em;color:var(--pink);text-transform:uppercase}
-  nav{margin-left:auto;display:flex;gap:22px;font-family:ui-monospace,Menlo,monospace;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}
-  nav a{color:var(--muted)} nav a:hover{color:var(--gold)}
-  @media(max-width:760px){nav{display:none}}
+  /* Top nav */
+  .topnav{display:flex;align-items:center;gap:22px;padding:16px 0 0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+  .topnav nav{display:flex;gap:22px;flex-wrap:wrap}
+  .topnav nav a{color:var(--ink)}
+  .topnav nav a:hover{color:var(--gold);text-decoration:none}
+  .subscribe{margin-left:auto;border:1px solid var(--ink);border-radius:6px;padding:7px 16px;font-family:ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+  .subscribe:hover{background:var(--ink);color:var(--cream);text-decoration:none}
+  @media(max-width:760px){.topnav nav{display:none}}
+  /* Masthead */
+  .masthead{text-align:center;padding:18px 0 0}
+  .masthead h1{font-size:clamp(2rem,6vw,3.7rem);font-weight:700;letter-spacing:.05em;line-height:1.05}
+  .dateline{font-family:ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;padding:12px 0 14px}
+  .dateline .sep{color:var(--gold);padding:0 6px}
   /* Ticker */
-  .ticker{background:#0e0e18;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
-  .ticker-in{display:inline-block;padding:9px 0;animation:scroll 60s linear infinite}
-  .ticker:hover .ticker-in{animation-play-state:paused}
-  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-  .tick{display:inline-block;margin:0 22px;font-family:ui-monospace,Menlo,monospace;font-size:.8rem}
-  .tick b{color:var(--text)} .tick .p{color:var(--muted)}
-  .up{color:var(--green)} .down{color:var(--red)}
-  /* Hero */
-  .hero{padding:56px 0 34px;text-align:center;border-bottom:1px solid var(--line)}
-  .hero .kick{font-family:ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.3em;color:var(--pink);text-transform:uppercase}
-  .hero h2{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:900;line-height:1.12;margin:14px auto 12px;max-width:820px}
-  .hero h2 em{font-style:normal;color:var(--gold)}
-  .hero p{color:var(--muted);max-width:680px;margin:0 auto 22px}
-  .room-pill{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;border-radius:999px;font-family:ui-monospace,Menlo,monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}
-  .dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .ticker{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+  .ticker-in{display:flex;overflow-x:auto;white-space:nowrap;padding:8px 0;font-family:ui-monospace,Menlo,monospace;font-size:.74rem}
+  .ticker .lbl{font-weight:700;letter-spacing:.1em;padding-right:14px}
+  .tick{padding:0 14px}
+  .tick b{font-weight:700}
+  .up{color:var(--up)} .down{color:var(--down)}
+  /* Lead + rail */
+  .front{display:grid;grid-template-columns:2fr 1fr;gap:36px;padding:26px 0 8px}
+  @media(max-width:900px){.front{grid-template-columns:1fr}}
+  .lead img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;background:#e9e1cd}
+  .lead h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.12;font-weight:700;margin-top:16px}
+  .lead h2 .accent{color:var(--gold);font-style:italic}
+  .lead .dek{font-size:1.06rem;color:#333;margin-top:12px;max-width:640px}
+  .byline{font-family:ui-monospace,Menlo,monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+  .byline .rep{color:var(--gold);font-weight:700}
+  .rail{border-left:1px solid var(--line);padding-left:28px}
+  @media(max-width:900px){.rail{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
+  .rail h3{font-family:ui-monospace,Menlo,monospace;font-size:.85rem;letter-spacing:.22em;border-bottom:2px solid var(--ink);padding-bottom:8px}
+  .rail-item{padding:15px 0;border-bottom:1px solid var(--line)}
+  .rail-item .cat{font-family:ui-monospace,Menlo,monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
+  .rail-item .cat .t{color:var(--muted)}
+  .rail-item h4{font-size:1.14rem;line-height:1.25;margin-top:5px;font-weight:700}
+  .seeall{display:inline-block;margin-top:14px;font-family:ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
   /* Boards */
-  .stamp{font-family:ui-monospace,Menlo,monospace;font-size:.72rem;color:var(--muted);letter-spacing:.1em;padding:22px 0 0}
-  .stamp b{color:var(--cyan)}
-  section.board{padding:26px 0 8px}
-  .board-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--cyan);padding-bottom:8px;margin-bottom:18px}
-  .board-head h3{font-size:1.25rem;letter-spacing:.1em;text-transform:uppercase;font-weight:900}
-  .board-head .fig{font-family:ui-monospace,Menlo,monospace;font-size:.68rem;color:var(--pink);letter-spacing:.2em}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  section.board{padding:32px 0 6px}
+  .board-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px}
+  .board-head h3{font-size:1.35rem;letter-spacing:.1em;text-transform:uppercase}
+  .board-head .fig{font-family:ui-monospace,Menlo,monospace;font-size:.64rem;letter-spacing:.2em;color:var(--gold)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
   @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:580px){.grid{grid-template-columns:1fr}}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:9px;transition:border-color .15s,transform .15s}
-  .card:hover{border-color:var(--gold);transform:translateY(-2px)}
-  .card .meta{display:flex;justify-content:space-between;font-family:ui-monospace,Menlo,monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
-  .card .src{color:var(--gold)} .card .when{color:var(--muted)}
-  .card h4{font-size:1.02rem;line-height:1.35;font-weight:700}
-  .card p{font-size:.86rem;color:var(--muted);flex:1}
-  .card .tag{align-self:flex-start;font-family:ui-monospace,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;color:var(--cyan);border:1px solid var(--cyan);border-radius:4px;padding:2px 7px}
-  .empty{color:var(--muted);font-family:ui-monospace,Menlo,monospace;font-size:.8rem;padding:10px 0 26px}
+  @media(max-width:600px){.grid{grid-template-columns:1fr}}
+  .card{border-top:1px solid var(--ink);padding-top:10px}
+  .card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#e9e1cd;margin-bottom:10px}
+  .card .cat{font-family:ui-monospace,Menlo,monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .card h4{font-size:1.06rem;line-height:1.3;margin-top:5px;font-weight:700}
+  .card p{font-size:.9rem;color:#444;margin-top:6px}
+  .card .meta{font-family:ui-monospace,Menlo,monospace;font-size:.64rem;letter-spacing:.1em;color:var(--muted);margin-top:8px;text-transform:uppercase}
   /* The Room */
-  .room{background:var(--panel2);border-top:2px solid var(--gold);margin-top:44px;padding:48px 0}
-  .room h3{font-size:1.5rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
-  .room .sub{color:var(--muted);max-width:720px;margin:10px 0 26px}
-  .segs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  @media(max-width:900px){.segs{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:520px){.segs{grid-template-columns:1fr}}
-  .seg{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
-  .seg .fig{font-family:ui-monospace,Menlo,monospace;font-size:.66rem;color:var(--pink);letter-spacing:.2em}
-  .seg h4{margin:6px 0 8px;font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
-  .seg p{font-size:.85rem;color:var(--muted)}
-  .standard{margin-top:26px;border:1px dashed var(--gold);border-radius:14px;padding:18px;font-size:.9rem;color:var(--muted)}
-  .standard b{color:var(--gold)}
-  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.8rem}
-  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .room{background:#111;color:var(--cream);margin-top:38px}
+  .room .wrap{padding:36px 20px}
+  .room h3{font-size:1.4rem;letter-spacing:.12em;text-transform:uppercase}
+  .room h3 span{color:var(--gold2);font-style:italic}
+  .room .when{font-family:ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#cfc7ae;margin-top:8px}
+  .room-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+  @media(max-width:900px){.room-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.room-grid{grid-template-columns:1fr}}
+  .seg{border-top:2px solid var(--gold2);padding-top:10px}
+  .seg h4{font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+  .seg p{font-size:.9rem;color:#ddd5bf;margin-top:6px}
+  .standard{margin-top:24px;border-top:1px solid #3a362b;padding-top:16px;font-size:.96rem;color:#efe8d4;max-width:820px}
+  .standard b{color:#fff}
+  footer{padding:22px 0 40px;color:var(--muted);font-size:.82rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+  .loading{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--muted);padding:20px 0}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap head-in">
-    <img src="assets/nwb-logo.png" alt="New World Briefing mark">
-    <div class="brand">
-      <h1>NEW WORLD <span>BRIEFING</span></h1>
-      <p>Read it early · Say it plainly</p>
-    </div>
-    <nav>
-      <a href="#top-news">Top News</a>
-      <a href="#markets">Markets</a>
-      <a href="#ai-tech">AI &amp; Tech</a>
-      <a href="#the-room">The Room</a>
-    </nav>
+<div class="wrap topnav">
+  <nav>
+    <a href="#board-top">Top News</a>
+    <a href="#board-markets">Markets &amp; Money</a>
+    <a href="#board-tech">AI &amp; Tech</a>
+    <a href="#the-room">The Room</a>
+  </nav>
+  <a class="subscribe" href="mailto:services@djbey.com?subject=New%20World%20Briefing%20—%20Subscribe">Subscribe</a>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <h1>NEW WORLD BRIEFING</h1>
+    <div class="dateline" id="dateline">—</div>
   </div>
 </header>
 
-<div class="ticker" aria-label="Market ticker"><div class="ticker-in" id="ticker">Loading markets…</div></div>
+<div class="ticker"><div class="wrap ticker-in" id="ticker"><span class="lbl">MARKETS</span><span class="tick">Loading…</span></div></div>
 
-<div class="hero">
-  <div class="wrap">
-    <div class="kick">The briefing house · Live nightly</div>
-    <h2>The world is being restructured in real time. <em>We read it early.</em></h2>
-    <p>Artificial intelligence, geopolitics, money, and power are all moving at once. New World Briefing exists to read it early and say it plainly — no spin, no noise. The board below refreshes every 30 minutes from the wires of the top companies in news.</p>
-    <span class="room-pill"><span class="dot"></span> Live on Clubhouse · 10:00 p.m.–2:00 a.m. ET</span>
+<main class="wrap">
+  <div class="front">
+    <article class="lead" id="lead"><div class="loading">Loading the lead story…</div></article>
+    <aside class="rail">
+      <h3>TOP STORIES</h3>
+      <div id="rail"><div class="loading">Loading…</div></div>
+      <a class="seeall" href="#board-top">See all →</a>
+    </aside>
   </div>
-</div>
 
-<div class="wrap">
-  <div class="stamp" id="stamp">Loading the live board…</div>
-  <div id="boards"></div>
-</div>
+  <section class="board" id="board-top">
+    <div class="board-head"><h3>Top News</h3><span class="fig">WIRE / WORLD</span></div>
+    <div class="grid" id="grid-top"></div>
+  </section>
+
+  <section class="board" id="board-markets">
+    <div class="board-head"><h3>Markets &amp; Money</h3><span class="fig">WIRE / MONEY</span></div>
+    <div class="grid" id="grid-markets"></div>
+  </section>
+
+  <section class="board" id="board-tech">
+    <div class="board-head"><h3>AI &amp; Tech</h3><span class="fig">WIRE / TECHNOLOGY</span></div>
+    <div class="grid" id="grid-tech"></div>
+  </section>
+</main>
 
 <section class="room" id="the-room">
   <div class="wrap">
-    <h3>The Room</h3>
-    <p class="sub">Four hours a night, four movements. The room runs on a clock and on a standard: every claim labelled, every source named, every number checked before it is spoken.</p>
-    <div class="segs">
-      <div class="seg"><div class="fig">SEG 01</div><h4>Stocks</h4><p>The market read: indices, the names that moved, and what the money is actually saying.</p></div>
-      <div class="seg"><div class="fig">SEG 02</div><h4>AI News</h4><p>Models, labs, and the stack — what shipped, what it costs, and who owns it.</p></div>
-      <div class="seg"><div class="fig">SEG 03</div><h4>The Main Topic</h4><p>One story, taken apart properly. The floor speaks; the room decides.</p></div>
-      <div class="seg"><div class="fig">SEG 04</div><h4>The News Board</h4><p>The day's wires, read plain: what happened, what it means, what to watch next.</p></div>
+    <h3>The <span>Room</span></h3>
+    <div class="when">New World Briefing · Clubhouse · 10:00 p.m. – 2:00 a.m. ET</div>
+    <div class="room-grid">
+      <div class="seg"><h4>Stocks</h4><p>The tape, read plainly — what moved, what it means, what it does not.</p></div>
+      <div class="seg"><h4>AI News</h4><p>The model flood and the money behind it, separated from the marketing.</p></div>
+      <div class="seg"><h4>The Main Topic</h4><p>One subject taken apart properly, every night.</p></div>
+      <div class="seg"><h4>News Board</h4><p>The day's headlines, checked against the sources before they are repeated.</p></div>
     </div>
-    <div class="standard"><b>House standard.</b> Every claim in the room is labelled <b>VERIFIED</b>, <b>REPORTED</b>, or <b>CLAIM–ALLEGATION</b>. Headlines on this page are wire reports from the named sources and link to the original story.</div>
+    <p class="standard"><b>The house standard:</b> every claim in the room is labeled <b>VERIFIED</b>, <b>REPORTED</b>, or <b>CLAIM–ALLEGATION</b>. The world is being restructured in real time — read it early and say it plainly. No spin. No noise.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© New World Briefing</span>
-    <span>Sources: BBC · NPR · WSJ · CNBC · MarketWatch · WIRED · The Verge · MIT Technology Review · Yahoo Finance</span>
-    <span>Board refreshes every 30 minutes</span>
+    <span>© New World Briefing · Headlines reported by their sources (BBC, NPR, WSJ, CNBC, MarketWatch, WIRED, The Verge, MIT Technology Review) · Quotes via Yahoo Finance</span>
+    <span id="updated">—</span>
   </div>
 </footer>
 
 <script>
-const $ = id => document.getElementById(id);
-const BOARD_ORDER = [
-  ["Top News", "top-news", "FIG. 01 / WORLD WIRES"],
-  ["Markets & Money", "markets", "FIG. 02 / MONEY"],
-  ["AI & Tech", "ai-tech", "FIG. 03 / THE STACK"]
-];
-function esc(s){const d=document.createElement("div");d.textContent=s||"";return d.innerHTML}
-function ago(iso){
+const $ = (id) => document.getElementById(id);
+const esc = (s) => (s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function timeAgo(iso){
   if(!iso) return "";
-  const m = Math.round((Date.now() - new Date(iso)) / 60000);
-  if(m < 1) return "just now";
-  if(m < 60) return m + "m ago";
-  const h = Math.floor(m/60);
-  if(h < 24) return h + "h ago";
-  return Math.floor(h/24) + "d ago";
+  const s = (Date.now() - new Date(iso).getTime()) / 1000;
+  if (s < 3600) return Math.max(1, Math.round(s/60)) + " MIN AGO";
+  if (s < 86400) return Math.round(s/3600) + (Math.round(s/3600) === 1 ? " HOUR AGO" : " HOURS AGO");
+  return Math.round(s/86400) + " DAYS AGO";
 }
-function fmtPrice(p){
-  if(p === null || p === undefined) return "—";
-  return p >= 1000 ? p.toLocaleString("en-US",{maximumFractionDigits:2}) : p.toFixed(2);
+
+function accentTitle(title){
+  const words = title.trim().split(/\s+/);
+  if (words.length < 3) return esc(title);
+  const last = words.pop();
+  return esc(words.join(" ")) + ' <span class="accent">' + esc(last) + "</span>";
 }
-async function loadMarkets(){
+
+function dateline(){
+  const d = new Date();
+  const days = ["SUNDAY","MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"];
+  const months = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST","SEPTEMBER","OCTOBER","NOVEMBER","DECEMBER"];
+  return days[d.getDay()] + ", " + months[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+}
+
+async function load(){
+  $("dateline").innerHTML = dateline() + '<span class="sep">—</span>THE WORLD, READ EARLY';
   try{
-    const r = await fetch("data/markets.json?t=" + Date.now());
-    const d = await r.json();
-    const html = d.quotes.map(q => {
-      const cls = q.change_pct === null ? "" : (q.change_pct >= 0 ? "up" : "down");
-      const arrow = q.change_pct === null ? "" : (q.change_pct >= 0 ? "▲" : "▼");
-      const pct = q.change_pct === null ? "" : ` ${arrow} ${Math.abs(q.change_pct).toFixed(2)}%`;
-      return `<span class="tick"><b>${esc(q.name)}</b> <span class="p">${fmtPrice(q.price)}</span> <span class="${cls}">${pct}</span></span>`;
+    const [news, markets] = await Promise.all([
+      fetch("data/news.json", {cache:"no-store"}).then(r => r.json()),
+      fetch("data/markets.json", {cache:"no-store"}).then(r => r.json())
+    ]);
+    const ticks = (markets.quotes || []).map(q => {
+      const up = (q.change_pct ?? 0) >= 0;
+      const arrow = up ? "▲" : "▼";
+      const cls = up ? "up" : "down";
+      const price = q.price == null ? "—" : Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2});
+      const pct = q.change_pct == null ? "" : (q.change_pct >= 0 ? "+" : "") + q.change_pct.toFixed(2) + "%";
+      return '<span class="tick"><b>' + esc(q.name.toUpperCase()) + '</b> ' + price + ' <span class="' + cls + '">' + arrow + ' ' + pct + '</span></span>';
     }).join("");
-    $("ticker").innerHTML = html + html; // duplicate for seamless scroll
-  }catch(e){ $("ticker").textContent = "Markets unavailable right now."; }
-}
-async function loadNews(){
-  try{
-    const r = await fetch("data/news.json?t=" + Date.now());
-    const d = await r.json();
-    const when = new Date(d.generated_at).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
-    $("stamp").innerHTML = `LIVE BOARD · UPDATED <b>${esc(when)} ET</b> · REFRESHES EVERY 30 MINUTES`;
-    $("boards").innerHTML = BOARD_ORDER.map(([cat, id, fig]) => {
-      const items = (d.boards[cat] || []);
-      const cards = items.length ? items.map(it => `
-        <a class="card" href="${esc(it.link)}" target="_blank" rel="noopener">
-          <div class="meta"><span class="src">${esc(it.source)}</span><span class="when">${ago(it.published)}</span></div>
-          <h4>${esc(it.title)}</h4>
-          ${it.summary ? `<p>${esc(it.summary)}</p>` : ""}
-          <span class="tag">REPORTED</span>
-        </a>`).join("") : `<div class="empty">No items on this board yet — the next refresh lands within 30 minutes.</div>`;
-      return `<section class="board" id="${id}">
-        <div class="board-head"><h3>${esc(cat)}</h3><span class="fig">${fig}</span></div>
-        <div class="grid">${cards}</div>
-      </section>`;
-    }).join("");
+    $("ticker").innerHTML = '<span class="lbl">MARKETS</span>' + ticks;
+
+    const boards = news.boards || {};
+    const top = boards["Top News"] || [];
+    const mkt = boards["Markets & Money"] || [];
+    const tech = boards["AI & Tech"] || [];
+
+    const lead = top.find(i => i.image) || top[0];
+    if (lead){
+      $("lead").innerHTML =
+        (lead.image ? '<img src="' + esc(lead.image) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
+        '<h2><a href="' + esc(lead.link) + '" target="_blank" rel="noopener">' + accentTitle(lead.title) + '</a></h2>' +
+        (lead.summary ? '<p class="dek">' + esc(lead.summary) + '</p>' : "") +
+        '<div class="byline">BY ' + esc(lead.source.toUpperCase()) + ' — ' + timeAgo(lead.published) + ' — <span class="rep">REPORTED</span></div>';
+    }
+
+    const railItems = [...top, ...mkt, ...tech].filter(i => i !== lead).slice(0, 5);
+    $("rail").innerHTML = railItems.map(i =>
+      '<div class="rail-item"><div class="cat">' + esc(i.category.toUpperCase()) + ' <span class="t">— ' + timeAgo(i.published) + '</span></div>' +
+      '<h4><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h4></div>').join("");
+
+    const card = (i) =>
+      '<article class="card">' +
+      (i.image ? '<img src="' + esc(i.image) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
+      '<div class="cat">' + esc(i.source) + '</div>' +
+      '<h4><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h4>' +
+      (i.summary ? '<p>' + esc(i.summary.slice(0, 170)) + (i.summary.length > 170 ? "…" : "") + '</p>' : "") +
+      '<div class="meta">' + timeAgo(i.published) + ' · REPORTED</div></article>';
+
+    $("grid-top").innerHTML = top.filter(i => i !== lead).slice(0, 6).map(card).join("");
+    $("grid-markets").innerHTML = mkt.slice(0, 6).map(card).join("");
+    $("grid-tech").innerHTML = tech.slice(0, 6).map(card).join("");
+
+    const gen = news.generated_at ? new Date(news.generated_at) : null;
+    $("updated").textContent = gen ? "Wire updated " + gen.toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) + " ET" : "";
   }catch(e){
-    $("stamp").textContent = "The live board could not load. It refreshes every 30 minutes — check back shortly.";
+    $("lead").innerHTML = '<div class="loading">The wire is momentarily unreachable — reload shortly.</div>';
   }
 }
-loadMarkets(); loadNews();
-setInterval(() => { loadMarkets(); loadNews(); }, 5 * 60 * 1000);
+load();
+setInterval(load, 10 * 60 * 1000);
 </script>
 </body>
 </html>
