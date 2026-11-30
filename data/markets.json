@@ -1,0 +1,85 @@
+{
+ "generated_at": "2026-11-30T16:17:57.079620+00:00",
+ "quotes": [
+  {
+   "symbol": "^DJI",
+   "name": "Dow Jones",
+   "price": 50912.92,
+   "change": 137.98,
+   "change_pct": 0.27,
+   "currency": "USD"
+  },
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "price": 7344.11,
+   "change": 46.62,
+   "change_pct": 0.64,
+   "currency": "USD"
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "Nasdaq",
+   "price": 24403.412,
+   "change": 273.91,
+   "change_pct": 1.14,
+   "currency": "USD"
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "price": 149.999,
+   "change": -0.49,
+   "change_pct": -0.33,
+   "currency": "USD"
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "price": 354.91,
+   "change": -3.63,
+   "change_pct": -1.01,
+   "currency": "USD"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "price": 493.36,
+   "change": 0.51,
+   "change_pct": 0.1,
+   "currency": "USD"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "price": 408.2,
+   "change": 8.2,
+   "change_pct": 2.05,
+   "currency": "USD"
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "price": 59072.76,
+   "change": -880.9,
+   "change_pct": -1.47,
+   "currency": "USD"
+  },
+  {
+   "symbol": "GC=F",
+   "name": "Gold",
+   "price": 3663.8,
+   "change": -4.7,
+   "change_pct": -0.13,
+   "currency": "USD"
+  },
+  {
+   "symbol": "CL=F",
+   "name": "Crude Oil",
+   "price": 84.06,
+   "change": 0.98,
+   "change_pct": 1.18,
+   "currency": "USD"
+  }
+ ]
+}
