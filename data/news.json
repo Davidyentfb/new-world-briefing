@@ -1,334 +1,334 @@
 {
- "generated_at": "2026-11-30T17:56:30.225544+00:00",
+ "generated_at": "2026-12-01T07:29:49.474904+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e0a/live/f7f38500-0d5c-11f1-b5e2-dd58fc65f0f6.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-01T06:41:45+00:00"
+   },
+   {
+    "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+    "summary": "The Ravens announced Ngata's death Monday night. The defensive tackle who made two All-Pro teams and helped the 2012 Ravens to a Super Bowl title was 42. No cause of death was revealed.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-01T01:26:56-05:00"
+   },
+   {
+    "title": "Canadian government detects suspected AI-assisted cyberattack",
+    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-01T01:21:51-05:00"
+   },
+   {
+    "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+    "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-01T06:12:20+00:00"
+   },
+   {
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-01T02:05:08+00:00"
+   },
+   {
+    "title": "North Korea's Kim Jong Un heads to China for first state visit",
+    "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+    "summary": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-11-30T20:47:24-05:00"
+   },
+   {
+    "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-01T00:21:48+00:00"
+   },
+   {
+    "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+    "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-11-30T17:12:15-05:00"
+   },
+   {
+    "title": "Estonia's border shutdown with Russia poses dilemma for families",
+    "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-11-30T22:03:24+00:00"
+   },
+   {
+    "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+    "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-11-30T15:46:16-05:00"
+   },
+   {
+    "title": "These identical twins are making history, with one replacing the other in Congress",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+    "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-11-30T15:45:23-05:00"
+   },
+   {
+    "title": "Anthropic has found a theoretical way to crack advanced encryption",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+    "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-11-30T15:10:35-05:00"
+   }
+  ],
+  "AI & Tech": [
+   {
+    "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+    "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+    "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It\u2019s part of being a fan of technology. And while they\u2019re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-01T01:08:37-05:00"
+   },
+   {
+    "title": "Loop Earplugs Discount Codes: 25% Off",
+    "link": "https://www.wired.com/story/loop-earplugs-discount-code/",
+    "summary": "Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.",
+    "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "Uber Eats Promo Codes: $15 Off\u2502December 2026",
+    "link": "https://www.wired.com/story/uber-eats-promo-code/",
+    "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+    "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "Columbia Promo Codes: 15% Off | December 2026",
+    "link": "https://www.wired.com/story/columbia-promo-code/",
+    "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "Norton Coupon Codes: Up to 58% Off",
+    "link": "https://www.wired.com/story/norton-coupon-code/",
+    "summary": "Whether you\u2019re looking to protect your small business or your personal computer, we have the top coupons and deals to help you save at Norton.",
+    "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "Valvoline Coupons and Promo Codes for December 2026",
+    "link": "https://www.wired.com/story/valvoline-coupons/",
+    "summary": "We've gathered all the top Valvoline coupons and promo codes for 2026, including deals on full synthetic oil changes and other essential maintenance.",
+    "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+    "link": "https://www.wired.com/story/hungryroot-promo-code/",
+    "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+    "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "NZXT Discount Codes: 50% Off in December 2026",
+    "link": "https://www.wired.com/story/nzxt-discount-code/",
+    "summary": "Save 50%, plus up to $250 with NZXT promo codes and discounts.",
+    "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+    "link": "https://www.wired.com/story/google-workspace-promo-code/",
+    "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+    "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-01T06:00:00+00:00"
+   },
+   {
+    "title": "The best last-minute deals to grab for Cyber Monday",
+    "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+    "summary": "Editor\u2019s note: That\u2019s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you\u2019d like to peruse all our shopping coverage \u2014 including the discounts you may have missed \u2014 be sure to check out our guide to Cyber Monday 2026. Cyber Monday\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-01T01:00:00-05:00"
+   },
+   {
+    "title": "Bose\u2019s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+    "link": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+    "summary": "Cyber Monday is almost over, but there\u2019s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268702_Bose_QuietComfort_Headphones_Gen_2_review_JHIGGINS_716A9403.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-11-30T22:12:56-05:00"
+   },
+   {
+    "title": "These are the Switch 2 deals we\u2019d pick up before Cyber Monday closes out",
+    "link": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+    "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you\u2019re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a [&#8230;]",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0175_f1b8d7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-11-30T21:46:53-05:00"
+   }
+  ],
   "Markets & Money": [
    {
-    "title": "I\u2019m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
-    "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
-    "summary": "\u201cLast year, our joint income was $188,000 from Social Security, investments and a small business.\u201d",
-    "image": "https://images.mktw.net/im-68772246",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-11-30T17:40:00+00:00"
-   },
-   {
-    "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
-    "link": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-    "summary": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+    "title": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
+    "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+    "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-11-30T17:37:30+00:00"
+    "published": "2026-12-01T06:00:01+00:00"
    },
    {
-    "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "summary": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d",
-    "image": "https://images.mktw.net/im-47129320",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-11-30T17:30:00+00:00"
-   },
-   {
-    "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
-    "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
-    "summary": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
-    "image": "https://images.mktw.net/im-47434039",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-11-30T17:26:00+00:00"
-   },
-   {
-    "title": "These AI stocks have risen the most since ChatGPT\u2019s launch four years ago",
-    "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
-    "summary": "Palantir is among the most notable AI gainers, with its shares vastly outperforming the S&P 500 in the years since ChatGPT burst onto the scene.",
-    "image": "https://images.mktw.net/im-42642456",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-11-30T17:11:00+00:00"
-   },
-   {
-    "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-    "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-    "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+    "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+    "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+    "summary": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-11-30T17:10:57+00:00"
+    "published": "2026-12-01T05:50:51+00:00"
    },
    {
-    "title": "These were the worst-performing stocks during a November marked by market mood swings",
-    "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-    "summary": "The month also had its share of winners among the S&P 500, led by AppLovin\u2019s 81% gain.",
-    "image": "https://images.mktw.net/im-43077979",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-11-30T17:00:00+00:00"
-   },
-   {
-    "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-    "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+    "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-11-30T16:50:21+00:00"
+    "published": "2026-12-01T05:07:54+00:00"
    },
    {
-    "title": "This is how the AI boom could end badly",
-    "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
-    "summary": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
-    "image": "https://images.mktw.net/im-22809025",
-    "source": "MarketWatch",
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+    "summary": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+    "image": "",
+    "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-11-30T16:44:00+00:00"
+    "published": "2026-12-01T04:06:48+00:00"
    },
    {
-    "title": "My husband maintains his dad\u2019s house while his sister lives there rent-free. Can we evict her when their father dies?",
+    "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
+    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-01T02:56:04+00:00"
+   },
+   {
+    "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+    "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-01T02:39:40+00:00"
+   },
+   {
+    "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+    "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+    "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-11-30T22:34:10+00:00"
+   },
+   {
+    "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
     "summary": "\u201cHis sister, 50, still lives at home and has never paid for rent, utilities or groceries.\u201d",
     "image": "https://images.mktw.net/im-59772288",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-11-30T16:30:00+00:00"
+    "published": "2026-11-30T22:30:00+00:00"
    },
    {
-    "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
-    "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-    "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
-    "image": "https://images.mktw.net/im-57522023",
+    "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+    "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+    "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers \u2014 it has never fallen for the month in three straight years.",
+    "image": "https://images.mktw.net/im-451418",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-11-30T16:02:00+00:00"
+    "published": "2026-11-30T22:29:00+00:00"
    },
    {
-    "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-    "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-    "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+    "title": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+    "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+    "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+    "image": "https://images.mktw.net/im-97655222",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-11-30T22:08:00+00:00"
+   },
+   {
+    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+    "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-11-30T16:01:13+00:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-    "link": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
-    "summary": "If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268738_Apple_Watch_Series_12_AKrales_0245.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T12:21:28-05:00"
+    "published": "2026-11-30T22:02:52+00:00"
    },
    {
-    "title": "Star Wars: Starfighter\u2019s first trailer kicks off \u2018an entirely new era\u2019",
-    "link": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
-    "summary": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/KIT-FF-000541-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T12:19:12-05:00"
-   },
-   {
-    "title": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
-    "link": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-    "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Cyber Monday. For just $8, for instance, TP-Link\u2019s Tapo smart plug lets you control your Christmas tree lights from\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Soundcore-Select-Go-4-Press-Image-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T12:01:53-05:00"
-   },
-   {
-    "title": "iFixit\u2019s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
-    "link": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
-    "summary": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T11:42:41-05:00"
-   },
-   {
-    "title": "The Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
-    "link": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/",
-    "summary": "Always wanted a Sonos speaker but scared off by the price? Cyber Monday is one of the best times to shop the brand.",
-    "image": "https://media.wired.com/photos/6b0789a23bd9d3dedf314ef2/master/pass/The-Best-Black-Friday-Sonos-Deals.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-11-30T16:41:11+00:00"
-   },
-   {
-    "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
-    "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-11-30T16:40:30+00:00"
-   },
-   {
-    "title": "The best Cyber Monday deals we\u2019ve found so far",
-    "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-    "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it\u2019s simply a case of one retailer no longer offering a deal while\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T11:40:24-05:00"
-   },
-   {
-    "title": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off",
-    "link": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/",
-    "summary": "Don\u2019t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2.",
-    "image": "https://media.wired.com/photos/6a6a501f4a743f1551e95445/master/pass/If-You%E2%80%99ve-Been-Waiting-to-Upgrade-Your-AirPods,-This-Is-Your-Chance.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-11-30T16:28:41+00:00"
-   },
-   {
-    "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
-    "link": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/",
-    "summary": "Get these discounts on Apple\u2019s best iPads before Cyber Monday sales end, including $150 off the latest iPad Air.",
-    "image": "https://media.wired.com/photos/6b013bd535cb0e2956884b15/master/pass/The-Best-Early-Black-Friday-iPad-Deals.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-11-30T16:14:53+00:00"
-   },
-   {
-    "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-    "link": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
-    "summary": "Apple Music is back with its recap of all the songs you've listened to this year. This time, Apple Music Replay is launching with a new \"All Time\" dashboard that looks back at your entire listening history, including your first stream. The dashboard will remain available\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T11:02:48-05:00"
-   },
-   {
-    "title": "These Cyber Monday deals make current laptop prices suck a bit less",
-    "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-    "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We\u2019ve seen existing models get more expensive and new models arrive at higher prices than last gen \u2014 sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0007.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-11-30T11:00:00-05:00"
-   },
-   {
-    "title": "The Best Cyber Monday Streaming Deals (2026): Up to 62% Off Disney, HBO, and More",
-    "link": "https://www.wired.com/story/cyber-monday-streaming-deals-11-30-2026/",
-    "summary": "Streaming apps are offering their biggest subscription deals of the year. Here\u2019s how to take advantage.",
-    "image": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/master/pass/The-Best-Black-Friday-Streaming-Deals.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-11-30T15:57:18+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "What does a Senate majority leader actually do anyway?",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-    "summary": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-11-30T12:00:38-05:00"
-   },
-   {
-    "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-    "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-    "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-11-30T10:52:50-05:00"
-   },
-   {
-    "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-    "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-    "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-11-30T15:46:43+00:00"
-   },
-   {
-    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-    "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-11-30T15:42:06+00:00"
-   },
-   {
-    "title": "The Supreme Court case that could change America's gun laws",
-    "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-    "summary": "The Supreme Court this week is hearing arguments testing what \u2014 if any \u2014 power states have to make their own judgments about semi-automatic weapons.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-11-30T08:38:52-05:00"
-   },
-   {
-    "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
-    "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-11-30T07:29:59-05:00"
-   },
-   {
-    "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-    "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-    "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto N\u00fa\u00f1ez Feij\u00f3o to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-11-30T07:20:11-05:00"
-   },
-   {
-    "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-11-30T12:15:33+00:00"
-   },
-   {
-    "title": "Russian tourist killed in South Africa hippo attack",
-    "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-    "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-11-30T12:09:09+00:00"
-   },
-   {
-    "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
-    "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-11-30T06:52:42-05:00"
-   },
-   {
-    "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ad6/live/264a1350-ecc4-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-11-30T10:37:42+00:00"
-   },
-   {
-    "title": "Modi revives bill to dramatically redraw India's political map",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-    "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-11-30T10:07:27+00:00"
+    "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "summary": "\u201cHe explained that he wasn\u2019t trying to hide the payment, but his former wife lost her job in a medical billing company.\u201d",
+    "image": "https://images.mktw.net/im-93318812",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-11-30T22:00:00+00:00"
    }
   ]
  },
