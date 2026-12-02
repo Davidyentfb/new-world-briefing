@@ -83,6 +83,31 @@
   .seg p{font-size:.9rem;color:#ddd5bf;margin-top:6px}
   .standard{margin-top:24px;border-top:1px solid #3a362b;padding-top:16px;font-size:.96rem;color:#efe8d4;max-width:820px}
   .standard b{color:#fff}
+  /* Replays tier */
+  .replays{background:#0a0a10;color:var(--cream)}
+  .replays .wrap{padding:36px 20px}
+  .replays h3{font-size:1.4rem;letter-spacing:.12em;text-transform:uppercase}
+  .replays h3 span{color:var(--gold2);font-style:italic}
+  .replays .when{font-family:ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#cfc7ae;margin-top:8px}
+  .tier-card{border:1px solid #2a2a38;border-top:3px solid var(--gold2);background:#12121b;padding:22px;margin-top:22px;max-width:560px}
+  .tier-price{font-size:2.2rem;font-weight:700;color:#fff;line-height:1}
+  .tier-price small{font-size:.95rem;color:#cfc7ae;font-weight:400}
+  .tier-card p{font-size:.96rem;color:#ddd5bf;margin-top:10px}
+  .tier-card ul{margin:12px 0 0 18px;font-size:.92rem;color:#ddd5bf}
+  .tier-card li{margin-bottom:5px}
+  .cta{display:inline-block;margin-top:16px;background:var(--gold2);color:#141414;border-radius:6px;padding:10px 22px;font-family:ui-monospace,Menlo,monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+  .cta:hover{background:var(--cream);text-decoration:none}
+  .tier-note{font-family:ui-monospace,Menlo,monospace;font-size:.68rem;letter-spacing:.1em;color:#8d8776;margin-top:12px;text-transform:uppercase}
+  /* Shop */
+  .shop{padding:38px 0 6px}
+  .shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+  .product{background:#111;border:1px solid #2a2a38;padding:28px 20px 22px;text-align:center}
+  .product img{width:110px;height:auto;margin:6px auto 14px;display:block}
+  .product .pname{font-size:1.15rem;font-weight:700;color:#fff;letter-spacing:.04em;text-transform:uppercase}
+  .product .pdesc{font-size:.9rem;color:#cfc7ae;margin-top:7px}
+  .product .pprice{font-family:ui-monospace,Menlo,monospace;font-size:.9rem;color:var(--gold2);margin-top:12px;letter-spacing:.08em}
+  .product .cta{margin-top:14px}
+  .shop-note{font-family:ui-monospace,Menlo,monospace;font-size:.68rem;letter-spacing:.1em;color:var(--muted);margin-top:16px;text-transform:uppercase}
   footer{padding:22px 0 40px;color:var(--muted);font-size:.82rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
   .loading{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--muted);padding:20px 0}
@@ -96,6 +121,8 @@
     <a href="#board-markets">Markets &amp; Money</a>
     <a href="#board-tech">AI &amp; Tech</a>
     <a href="#the-room">The Room</a>
+    <a href="#replays">Replays</a>
+    <a href="#shop">Shop</a>
   </nav>
   <a class="subscribe" href="mailto:services@djbey.com?subject=New%20World%20Briefing%20—%20Subscribe">Subscribe</a>
 </div>
@@ -149,6 +176,75 @@
     <p class="standard"><b>The house standard:</b> every claim in the room is labeled <b>VERIFIED</b>, <b>REPORTED</b>, or <b>CLAIM–ALLEGATION</b>. The world is being restructured in real time — read it early and say it plainly. No spin. No noise.</p>
   </div>
 </section>
+
+<section class="replays" id="replays">
+  <div class="wrap">
+    <h3>The <span>Replays</span></h3>
+    <div class="when">Every room, recorded and kept · Clubhouse replays</div>
+    <div class="tier-card">
+      <div class="tier-price">$1 <small>/ month</small></div>
+      <p>Missed the room? Hear it whole. Every New World Briefing session — the tape, the AI board, the main topic, the news board — recorded and kept for members.</p>
+      <ul>
+        <li>Full replay of every night's room</li>
+        <li>First week free — hear a full week before you pay a dollar</li>
+        <li>Cancel anytime; the dollar is the whole price</li>
+      </ul>
+      <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Replays%20—%20Start%20Free%20Week" data-stripe-link="replays-tier">Start free week</a>
+      <div class="tier-note">7-day free trial · then $1/month</div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="shop" id="shop">
+    <div class="board-head"><h3>The Shop</h3><span class="fig">NWB / APPAREL</span></div>
+    <div class="shop-grid">
+      <div class="product">
+        <img src="assets/nwb-logo-transparent.png" alt="New World Briefing dad hat" onerror="this.remove()">
+        <div class="pname">Dad Hat</div>
+        <p class="pdesc">The mark, embroidered. Unstructured, adjustable — worn the way the room runs: plainly.</p>
+        <div class="pprice">$28</div>
+        <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Shop%20—%20Dad%20Hat" data-stripe-link="dad-hat">Buy</a>
+      </div>
+      <div class="product">
+        <img src="assets/nwb-logo-transparent.png" alt="New World Briefing tee" onerror="this.remove()">
+        <div class="pname">Tee</div>
+        <p class="pdesc">The briefing, on cotton. Heavyweight blank, the mark front and center.</p>
+        <div class="pprice">$32</div>
+        <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Shop%20—%20Tee" data-stripe-link="tee">Buy</a>
+      </div>
+      <div class="product">
+        <img src="assets/nwb-logo-transparent.png" alt="New World Briefing hoodie" onerror="this.remove()">
+        <div class="pname">Hoodie</div>
+        <p class="pdesc">For the 10-to-2 hours. Heavyweight fleece, the mark front and center.</p>
+        <div class="pprice">$58</div>
+        <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Shop%20—%20Hoodie" data-stripe-link="hoodie">Buy</a>
+      </div>
+      <div class="product">
+        <img src="assets/nwb-logo-transparent.png" alt="New World Briefing formal shirt" onerror="this.remove()">
+        <div class="pname">Formal Shirt</div>
+        <p class="pdesc">Button-down, boardroom cut. The mark embroidered small on the chest.</p>
+        <div class="pprice">$48</div>
+        <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Shop%20—%20Formal%20Shirt" data-stripe-link="formal-shirt">Buy</a>
+      </div>
+      <div class="product">
+        <img src="assets/nwb-logo-transparent.png" alt="New World Briefing formal shirt, short sleeve" onerror="this.remove()">
+        <div class="pname">Formal Shirt — Short Sleeve</div>
+        <p class="pdesc">Button-down, short sleeve. The mark embroidered small on the chest.</p>
+        <div class="pprice">$44</div>
+        <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Shop%20—%20Formal%20Shirt%20Short%20Sleeve" data-stripe-link="formal-shirt-short">Buy</a>
+      </div>
+      <div class="product">
+        <img src="assets/nwb-logo-transparent.png" alt="New World Briefing polo" onerror="this.remove()">
+        <div class="pname">Polo</div>
+        <p class="pdesc">Piqué polo, collar and placket. The mark embroidered small on the chest.</p>
+        <div class="pprice">$42</div>
+        <a class="cta" href="mailto:services@djbey.com?subject=NWB%20Shop%20—%20Polo" data-stripe-link="polo">Buy</a>
+      </div>
+    </div>
+    <p class="shop-note">Printed on demand · ships from the printer · order by email while checkout is being wired</p>
+  </section>
+</main>
 
 <footer>
   <div class="wrap">
