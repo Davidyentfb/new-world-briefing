@@ -1,334 +1,334 @@
 {
- "generated_at": "2026-12-02T04:55:06.076708+00:00",
+ "generated_at": "2026-12-03T04:33:41.999954+00:00",
  "boards": {
-  "Top News": [
-   {
-    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-02T04:40:45+00:00"
-   },
-   {
-    "title": "FAA head details causes behind November national ground stop",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
-    "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T19:05:37-05:00"
-   },
-   {
-    "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
-    "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T18:33:52-05:00"
-   },
-   {
-    "title": "Legendary investor Warren Buffett dies",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-    "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T18:20:45-05:00"
-   },
-   {
-    "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-    "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T18:14:12-05:00"
-   },
-   {
-    "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-    "summary": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T18:06:41-05:00"
-   },
-   {
-    "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-    "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-01T22:32:29+00:00"
-   },
-   {
-    "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
-    "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-    "summary": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T14:23:43-05:00"
-   },
-   {
-    "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-    "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-01T13:10:24-05:00"
-   },
-   {
-    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-    "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that \u201cterrorism pays\u201d.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-01T17:47:29+00:00"
-   },
-   {
-    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-    "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-01T17:24:49+00:00"
-   },
-   {
-    "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
-    "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
-    "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ada8/live/fdadf630-eda1-11f1-b42b-bf3e2a1d8570.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-01T16:44:17+00:00"
-   }
-  ],
   "Markets & Money": [
    {
-    "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-    "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
-    "summary": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses.",
+    "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+    "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-02T04:21:06+00:00"
+    "published": "2026-12-03T03:51:36+00:00"
    },
    {
-    "title": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
-    "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-    "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
+    "image": "https://images.mktw.net/im-90868481",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-03T03:45:00+00:00"
+   },
+   {
+    "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
+    "image": "https://images.mktw.net/im-50910665",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-03T03:30:00+00:00"
+   },
+   {
+    "title": "Thanks to Warren Buffett, three \u2018magic beans\u2019 set me up for financial independence",
+    "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+    "image": "https://images.mktw.net/im-13795157",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-03T03:16:00+00:00"
+   },
+   {
+    "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+    "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-02T04:20:11+00:00"
+    "published": "2026-12-03T02:44:30+00:00"
    },
    {
-    "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-    "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+    "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+    "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-02T04:12:42+00:00"
+    "published": "2026-12-03T02:09:52+00:00"
    },
    {
-    "title": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-    "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-    "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+    "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
+    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+    "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+    "image": "https://images.mktw.net/im-52891768",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-03T01:06:00+00:00"
+   },
+   {
+    "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+    "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+    "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+    "image": "https://images.mktw.net/im-69632231",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-03T01:05:00+00:00"
+   },
+   {
+    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+    "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+    "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-02T03:32:08+00:00"
+    "published": "2026-12-03T00:39:07+00:00"
    },
    {
-    "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "summary": "\u201cHis sister, 50, still lives at home and has never paid for rent, utilities or groceries.\u201d",
-    "image": "https://images.mktw.net/im-59772288",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-02T03:15:00+00:00"
-   },
-   {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+    "title": "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
+    "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+    "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-02T01:10:27+00:00"
+    "published": "2026-12-03T00:34:53+00:00"
    },
    {
-    "title": "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-    "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-    "summary": "Known as the \u201cOracle of Omaha\u201d for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-    "image": "https://images.mktw.net/im-95873338",
+    "title": "What Warren Buffett can teach families about estate planning",
+    "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+    "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+    "image": "https://images.mktw.net/im-23419945",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-02T01:07:00+00:00"
+    "published": "2026-12-03T00:24:00+00:00"
    },
    {
-    "title": "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
-    "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-    "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
-    "image": "https://images.mktw.net/im-55365099",
-    "source": "MarketWatch",
+    "title": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
+    "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+    "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+    "image": "",
+    "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-02T01:00:00+00:00"
+    "published": "2026-12-02T23:16:08+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Trump condemns decision to strip John Wayne's name from California airport",
+    "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+    "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-03T03:46:06+00:00"
    },
    {
-    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "summary": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d",
-    "image": "https://images.mktw.net/im-47129320",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-02T00:30:00+00:00"
+    "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-03T00:15:42+00:00"
    },
    {
-    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-    "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-    "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-    "image": "https://images.mktw.net/im-31744908",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-02T00:30:00+00:00"
+    "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+    "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-02T18:53:57-05:00"
    },
    {
-    "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-    "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-    "summary": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d",
-    "image": "https://images.mktw.net/im-08509044",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-02T00:00:00+00:00"
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-02T23:41:16+00:00"
    },
    {
-    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-    "image": "https://images.mktw.net/im-88187690",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-01T23:45:00+00:00"
+    "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
+    "summary": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-02T17:32:14-05:00"
+   },
+   {
+    "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+    "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+    "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-02T20:42:41+00:00"
+   },
+   {
+    "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+    "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-02T14:11:42-05:00"
+   },
+   {
+    "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+    "summary": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-02T12:16:12-05:00"
+   },
+   {
+    "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a1/live/6bb98f20-ee85-11f1-abd1-5701c4c00f42.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-02T16:57:18+00:00"
+   },
+   {
+    "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+    "link": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+    "summary": "A slow-moving storm swamped Southern California with several inches of rain on Tuesday, triggering flooding and mudslides.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-02T11:07:21-05:00"
+   },
+   {
+    "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+    "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-02T14:53:53+00:00"
+   },
+   {
+    "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+    "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+    "summary": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-02T07:59:13-05:00"
    }
   ],
   "AI & Tech": [
    {
-    "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
-    "link": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
-    "summary": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
-    "image": "https://media.wired.com/photos/6b0f5a84e4220ef4d6ba756d/master/pass/Death-Valley-Much-More-Rain-Science-2016310525.jpg",
+    "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
+    "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+    "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security -\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-02T21:27:25-05:00"
+   },
+   {
+    "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country\u2019s level of emissions by 2030.",
+    "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-02T01:15:44+00:00"
+    "published": "2026-12-03T00:00:00+00:00"
    },
    {
-    "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
-    "link": "https://www.wired.com/gallery/best-samsung-phones/",
-    "summary": "From flagship and budget to flipping and folding, Samsung\u2019s Galaxy range spans the breadth of the smartphone cosmos. WIRED\u2019s here to help you choose.",
-    "image": "https://media.wired.com/photos/6ab2d5c26c487a05d975772b/master/pass/Samsung%20Galaxy%20S26%20and%20S26+%20SOURCE%20Julian%20Chokkattu.jpg",
+    "title": "GameStop is auctioning off the \u2018Game Informer Vault\u2019",
+    "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+    "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-02T18:27:44-05:00"
+   },
+   {
+    "title": "The iPhone Duo might have more hinge issues",
+    "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+    "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-02T18:04:30-05:00"
+   },
+   {
+    "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+    "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+    "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&#038;strip=all&#038;crop=0,0,100,74.66384180791",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-02T17:02:39-05:00"
+   },
+   {
+    "title": "Congress Isn\u2019t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
+    "link": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+    "summary": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.",
+    "image": "https://media.wired.com/photos/6b0f5d514e28cd426770a81e/master/pass/politics_nvidia_huang_us.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-01T23:00:00+00:00"
+    "published": "2026-12-02T22:00:00+00:00"
    },
    {
-    "title": "Congress passed a giant infrastructure bill",
-    "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-    "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-01T17:59:01-05:00"
-   },
-   {
-    "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
-    "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-01T17:53:54-05:00"
-   },
-   {
-    "title": "Itch.io announces indie game festival after Steam cancellation",
-    "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-    "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-01T17:30:58-05:00"
-   },
-   {
-    "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
-    "link": "https://www.wired.com/story/best-google-pixel-phone/",
-    "summary": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
-    "image": "https://media.wired.com/photos/6a8f54c95dbdac47bfcee2f9/master/pass/Best-Pixel-Phones-.jpg",
+    "title": "The US Government Waged a \u2018Campaign of Terror\u2019 in Minnesota",
+    "link": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+    "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota\u2019s Truth Council found.",
+    "image": "https://media.wired.com/photos/6b0f3f1670c3b5d2025e9aad/master/pass/Security_Federal%20Agents%20Waged%20a%20%E2%80%98Campaign%20of%20Terror%E2%80%99%20in%20Minnesota,%20State%20Report%20Finds_v1.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-01T22:30:00+00:00"
+    "published": "2026-12-02T21:48:35+00:00"
    },
    {
-    "title": "Google will allow you to opt out of AI training without losing your search history",
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Cricut\u2019s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+    "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+    "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don\u2019t consider\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-01T17:15:33-05:00"
+    "published": "2026-12-02T16:00:00-05:00"
    },
    {
-    "title": "7 Best Android Phones of 2026, Tested and Reviewed",
-    "link": "https://www.wired.com/gallery/best-android-phones/",
-    "summary": "Shopping for a phone can be an ordeal. That\u2019s why we\u2019ve tested almost every Android phone\u2014from the smartest to the cheapest\u2014to find the ones worth your money.",
-    "image": "https://media.wired.com/photos/6aa9ffc8437d012462128810/master/pass/Google%20Pixel%2010a%20SOURCE%20Julian%20Chokkattu.jpg",
+    "title": "Don\u2019t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+    "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today\u2019s most advanced models",
+    "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-01T22:00:00+00:00"
+    "published": "2026-12-02T19:38:13+00:00"
    },
    {
-    "title": "Best Buy is selling physical movies in stores again",
-    "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-    "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306556584.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-01T16:33:49-05:00"
-   },
-   {
-    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-01T16:07:43-05:00"
-   },
-   {
-    "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
-    "link": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
-    "summary": "While it might seem too weird for the recent run of tremors to be a coincidence, the faults that shifted are too far apart to be related.",
-    "image": "https://media.wired.com/photos/6b0dcdc3af8baa2bb35af394/master/pass/Everything-to-Know-About-Earthquakes-That-Shook-California-Alaska-Mexico-2307096930.jpg",
+    "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+    "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+    "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
+    "image": "https://media.wired.com/photos/6b1056d6ae82a2773d699478/master/pass/Flock-Safety-Layoffs-Culture-2225774709.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-01T21:05:19+00:00"
+    "published": "2026-12-02T19:33:33+00:00"
    },
    {
-    "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-01T15:45:10-05:00"
+    "published": "2026-12-02T14:01:43-05:00"
+   },
+   {
+    "title": "Xbox is cracking down on achievement stacking",
+    "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+    "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-02T14:00:00-05:00"
    }
   ]
  },
