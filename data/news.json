@@ -1,117 +1,61 @@
 {
- "generated_at": "2026-12-05T03:43:27.029250+00:00",
+ "generated_at": "2026-12-05T12:52:05.328373+00:00",
  "boards": {
-  "Top News": [
-   {
-    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T03:34:13+00:00"
-   },
-   {
-    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T02:34:15+00:00"
-   },
-   {
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-04T21:14:42+00:00"
-   },
-   {
-    "title": "Federal court allows Kennedy Center's main building to close for renovations",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-    "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-04T15:55:52-05:00"
-   },
-   {
-    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-04T20:54:46+00:00"
-   },
-   {
-    "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-    "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-04T14:43:17-05:00"
-   },
-   {
-    "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-    "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-04T14:33:51-05:00"
-   },
-   {
-    "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-    "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-    "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-04T19:02:19+00:00"
-   },
-   {
-    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-04T18:34:47+00:00"
-   },
-   {
-    "title": "Five killed in explosion at Russian nuclear centre, officials say",
-    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-04T18:19:52+00:00"
-   },
-   {
-    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-    "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel D\u00edaz-Canel as an anti-government provocation.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-04T12:45:22-05:00"
-   },
-   {
-    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-    "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted \u2014 and the FBI interviewed some of the staffers cited.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-04T12:42:40-05:00"
-   }
-  ],
   "Markets & Money": [
+   {
+    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+    "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+    "image": "https://images.mktw.net/im-08560586",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T12:30:00+00:00"
+   },
+   {
+    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+    "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T12:15:49+00:00"
+   },
+   {
+    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
+    "image": "https://images.mktw.net/im-67672307",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T12:15:00+00:00"
+   },
+   {
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T12:01:15+00:00"
+   },
+   {
+    "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+    "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+    "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T12:00:01+00:00"
+   },
+   {
+    "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
+    "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+    "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T06:00:01+00:00"
+   },
    {
     "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
     "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
@@ -165,63 +109,173 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-04T23:08:00+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T12:28:39+00:00"
    },
    {
-    "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-    "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-    "summary": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-    "image": "https://images.mktw.net/im-90865809",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T23:07:00+00:00"
-   },
-   {
-    "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
-    "image": "https://images.mktw.net/im-50910665",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T23:01:00+00:00"
-   },
-   {
-    "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-    "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+    "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors \u2014 and who gets to define human writing.",
     "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T22:49:55+00:00"
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T07:00:00-05:00"
    },
    {
-    "title": "Bitcoin faces a race against time to prepare for quantum threat",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:28:07+00:00"
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T11:46:11+00:00"
    },
    {
-    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:11:46+00:00"
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T10:59:40+00:00"
    },
    {
-    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
     "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T20:52:36+00:00"
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T05:43:08-05:00"
+   },
+   {
+    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T10:04:08+00:00"
+   },
+   {
+    "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+    "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T05:02:00-05:00"
+   },
+   {
+    "title": "For some patients, psychedelic treatment brings new troubles",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T05:00:00-05:00"
+   },
+   {
+    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+    "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T05:00:00-05:00"
+   },
+   {
+    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T05:00:00-05:00"
+   },
+   {
+    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+    "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T08:54:40+00:00"
+   },
+   {
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T06:05:38+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Scientists Found the Universe\u2019s Oldest \u2018Little Red Dot\u2019 Yet. They Still Don\u2019t Know What It Is",
+    "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+    "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+    "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T12:00:00+00:00"
+   },
+   {
+    "title": "Dyson\u2019s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+    "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+    "summary": "Three months after being taken off shelves, Dyson\u2019s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents\u2014but potentially lost the company millions of dollars.",
+    "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T11:30:00+00:00"
+   },
+   {
+    "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+    "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+    "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+    "image": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/master/pass/674416897",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T11:00:00+00:00"
+   },
+   {
+    "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+    "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+    "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+    "image": "https://media.wired.com/photos/6abe14fb3a4c3fd22e420eef/master/pass/Page%20turn%20buttons%20with%20Kindle%20case%20SOURCE%20Julian%20Chokkattu.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T10:30:00+00:00"
+   },
+   {
+    "title": "Somebody Made a Better Desktop App for Spotify",
+    "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+    "summary": "If you\u2019re tired of wrestling with Spotify\u2019s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+    "image": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/master/pass/GettyImages-1246534061.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T10:00:00+00:00"
+   },
+   {
+    "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+    "link": "https://www.wired.com/story/hungryroot-promo-code/",
+    "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+    "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T06:00:00+00:00"
+   },
    {
     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
     "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
@@ -275,60 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-04T13:45:03-05:00"
-   },
-   {
-    "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
-    "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-    "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T12:53:03-05:00"
-   },
-   {
-    "title": "Sonos adds iPhone home screen widgets to its iOS app",
-    "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-    "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T11:00:12-05:00"
-   },
-   {
-    "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
-    "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-    "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It\u2019s time for him to go.",
-    "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-04T16:00:00+00:00"
-   },
-   {
-    "title": "Uncrustables Is the Nvidia of Snacks",
-    "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-    "summary": "The popular Smucker\u2019s pocket sandwich got a surprise shoutout during Jensen Huang\u2019s congressional testimony. It makes more sense than you might think.",
-    "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-04T15:39:27+00:00"
-   },
-   {
-    "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
-    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-04T13:10:00+00:00"
-   },
-   {
-    "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
-    "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
-    "summary": "Thirteen-year-old boys with body anxiety are funneled into \u201crabbit holes of suicide and self-harm content,\u201d according to a report from the Center for Countering Digital Harm.",
-    "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-04T12:00:00+00:00"
    }
   ]
  },
