@@ -1,235 +1,15 @@
 {
- "generated_at": "2026-12-04T22:05:52.427372+00:00",
+ "generated_at": "2026-12-05T03:43:27.029250+00:00",
  "boards": {
-  "Markets & Money": [
-   {
-    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
-    "image": "https://images.mktw.net/im-67672307",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T22:00:00+00:00"
-   },
-   {
-    "title": "Nvidia says quarterly earnings filing will be delayed",
-    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-    "summary": "Nvidia said in a filing that it won\u2019t be able to submit its quarterly earnings statement on time with the SEC.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:58:16+00:00"
-   },
-   {
-    "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-    "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-    "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
-    "image": "https://images.mktw.net/im-48137762",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:45:00+00:00"
-   },
-   {
-    "title": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-    "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-    "image": "https://images.mktw.net/im-02343593",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:44:00+00:00"
-   },
-   {
-    "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company\u2019s Nasdaq-listed stock is plunging.",
-    "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
-    "summary": "Freedom Holding Corp.\u2019s stock falls 25% as SEC alleges fraud against the company and its CEO.",
-    "image": "https://images.mktw.net/im-65749121",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:41:00+00:00"
-   },
-   {
-    "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
-    "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-    "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
-    "image": "https://images.mktw.net/im-94348381",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:30:00+00:00"
-   },
-   {
-    "title": "Bitcoin faces a race against time to prepare for quantum threat",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:28:07+00:00"
-   },
-   {
-    "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-    "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-    "summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:24:04+00:00"
-   },
-   {
-    "title": "The winners and losers of November\u2019s job market, in 3 charts",
-    "link": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
-    "summary": "The Bureau of Labor Statistics\u2019 jobs report released Friday estimates 6,000 job losses",
-    "image": "https://images.mktw.net/im-15380320",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:21:00+00:00"
-   },
-   {
-    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:11:46+00:00"
-   },
-   {
-    "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
-    "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-    "summary": "The recent selloff in the stock market \u201cdoes some of the Fed\u2019s tightening for it,\u201d one portfolio manager said. \u201cA soft payroll number does not.\u201d",
-    "image": "https://images.mktw.net/im-03171916",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T21:07:00+00:00"
-   },
-   {
-    "title": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
-    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-    "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-04T20:51:32+00:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-    "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-    "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T16:42:36-05:00"
-   },
-   {
-    "title": "The Verge\u2019s 2026 holiday gift guide",
-    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T14:27:07-05:00"
-   },
-   {
-    "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
-    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T13:45:03-05:00"
-   },
-   {
-    "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
-    "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-    "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T12:53:03-05:00"
-   },
-   {
-    "title": "Sonos adds iPhone home screen widgets to its iOS app",
-    "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-    "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T11:00:12-05:00"
-   },
-   {
-    "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
-    "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-    "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It\u2019s time for him to go.",
-    "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-04T16:00:00+00:00"
-   },
-   {
-    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-    "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-    "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time.\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T11:00:00-05:00"
-   },
-   {
-    "title": "Uncrustables Is the Nvidia of Snacks",
-    "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-    "summary": "The popular Smucker\u2019s pocket sandwich got a surprise shoutout during Jensen Huang\u2019s congressional testimony. It makes more sense than you might think.",
-    "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-04T15:39:27+00:00"
-   },
-   {
-    "title": "Jensen Huang\u2019s testimony does not compute",
-    "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-    "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T10:03:43-05:00"
-   },
-   {
-    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-    "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-    "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that\u2019s not the case with Google\u2019s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T10:01:58-05:00"
-   },
-   {
-    "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
-    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-04T13:10:00+00:00"
-   },
-   {
-    "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
-    "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
-    "summary": "Thirteen-year-old boys with body anxiety are funneled into \u201crabbit holes of suicide and self-harm content,\u201d according to a report from the Center for Countering Digital Harm.",
-    "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-04T12:00:00+00:00"
-   }
-  ],
   "Top News": [
    {
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-04T21:14:42+00:00"
+    "published": "2026-12-05T03:34:13+00:00"
    },
    {
     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -238,7 +18,16 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-04T21:13:36+00:00"
+    "published": "2026-12-05T02:34:15+00:00"
+   },
+   {
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-04T21:14:42+00:00"
    },
    {
     "title": "Federal court allows Kennedy Center's main building to close for renovations",
@@ -257,15 +46,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-04T20:54:46+00:00"
-   },
-   {
-    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-04T20:13:49+00:00"
    },
    {
     "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
@@ -329,6 +109,226 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-04T12:42:40-05:00"
+   }
+  ],
+  "Markets & Money": [
+   {
+    "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
+    "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+    "image": "https://images.mktw.net/im-97498503",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T03:07:00+00:00"
+   },
+   {
+    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+    "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+    "image": "https://images.mktw.net/im-88911176",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T02:02:00+00:00"
+   },
+   {
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
+    "image": "https://images.mktw.net/im-90868481",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T01:45:00+00:00"
+   },
+   {
+    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+    "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+    "image": "https://images.mktw.net/im-54949922",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-04T23:38:00+00:00"
+   },
+   {
+    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
+    "image": "https://images.mktw.net/im-88187690",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-04T23:30:00+00:00"
+   },
+   {
+    "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "summary": "The company says senior leaders \u201cfailed to set an appropriate tone.\u201d",
+    "image": "https://images.mktw.net/im-02343593",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-04T23:08:00+00:00"
+   },
+   {
+    "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "summary": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+    "image": "https://images.mktw.net/im-90865809",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-04T23:07:00+00:00"
+   },
+   {
+    "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
+    "image": "https://images.mktw.net/im-50910665",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-04T23:01:00+00:00"
+   },
+   {
+    "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-04T22:49:55+00:00"
+   },
+   {
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-04T21:28:07+00:00"
+   },
+   {
+    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-04T21:11:46+00:00"
+   },
+   {
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-04T20:52:36+00:00"
+   }
+  ],
+  "AI & Tech": [
+   {
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T18:32:35-05:00"
+   },
+   {
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T17:57:28-05:00"
+   },
+   {
+    "title": "Drugs aren\u2019t good for everyone",
+    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+    "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T17:57:14-05:00"
+   },
+   {
+    "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+    "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+    "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T16:42:36-05:00"
+   },
+   {
+    "title": "The Verge\u2019s 2026 holiday gift guide",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T14:27:07-05:00"
+   },
+   {
+    "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T13:45:03-05:00"
+   },
+   {
+    "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
+    "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+    "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T12:53:03-05:00"
+   },
+   {
+    "title": "Sonos adds iPhone home screen widgets to its iOS app",
+    "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+    "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-04T11:00:12-05:00"
+   },
+   {
+    "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
+    "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+    "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It\u2019s time for him to go.",
+    "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-04T16:00:00+00:00"
+   },
+   {
+    "title": "Uncrustables Is the Nvidia of Snacks",
+    "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+    "summary": "The popular Smucker\u2019s pocket sandwich got a surprise shoutout during Jensen Huang\u2019s congressional testimony. It makes more sense than you might think.",
+    "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-04T15:39:27+00:00"
+   },
+   {
+    "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-04T13:10:00+00:00"
+   },
+   {
+    "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+    "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+    "summary": "Thirteen-year-old boys with body anxiety are funneled into \u201crabbit holes of suicide and self-harm content,\u201d according to a report from the Center for Countering Digital Harm.",
+    "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-04T12:00:00+00:00"
    }
   ]
  },
