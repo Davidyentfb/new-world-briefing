@@ -1,117 +1,52 @@
 {
- "generated_at": "2026-12-05T12:52:05.328373+00:00",
+ "generated_at": "2026-12-05T21:05:15.037086+00:00",
  "boards": {
-  "Markets & Money": [
-   {
-    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-    "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-    "image": "https://images.mktw.net/im-08560586",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-05T12:30:00+00:00"
-   },
-   {
-    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-    "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-05T12:15:49+00:00"
-   },
-   {
-    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
-    "image": "https://images.mktw.net/im-67672307",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-05T12:15:00+00:00"
-   },
-   {
-    "title": "Trump names Michael Waltz as White House press secretary",
-    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-05T12:01:15+00:00"
-   },
-   {
-    "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
-    "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-    "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-05T12:00:01+00:00"
-   },
-   {
-    "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-    "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-    "summary": "China\u2019s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-05T06:00:01+00:00"
-   },
-   {
-    "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
-    "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-    "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
-    "image": "https://images.mktw.net/im-97498503",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-05T03:07:00+00:00"
-   },
-   {
-    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-    "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-    "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-    "image": "https://images.mktw.net/im-88911176",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-05T02:02:00+00:00"
-   },
-   {
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "summary": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
-    "image": "https://images.mktw.net/im-90868481",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-05T01:45:00+00:00"
-   },
-   {
-    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-    "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-    "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-    "image": "https://images.mktw.net/im-54949922",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T23:38:00+00:00"
-   },
-   {
-    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-    "image": "https://images.mktw.net/im-88187690",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T23:30:00+00:00"
-   },
-   {
-    "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-    "summary": "The company says senior leaders \u201cfailed to set an appropriate tone.\u201d",
-    "image": "https://images.mktw.net/im-02343593",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-04T23:08:00+00:00"
-   }
-  ],
   "Top News": [
+   {
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T21:02:42+00:00"
+   },
+   {
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T20:46:13+00:00"
+   },
+   {
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T20:30:55+00:00"
+   },
+   {
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T20:16:36+00:00"
+   },
+   {
+    "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+    "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T14:27:13-05:00"
+   },
    {
     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
@@ -119,7 +54,52 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-05T12:28:39+00:00"
+    "published": "2026-12-05T19:04:15+00:00"
+   },
+   {
+    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T18:55:01+00:00"
+   },
+   {
+    "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+    "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T13:25:34-05:00"
+   },
+   {
+    "title": "Trump renames California forest after film star John Wayne",
+    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T16:59:38+00:00"
+   },
+   {
+    "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+    "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T09:22:41-05:00"
+   },
+   {
+    "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+    "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T07:39:58-05:00"
    },
    {
     "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
@@ -129,99 +109,200 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-05T07:00:00-05:00"
-   },
+   }
+  ],
+  "Markets & Money": [
    {
-    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T11:46:11+00:00"
-   },
-   {
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T10:59:40+00:00"
-   },
-   {
-    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-    "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+    "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T05:43:08-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T21:00:50+00:00"
    },
    {
-    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-    "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T10:04:08+00:00"
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019ve read that this strategy is not always as successful as it sounds.\u201d",
+    "image": "https://images.mktw.net/im-90868481",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T20:00:00+00:00"
    },
    {
-    "title": "What an expert in good neighboring wishes you'd do for the folks next door",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-    "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+    "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T05:02:00-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T19:53:50+00:00"
    },
    {
-    "title": "For some patients, psychedelic treatment brings new troubles",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "summary": "\u201cHis sister, 50, still lives at home and has never paid for rent, utilities or groceries.\u201d",
+    "image": "https://images.mktw.net/im-59772288",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T19:00:00+00:00"
+   },
+   {
+    "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+    "image": "https://images.mktw.net/im-08451814",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T18:01:00+00:00"
+   },
+   {
+    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
+    "image": "https://images.mktw.net/im-88187690",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T18:00:00+00:00"
+   },
+   {
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T05:00:00-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T16:58:33+00:00"
    },
    {
-    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-    "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+    "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
+    "image": "https://images.mktw.net/im-50910665",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T16:30:00+00:00"
+   },
+   {
+    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+    "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+    "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d",
+    "image": "https://images.mktw.net/im-35031093",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T16:16:00+00:00"
+   },
+   {
+    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
+    "image": "https://images.mktw.net/im-67672307",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-05T16:01:00+00:00"
+   },
+   {
+    "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T05:00:00-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T15:23:35+00:00"
    },
    {
-    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T05:00:00-05:00"
-   },
-   {
-    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-    "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T08:54:40+00:00"
-   },
-   {
-    "title": "Highway tunnel fire in China kills 26, state media reports",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-    "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T06:05:38+00:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-05T15:01:02+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Yo, one of the most pointless apps ever, is back",
+    "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+    "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T15:55:57-05:00"
+   },
+   {
+    "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
+    "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+    "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T15:33:04-05:00"
+   },
+   {
+    "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T14:49:32-05:00"
+   },
+   {
+    "title": "Telepathic Instruments co-founder Charl Laubscher feels \u2018gross\u2019 about how much he relies on Google",
+    "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+    "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T11:00:00-05:00"
+   },
+   {
+    "title": "Hallmark\u2019s PlayStation ornament is a great console replica for just $20",
+    "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+    "summary": "As a child of the \u201990s, I admittedly have a soft spot for Sony\u2019s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That\u2019s probably why Hallmark\u2019s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T10:58:00-05:00"
+   },
+   {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T10:00:00-05:00"
+   },
+   {
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you\u2019d be forgiven for freaking out about rumors that encryption is broken (it\u2019s not).",
+    "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-05T13:00:00+00:00"
+   },
+   {
+    "title": "Solitaire is having a moment",
+    "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+    "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T08:00:00-05:00"
+   },
+   {
+    "title": "A great new app for saving almost anything",
+    "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+    "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-05T08:00:00-05:00"
+   },
    {
     "title": "Scientists Found the Universe\u2019s Oldest \u2018Little Red Dot\u2019 Yet. They Still Don\u2019t Know What It Is",
     "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
@@ -248,87 +329,6 @@
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-05T11:00:00+00:00"
-   },
-   {
-    "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-    "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-    "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-    "image": "https://media.wired.com/photos/6abe14fb3a4c3fd22e420eef/master/pass/Page%20turn%20buttons%20with%20Kindle%20case%20SOURCE%20Julian%20Chokkattu.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-05T10:30:00+00:00"
-   },
-   {
-    "title": "Somebody Made a Better Desktop App for Spotify",
-    "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-    "summary": "If you\u2019re tired of wrestling with Spotify\u2019s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-    "image": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/master/pass/GettyImages-1246534061.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-05T10:00:00+00:00"
-   },
-   {
-    "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-    "link": "https://www.wired.com/story/hungryroot-promo-code/",
-    "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
-    "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-05T06:00:00+00:00"
-   },
-   {
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T18:32:35-05:00"
-   },
-   {
-    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T17:57:28-05:00"
-   },
-   {
-    "title": "Drugs aren\u2019t good for everyone",
-    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-    "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T17:57:14-05:00"
-   },
-   {
-    "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-    "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-    "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T16:42:36-05:00"
-   },
-   {
-    "title": "The Verge\u2019s 2026 holiday gift guide",
-    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T14:27:07-05:00"
-   },
-   {
-    "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
-    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-04T13:45:03-05:00"
    }
   ]
  },
