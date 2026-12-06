@@ -1,117 +1,34 @@
 {
- "generated_at": "2026-12-06T02:32:37.285799+00:00",
+ "generated_at": "2026-12-06T11:18:36.484973+00:00",
  "boards": {
-  "Top News": [
-   {
-    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-    "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T19:28:49-05:00"
-   },
-   {
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T23:09:51+00:00"
-   },
-   {
-    "title": "Young Nigerians going off campus and getting online as social media industry booms",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T17:48:43-05:00"
-   },
-   {
-    "title": "What you need to know about new White House press secretary Mike Waltz",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-    "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T17:01:00-05:00"
-   },
-   {
-    "title": "US military executes Fort Hood attacker by firing squad",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T21:48:29+00:00"
-   },
-   {
-    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T20:46:13+00:00"
-   },
-   {
-    "title": "Greece tax site temporarily taken offline over cyber-attack",
-    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T20:16:36+00:00"
-   },
-   {
-    "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-    "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T14:27:13-05:00"
-   },
-   {
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T19:04:15+00:00"
-   },
-   {
-    "title": "Hezbollah says it is launching political movement to defend its existence",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T18:55:01+00:00"
-   },
-   {
-    "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-    "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-05T13:25:34-05:00"
-   },
-   {
-    "title": "Trump renames California forest after film star John Wayne",
-    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-05T16:59:38+00:00"
-   }
-  ],
   "AI & Tech": [
+   {
+    "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+    "link": "https://www.wired.com/review/akai-mpc-sample/",
+    "summary": "After two months with this sampler, it\u2019s the one I\u2019d recommend to anyone who wants to make beats with something other than their laptop.",
+    "image": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/master/pass/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-06T11:05:00+00:00"
+   },
+   {
+    "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+    "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+    "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars\u2014long assumed to be inert\u2014is constantly changing.",
+    "image": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/master/pass/Mapping-ISM-cr.NASA-Lede.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-06T10:30:00+00:00"
+   },
+   {
+    "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+    "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+    "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn\u2019t even recognize\u2014thriving in a vibrant ecosystem despite being surrounded by concrete.",
+    "image": "https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/master/pass/Climate-Desk-Science-Home-Depot-Thumbnail.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-06T10:00:00+00:00"
+   },
    {
     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -192,36 +109,137 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-05T08:00:00-05:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-06T10:51:18+00:00"
    },
    {
-    "title": "Scientists Found the Universe\u2019s Oldest \u2018Little Red Dot\u2019 Yet. They Still Don\u2019t Know What It Is",
-    "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-    "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-    "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-05T12:00:00+00:00"
+    "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+    "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-06T05:00:00-05:00"
    },
    {
-    "title": "Dyson\u2019s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-    "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-    "summary": "Three months after being taken off shelves, Dyson\u2019s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents\u2014but potentially lost the company millions of dollars.",
-    "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-05T11:30:00+00:00"
+    "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+    "summary": "It's called 23/5 \u2014 and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-06T05:00:00-05:00"
    },
    {
-    "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-    "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-    "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-    "image": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/master/pass/674416897",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-05T11:00:00+00:00"
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-06T04:20:25-05:00"
+   },
+   {
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-06T09:08:08+00:00"
+   },
+   {
+    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-06T03:53:14-05:00"
+   },
+   {
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-06T03:21:21+00:00"
+   },
+   {
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-06T03:04:45+00:00"
+   },
+   {
+    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+    "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T19:28:49-05:00"
+   },
+   {
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T17:48:43-05:00"
+   },
+   {
+    "title": "What you need to know about new White House press secretary Mike Waltz",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+    "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-05T17:01:00-05:00"
+   },
+   {
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-05T21:48:29+00:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+    "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+    "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-06T10:24:14+00:00"
+   },
+   {
+    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+    "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers\u2019 hands, even when operations keep running.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-06T06:00:01+00:00"
+   },
    {
     "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
@@ -304,31 +322,13 @@
     "published": "2026-12-05T16:01:00+00:00"
    },
    {
-    "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-    "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+    "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+    "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-05T15:23:35+00:00"
-   },
-   {
-    "title": "Trump names Michael Waltz as White House press secretary",
-    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-05T15:01:02+00:00"
-   },
-   {
-    "title": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
-    "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-    "image": "https://images.mktw.net/im-72859017",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-05T13:31:00+00:00"
+    "published": "2026-12-05T13:52:30+00:00"
    }
   ]
  },
