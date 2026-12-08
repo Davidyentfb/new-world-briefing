@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:21:52.632224+00:00",
+ "generated_at": "2026-12-08T17:24:26.855022+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -7,38 +7,12 @@
    "role": "Insider",
    "company": "Global Partners LP",
    "ticker": "GLP",
-   "shares": 10386,
-   "price": 40.95,
-   "value": 425320.88,
+   "shares": 7980,
+   "price": 41.09,
+   "value": 327926.0,
    "date": "2026-12-02",
    "filed": "2026-12-02",
    "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000096/0001339396-26-000096-index.html",
-   "buys": 3
-  },
-  {
-   "insider": "Magness Gary D",
-   "role": "10% Owner",
-   "company": "Workhorse Group Inc.",
-   "ticker": "WKHS",
-   "shares": 125080,
-   "price": 2.77,
-   "value": 346960.43,
-   "date": "2026-12-01",
-   "filed": "2026-12-02",
-   "link": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000007/0000941542-26-000007-index.html",
-   "buys": 6
-  },
-  {
-   "insider": "Shiiba Kevin Rikio",
-   "role": "Chief Technology Officer",
-   "company": "Teamshares Inc",
-   "ticker": "TMS",
-   "shares": 77504,
-   "price": 4.27,
-   "value": 330966.96,
-   "date": "2026-11-30",
-   "filed": "2026-12-01",
-   "link": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026076517/0001628280-26-076517-index.html",
    "buys": 2
   },
   {
@@ -46,26 +20,26 @@
    "role": "Director",
    "company": "vTv Therapeutics Inc.",
    "ticker": "VTVT",
-   "shares": 14657,
-   "price": 20.02,
-   "value": 293440.28,
+   "shares": 10219,
+   "price": 20.72,
+   "value": 211721.16,
    "date": "2026-12-02",
    "filed": "2026-12-02",
    "link": "https://www.sec.gov/Archives/edgar/data/1580575/000119312526485487/0001193125-26-485487-index.html",
-   "buys": 12
+   "buys": 8
   },
   {
-   "insider": "Da Shengwei (Sean)",
-   "role": "CEO",
-   "company": "AMC Robotics Corp",
-   "ticker": "AMCI",
-   "shares": 104723,
-   "price": 1.01,
-   "value": 106133.49,
-   "date": "2026-11-30",
-   "filed": "2026-12-01",
-   "link": "https://www.sec.gov/Archives/edgar/data/1937891/000109489126000328/0001094891-26-000328-index.html",
-   "buys": 9
+   "insider": "Magness Gary D",
+   "role": "10% Owner",
+   "company": "Workhorse Group Inc.",
+   "ticker": "WKHS",
+   "shares": 26000,
+   "price": 3.66,
+   "value": 95263.6,
+   "date": "2026-12-01",
+   "filed": "2026-12-02",
+   "link": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000007/0000941542-26-000007-index.html",
+   "buys": 2
   },
   {
    "insider": "Energy Evolution Master Fund, Ltd.",
@@ -85,13 +59,13 @@
    "role": "Director",
    "company": "Cresud Inc",
    "ticker": "CRESY",
-   "shares": 54055,
-   "price": 0.85,
-   "value": 45689.92,
+   "shares": 37507,
+   "price": 0.84,
+   "value": 31458.64,
    "date": "2026-12-02",
    "filed": "2026-12-04",
    "link": "https://www.sec.gov/Archives/edgar/data/1034957/000211976426000044/0002119764-26-000044-index.html",
-   "buys": 3
+   "buys": 2
   },
   {
    "insider": "Waters Bryan W.",
@@ -111,13 +85,13 @@
    "role": "CEO",
    "company": "Starco Brands, Inc.",
    "ticker": "STCB",
-   "shares": 220000,
+   "shares": 200000,
    "price": 0.03,
-   "value": 7560.0,
+   "value": 6940.0,
    "date": "2026-12-01",
    "filed": "2026-12-03",
    "link": "https://www.sec.gov/Archives/edgar/data/1539850/000149315226055179/0001493152-26-055179-index.html",
-   "buys": 3
+   "buys": 2
   }
  ]
 }
