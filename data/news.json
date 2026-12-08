@@ -1,7 +1,308 @@
 {
- "generated_at": "2026-12-07T23:56:15.199541+00:00",
+ "generated_at": "2026-12-08T09:52:25.385921+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T09:33:08+00:00"
+   },
+   {
+    "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T09:05:02+00:00"
+   },
+   {
+    "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+    "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3f/live/61945760-f2da-11f1-8a46-a7ae3d829d66.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T08:09:19+00:00"
+   },
+   {
+    "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+    "summary": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-08T03:04:48-05:00"
+   },
+   {
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T08:04:14+00:00"
+   },
+   {
+    "title": "Two years after Assad, optimism gives way to realism in Syria",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+    "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T05:53:15+00:00"
+   },
+   {
+    "title": "North Koreans told to use app to donate for warships",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+    "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T04:19:33+00:00"
+   },
+   {
+    "title": "Indigenous deaths in custody jump to record level in Australia",
+    "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+    "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T02:28:45+00:00"
+   },
+   {
+    "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+    "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-08T01:09:29+00:00"
+   },
+   {
+    "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+    "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+    "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-07T17:59:54-05:00"
+   },
+   {
+    "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+    "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+    "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-07T16:57:52-05:00"
+   },
+   {
+    "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+    "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+    "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-07T16:38:10-05:00"
+   }
+  ],
+  "Markets & Money": [
+   {
+    "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+    "link": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+    "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+    "image": "https://images.mktw.net/im-97940848",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-08T09:06:00+00:00"
+   },
+   {
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-08T07:53:49+00:00"
+   },
+   {
+    "title": "Treasury yields little changed ahead of Fed\u2019s December meeting",
+    "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+    "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-08T07:17:47+00:00"
+   },
+   {
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+    "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-08T06:31:53+00:00"
+   },
+   {
+    "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+    "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+    "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-08T04:48:03+00:00"
+   },
+   {
+    "title": "U.S. State Department payment system hacked, shut down: NBC",
+    "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+    "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-08T02:33:29+00:00"
+   },
+   {
+    "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
+    "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+    "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+    "image": "https://images.mktw.net/im-56866579",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-08T00:38:00+00:00"
+   },
+   {
+    "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+    "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+    "summary": "It\u2019s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+    "image": "https://images.mktw.net/im-25628055",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-08T00:27:00+00:00"
+   },
+   {
+    "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+    "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+    "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-08T00:00:31+00:00"
+   },
+   {
+    "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+    "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
+    "image": "https://images.mktw.net/im-80217461",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-07T23:15:00+00:00"
+   },
+   {
+    "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+    "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+    "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
+    "image": "https://images.mktw.net/im-49815650",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-07T21:51:00+00:00"
+   },
+   {
+    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
+    "image": "https://images.mktw.net/im-67672307",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-07T21:45:00+00:00"
+   }
+  ],
   "AI & Tech": [
+   {
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
+    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "summary": "Denis Shilov thinks frontier labs are engaging in \u201csafety theater\u201d rather than proper security testing. He thinks his company White Circle offers an alternative.",
+    "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T08:53:06+00:00"
+   },
+   {
+    "title": "Wayfair Coupons: Up to 80% Off December 2026",
+    "link": "https://www.wired.com/story/wayfair-promo-code/",
+    "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+    "image": "https://media.wired.com/photos/67b63b969468ebbf8f0cbc7d/master/pass/WIRED-Coupons-R2_5.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+    "link": "https://www.wired.com/story/nordvpn-coupon/",
+    "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+    "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "50% Off DoorDash Promo Code | December 2026",
+    "link": "https://www.wired.com/story/doordash-promo-code/",
+    "summary": "Explore today\u2019s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+    "image": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "Paramount+ Coupon Codes and Deals for 2026",
+    "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
+    "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+    "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "Peacock Promo Codes: 40% Off December 2026",
+    "link": "https://www.wired.com/story/peacock-promo-code/",
+    "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+    "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+    "link": "https://www.wired.com/story/ulta-coupon/",
+    "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+    "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "Home Depot Promo Codes: 30% Off in December 2026",
+    "link": "https://www.wired.com/story/home-depot-promo-code/",
+    "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-08T06:00:00+00:00"
+   },
+   {
+    "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+    "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+    "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-07T19:40:03-05:00"
+   },
    {
     "title": "Confirmed: Acer and Best Buy\u2019s $1,300 gaming handheld price was too good to be true",
     "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
@@ -28,307 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-07T17:04:32-05:00"
-   },
-   {
-    "title": "The Farmer\u2019s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
-    "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
-    "summary": "My goldendoodle Howie is seldom excited about food. The Farmer\u2019s Dog changed that.",
-    "image": "https://media.wired.com/photos/6b171b10a9841dfc07b9aac6/master/pass/First-Impressions--The-Farmer%E2%80%99s-Dog-Is-a-Ticket-to-Clean-Plate-Club.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-07T22:01:05+00:00"
-   },
-   {
-    "title": "NASA\u2019s First Roman Space Telescope Images Usher in New Era of Astronomy",
-    "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
-    "summary": "Some astronomers were brought to tears by the new images, which they say show how \u201cextraordinarily beautiful the universe really is.\u201d",
-    "image": "https://media.wired.com/photos/6b171afe79f5cdf39d90326e/master/pass/Roman%20Carina%20Cosmic%20Cliffs%20Close-Up.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-07T21:50:54+00:00"
-   },
-   {
-    "title": "The Verge\u2019s favorite holiday gifts that cost $50 or less",
-    "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-    "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-07T16:27:55-05:00"
-   },
-   {
-    "title": "The Fitbit Edge will now automatically turn off its screen when you\u2019re asleep",
-    "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-    "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-07T16:06:34-05:00"
-   },
-   {
-    "title": "Amazon\u2019s Echo Time is back down to its Black Friday price",
-    "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-    "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-07T15:22:14-05:00"
-   },
-   {
-    "title": "Kindle books are getting author commentaries",
-    "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-    "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-07T14:58:19-05:00"
-   },
-   {
-    "title": "Trump\u2019s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
-    "link": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
-    "summary": "The DOJ kept the full details of its deal with TikTok under wraps\u2014even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.",
-    "image": "https://media.wired.com/photos/6b16d4a893c850be093b13ec/master/pass/GettyImages-2306564296.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-07T19:39:53+00:00"
-   },
-   {
-    "title": "The PlayStation 5 is back in stock",
-    "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-    "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-07T14:04:46-05:00"
-   },
-   {
-    "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
-    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography\u2014which hides sensitive data like bank information and state secrets behind exceedingly difficult math\u2014is something you rarely\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-07T18:28:21+00:00"
-   }
-  ],
-  "Markets & Money": [
-   {
-    "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
-    "image": "https://images.mktw.net/im-80217461",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T23:15:00+00:00"
-   },
-   {
-    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-    "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-07T23:07:17+00:00"
-   },
-   {
-    "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-    "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-    "summary": "It\u2019s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-    "image": "https://images.mktw.net/im-25628055",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T23:06:00+00:00"
-   },
-   {
-    "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-    "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-    "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-07T22:55:00+00:00"
-   },
-   {
-    "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-    "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-07T22:19:46+00:00"
-   },
-   {
-    "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-    "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-    "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-    "image": "https://images.mktw.net/im-49815650",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:51:00+00:00"
-   },
-   {
-    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
-    "image": "https://images.mktw.net/im-67672307",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:45:00+00:00"
-   },
-   {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:44:32+00:00"
-   },
-   {
-    "title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-    "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-    "summary": "Micron\u2019s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-    "image": "https://images.mktw.net/im-35358971",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:30:00+00:00"
-   },
-   {
-    "title": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-    "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-    "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-    "image": "https://images.mktw.net/im-38580764",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:27:00+00:00"
-   },
-   {
-    "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-    "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-    "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-    "image": "https://images.mktw.net/im-31372691",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:24:00+00:00"
-   },
-   {
-    "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-    "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-    "summary": "\u201cTesla\u2019s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,\u201d one analyst says.",
-    "image": "https://images.mktw.net/im-99203827",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-07T21:20:00+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-    "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-    "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-07T17:59:54-05:00"
-   },
-   {
-    "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-    "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-07T16:57:52-05:00"
-   },
-   {
-    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-07T21:16:30+00:00"
-   },
-   {
-    "title": "How 23/5 stock trading could change the markets",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-    "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-07T16:13:50-05:00"
-   },
-   {
-    "title": "White House uses $300m in settlement funds for Trump's DC projects",
-    "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-    "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-07T20:59:09+00:00"
-   },
-   {
-    "title": "What we know about New York subway killing of chef Liang Jie Cai",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-07T20:04:54+00:00"
-   },
-   {
-    "title": "Belgian murderer swaps clothes with daughter to escape prison",
-    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-07T17:08:23+00:00"
-   },
-   {
-    "title": "Tesla and SpaceX call off a merger \u2014 at least for now",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-    "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-07T10:38:23-05:00"
-   },
-   {
-    "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-    "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-    "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-07T10:38:13-05:00"
-   },
-   {
-    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-    "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-07T15:21:07+00:00"
-   },
-   {
-    "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-    "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-    "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-07T08:51:42-05:00"
-   },
-   {
-    "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-    "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-07T13:43:25+00:00"
    }
   ]
  },
