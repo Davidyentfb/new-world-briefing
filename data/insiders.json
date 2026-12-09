@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-08T17:24:26.855022+00:00",
+ "generated_at": "2026-12-09T03:00:49.097807+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
+  {
+   "insider": "Sousa Mauad Bruno",
+   "role": "Director",
+   "company": "Aura Minerals Inc.",
+   "ticker": "AUGO",
+   "shares": 50000,
+   "price": 70.57,
+   "value": 3528500.0,
+   "date": "2026-12-07",
+   "filed": "2026-12-08",
+   "link": "https://www.sec.gov/Archives/edgar/data/1468642/000211790526000060/0002117905-26-000060-index.html",
+   "buys": 1
+  },
   {
    "insider": "Global GP LLC",
    "role": "Insider",
    "company": "Global Partners LP",
    "ticker": "GLP",
-   "shares": 7980,
-   "price": 41.09,
-   "value": 327926.0,
+   "shares": 2980,
+   "price": 41.2,
+   "value": 122776.0,
    "date": "2026-12-02",
    "filed": "2026-12-02",
    "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000096/0001339396-26-000096-index.html",
-   "buys": 2
+   "buys": 1
   },
   {
    "insider": "Baker Bros. Advisors LP",
    "role": "Director",
    "company": "vTv Therapeutics Inc.",
    "ticker": "VTVT",
-   "shares": 10219,
-   "price": 20.72,
-   "value": 211721.16,
+   "shares": 3281,
+   "price": 22.77,
+   "value": 74703.3,
    "date": "2026-12-02",
    "filed": "2026-12-02",
    "link": "https://www.sec.gov/Archives/edgar/data/1580575/000119312526485487/0001193125-26-485487-index.html",
-   "buys": 8
-  },
-  {
-   "insider": "Magness Gary D",
-   "role": "10% Owner",
-   "company": "Workhorse Group Inc.",
-   "ticker": "WKHS",
-   "shares": 26000,
-   "price": 3.66,
-   "value": 95263.6,
-   "date": "2026-12-01",
-   "filed": "2026-12-02",
-   "link": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000007/0000941542-26-000007-index.html",
-   "buys": 2
+   "buys": 6
   },
   {
    "insider": "Energy Evolution Master Fund, Ltd.",
@@ -55,16 +55,16 @@
    "buys": 3
   },
   {
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "company": "Cresud Inc",
-   "ticker": "CRESY",
-   "shares": 37507,
-   "price": 0.84,
-   "value": 31458.64,
-   "date": "2026-12-02",
-   "filed": "2026-12-04",
-   "link": "https://www.sec.gov/Archives/edgar/data/1034957/000211976426000044/0002119764-26-000044-index.html",
+   "insider": "Brinton Jon",
+   "role": "Chief Revenue Officer",
+   "company": "Crexendo, Inc.",
+   "ticker": "CXDO",
+   "shares": 5000,
+   "price": 4.69,
+   "value": 23450.0,
+   "date": "2026-12-08",
+   "filed": "2026-12-08",
+   "link": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000135/0001075736-26-000135-index.html",
    "buys": 2
   },
   {
@@ -81,17 +81,17 @@
    "buys": 5
   },
   {
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "company": "Starco Brands, Inc.",
-   "ticker": "STCB",
-   "shares": 200000,
-   "price": 0.03,
-   "value": 6940.0,
-   "date": "2026-12-01",
-   "filed": "2026-12-03",
-   "link": "https://www.sec.gov/Archives/edgar/data/1539850/000149315226055179/0001493152-26-055179-index.html",
-   "buys": 2
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "company": "Cresud Inc",
+   "ticker": "CRESY",
+   "shares": 14077,
+   "price": 0.82,
+   "value": 11543.14,
+   "date": "2026-12-02",
+   "filed": "2026-12-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1034957/000211976426000044/0002119764-26-000044-index.html",
+   "buys": 1
   }
  ]
 }
