@@ -1,117 +1,198 @@
 {
- "generated_at": "2026-12-08T21:42:18.629937+00:00",
+ "generated_at": "2026-12-09T06:21:36.226254+00:00",
  "boards": {
   "Markets & Money": [
    {
-    "title": "Congress scrambles to avoid government shutdown looming days away",
-    "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-    "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+    "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T21:38:30+00:00"
+    "published": "2026-12-09T06:03:11+00:00"
    },
    {
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-    "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+    "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+    "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T21:36:51+00:00"
+    "published": "2026-12-09T06:00:01+00:00"
    },
    {
-    "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
-    "image": "https://images.mktw.net/im-75736016",
-    "source": "MarketWatch",
+    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+    "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+    "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+    "image": "",
+    "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T21:30:00+00:00"
+    "published": "2026-12-09T04:59:38+00:00"
    },
    {
-    "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
-    "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-    "summary": "S&P 500\u2019s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-    "image": "https://images.mktw.net/im-61603256",
-    "source": "MarketWatch",
+    "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+    "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+    "summary": "Multiple Megaspeed executives were reportedly in contact with China\u2019s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+    "image": "",
+    "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T21:26:00+00:00"
+    "published": "2026-12-09T04:12:45+00:00"
    },
    {
-    "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "summary": "\u201cWe tried emailing his uncle to ask why we didn\u2019t get our money, but he won\u2019t call or email us back.\u201d",
-    "image": "https://images.mktw.net/im-80217461",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-08T21:15:00+00:00"
-   },
-   {
-    "title": "How to stop money anxiety from ruining your holidays \u2014 without ignoring your finances",
+    "title": "How to stop money anxiety from ruining your holidays",
     "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
     "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
     "image": "https://images.mktw.net/im-66131414",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-08T20:40:00+00:00"
+    "published": "2026-12-09T04:08:00+00:00"
    },
    {
-    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-    "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-    "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+    "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T20:29:54+00:00"
+    "published": "2026-12-09T03:58:35+00:00"
    },
    {
-    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-    "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-    "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-    "image": "https://images.mktw.net/im-82187961",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-08T19:56:00+00:00"
-   },
-   {
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+    "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+    "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T19:52:12+00:00"
+    "published": "2026-12-09T03:01:08+00:00"
    },
    {
-    "title": "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
-    "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-    "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever \u2014 and that\u2019s not entirely a bad thing.",
-    "image": "https://images.mktw.net/im-788567",
+    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+    "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+    "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d",
+    "image": "https://images.mktw.net/im-35031093",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-08T19:43:00+00:00"
+    "published": "2026-12-09T02:30:00+00:00"
    },
    {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+    "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-08T19:42:28+00:00"
+    "published": "2026-12-09T02:19:47+00:00"
    },
    {
-    "title": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
-    "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-    "image": "https://images.mktw.net/im-72859017",
+    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d",
+    "image": "https://images.mktw.net/im-67672307",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-08T19:12:00+00:00"
+    "published": "2026-12-09T02:15:00+00:00"
+   },
+   {
+    "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+    "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+    "summary": "The yoga-wear maker trimmed its full-year forecast, citing \u201csofter sales trends during the Cyber Five period.\u201d",
+    "image": "https://images.mktw.net/im-08165460",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-09T01:03:00+00:00"
+   },
+   {
+    "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+    "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+    "summary": "\u201cHe was with a man in a black suit, asking her to sign a document.\u201d",
+    "image": "https://images.mktw.net/im-10602864",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-09T00:31:00+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Rover Promo Codes and Referral Deals for December 2026",
+    "link": "https://www.wired.com/story/rover-promo-code/",
+    "summary": "Score your Rover promo code for December 2026.",
+    "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Walmart Promo Codes: 20% Off for December 2026",
+    "link": "https://www.wired.com/story/top-walmart-promo-codes/",
+    "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
+    "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Udemy Coupon Codes: 20% Off December 2026",
+    "link": "https://www.wired.com/story/udemy-promo-code/",
+    "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
+    "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Instacart Promo Code: $15 Off | December 2026",
+    "link": "https://www.wired.com/story/instacart-promo/code/",
+    "summary": "Find the best Instacart promo code for massive savings in December 2026.",
+    "image": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Expedia Coupons: 50% Off",
+    "link": "https://www.wired.com/story/expedia-coupon/",
+    "summary": "Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.",
+    "image": "https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Best Buy Discount Codes: 60% Off",
+    "link": "https://www.wired.com/story/best-buy-discount-code/",
+    "summary": "Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.",
+    "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Whoop Promo Codes: 20% Off This December 2026",
+    "link": "https://www.wired.com/story/whoop-promo-code/",
+    "summary": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.",
+    "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "eBay Coupons: 20% Off in December 2026",
+    "link": "https://www.wired.com/story/ebay-coupon-code/",
+    "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+    "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-09T06:00:00+00:00"
+   },
+   {
+    "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+    "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+    "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2278635657.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-08T17:37:20-05:00"
+   },
    {
     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
@@ -138,90 +219,45 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-08T15:34:50-05:00"
-   },
-   {
-    "title": "With battery, MagSafe and kickstand, Mophie\u2019s Juice Pack Extreme is the do-it-all iPhone case",
-    "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-    "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-08T15:31:25-05:00"
-   },
-   {
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-08T14:40:46-05:00"
-   },
-   {
-    "title": "Vampire Survivors is joining Netflix\u2019s TV games lineup",
-    "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-    "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&#038;strip=all&#038;crop=0,10.5,100,89.5",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-08T14:23:46-05:00"
-   },
-   {
-    "title": "A data center trade group set new standards for companies",
-    "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-    "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-08T13:46:52-05:00"
-   },
-   {
-    "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
-    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-08T13:21:20-05:00"
-   },
-   {
-    "title": "Google Wants AI Art to Grow Up\u2014and Hired an Ex-Apple Designer to Lead the Effort",
-    "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-    "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-08T17:00:00+00:00"
-   },
-   {
-    "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
-    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go\u2014says the model will\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-08T17:00:00+00:00"
-   },
-   {
-    "title": "Energy Systems for the Future",
-    "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-    "summary": "",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-08T15:54:39+00:00"
-   },
-   {
-    "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
-    "link": "https://www.wired.com/story/best-college-laptops/",
-    "summary": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.",
-    "image": "https://media.wired.com/photos/6a2884080d6aa02c6a8ce0e6/master/pass/The-Best-Laptops-for-College-Students.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-08T14:30:00+00:00"
    }
   ],
   "Top News": [
+   {
+    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-09T02:54:35+00:00"
+   },
+   {
+    "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+    "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-08T20:05:27-05:00"
+   },
+   {
+    "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+    "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+    "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-08T19:00:54-05:00"
+   },
+   {
+    "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+    "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote \u2014 and easier to purge their voter rolls close to Election Day.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-08T17:56:49-05:00"
+   },
    {
     "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
     "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
@@ -230,15 +266,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-08T15:34:56-05:00"
-   },
-   {
-    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-08T19:31:06+00:00"
    },
    {
     "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
@@ -302,33 +329,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-08T16:56:50+00:00"
-   },
-   {
-    "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-    "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-    "summary": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-08T10:48:09-05:00"
-   },
-   {
-    "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-    "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-08T15:16:32+00:00"
-   },
-   {
-    "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-    "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-08T08:59:29-05:00"
    }
   ]
  },
