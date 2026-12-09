@@ -1,84 +1,84 @@
 {
- "generated_at": "2026-12-09T06:21:36.226254+00:00",
+ "generated_at": "2026-12-09T21:29:28.753402+00:00",
  "quotes": [
   {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 50738.8,
-   "change": 318.2,
-   "change_pct": 0.63,
+   "price": 50735.17,
+   "change": -3.63,
+   "change_pct": -0.01,
    "currency": "USD"
   },
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7257.08,
-   "change": 34.54,
-   "change_pct": 0.48,
+   "price": 7258.07,
+   "change": 0.99,
+   "change_pct": 0.01,
    "currency": "USD"
   },
   {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 24026.105,
-   "change": 200.07,
-   "change_pct": 0.84,
+   "price": 24063.383,
+   "change": 37.28,
+   "change_pct": 0.16,
    "currency": "USD"
   },
   {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 129.86,
-   "change": -1.01,
-   "change_pct": -0.77,
+   "price": 132.82,
+   "change": 2.96,
+   "change_pct": 2.28,
    "currency": "USD"
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 354.05,
-   "change": 4.59,
-   "change_pct": 1.31,
+   "price": 352.27,
+   "change": -1.78,
+   "change_pct": -0.5,
    "currency": "USD"
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 476.88,
-   "change": 18.31,
-   "change_pct": 3.99,
+   "price": 457.89,
+   "change": -18.99,
+   "change_pct": -3.98,
    "currency": "USD"
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
-   "price": 364.7,
-   "change": -3.42,
-   "change_pct": -0.93,
+   "price": 349.02,
+   "change": -15.68,
+   "change_pct": -4.3,
    "currency": "USD"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 47569.49,
-   "change": 275.11,
-   "change_pct": 0.58,
+   "price": 50114.95,
+   "change": 2820.57,
+   "change_pct": 5.96,
    "currency": "USD"
   },
   {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3780.6,
-   "change": -16.5,
-   "change_pct": -0.43,
+   "price": 3862.8,
+   "change": 65.7,
+   "change_pct": 1.73,
    "currency": "USD"
   },
   {
    "symbol": "CL=F",
    "name": "Crude Oil",
-   "price": 82.07,
-   "change": -0.22,
-   "change_pct": -0.27,
+   "price": 82.33,
+   "change": 0.04,
+   "change_pct": 0.05,
    "currency": "USD"
   }
  ]
