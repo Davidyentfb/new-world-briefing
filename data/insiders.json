@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-09T19:37:14.600637+00:00",
+ "generated_at": "2026-12-10T11:56:20.367942+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
+  {
+   "insider": "APMH Invest A/S",
+   "role": "10% Owner",
+   "company": "Noble Corp plc",
+   "ticker": "NE",
+   "shares": 900000,
+   "price": 39.86,
+   "value": 35873662.2,
+   "date": "2026-12-08",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1895262/000095010326019036/0000950103-26-019036-index.html",
+   "buys": 3
+  },
   {
    "insider": "Sousa Mauad Bruno",
    "role": "Director",
@@ -16,43 +29,69 @@
    "buys": 1
   },
   {
-   "insider": "Global GP LLC",
-   "role": "Insider",
-   "company": "Global Partners LP",
-   "ticker": "GLP",
-   "shares": 2980,
-   "price": 41.2,
-   "value": 122776.0,
-   "date": "2026-12-02",
-   "filed": "2026-12-02",
-   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000096/0001339396-26-000096-index.html",
+   "insider": "Morris W Howard",
+   "role": "Director",
+   "company": "Virtus Investment Partners, Inc.",
+   "ticker": "VRTS",
+   "shares": 2036.913,
+   "price": 110.95,
+   "value": 226000.22,
+   "date": "2026-12-07",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/883237/000138526626000010/0001385266-26-000010-index.html",
+   "buys": 3
+  },
+  {
+   "insider": "Hulls Chris",
+   "role": "Director",
+   "company": "Life360, Inc.",
+   "ticker": "LIF",
+   "shares": 66031,
+   "price": 2.53,
+   "value": 167058.43,
+   "date": "2026-12-08",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000209/0001581760-26-000209-index.html",
    "buys": 1
   },
   {
-   "insider": "Baker Bros. Advisors LP",
+   "insider": "Reed Scott A.",
    "role": "Director",
-   "company": "vTv Therapeutics Inc.",
-   "ticker": "VTVT",
-   "shares": 3281,
-   "price": 22.77,
-   "value": 74703.3,
-   "date": "2026-12-02",
-   "filed": "2026-12-02",
-   "link": "https://www.sec.gov/Archives/edgar/data/1580575/000119312526485487/0001193125-26-485487-index.html",
-   "buys": 6
+   "company": "C1 Fund Inc.",
+   "ticker": "CFND",
+   "shares": 50000,
+   "price": 1.55,
+   "value": 77300.0,
+   "date": "2026-12-04",
+   "filed": "2026-12-07",
+   "link": "https://www.sec.gov/Archives/edgar/data/2044327/000110465926135305/0001104659-26-135305-index.html",
+   "buys": 2
+  },
+  {
+   "insider": "Adams Timothy P.",
+   "role": "Director",
+   "company": "SS Innovations International, Inc.",
+   "ticker": "SSII",
+   "shares": 30100,
+   "price": 1.32,
+   "value": 39880.0,
+   "date": "2026-12-08",
+   "filed": "2026-12-08",
+   "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026127737/0001213900-26-127737-index.html",
+   "buys": 5
   },
   {
    "insider": "Energy Evolution Master Fund, Ltd.",
    "role": "10% Owner",
    "company": "Empire Petroleum Corp",
    "ticker": "EP",
-   "shares": 18675,
-   "price": 3.19,
-   "value": 59516.72,
+   "shares": 10800,
+   "price": 3.21,
+   "value": 34618.33,
    "date": "2026-12-04",
    "filed": "2026-12-04",
    "link": "https://www.sec.gov/Archives/edgar/data/887396/000107261326000947/0001072613-26-000947-index.html",
-   "buys": 3
+   "buys": 2
   },
   {
    "insider": "Brinton Jon",
@@ -72,26 +111,13 @@
    "role": "Director",
    "company": "Galaxy Gaming, Inc.",
    "ticker": "GLXZ",
-   "shares": 11500,
-   "price": 1.63,
-   "value": 18758.31,
+   "shares": 9300,
+   "price": 1.64,
+   "value": 15238.31,
    "date": "2026-12-03",
    "filed": "2026-12-04",
    "link": "https://www.sec.gov/Archives/edgar/data/13156/000119312526488229/0001193125-26-488229-index.html",
-   "buys": 5
-  },
-  {
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "company": "Cresud Inc",
-   "ticker": "CRESY",
-   "shares": 14077,
-   "price": 0.82,
-   "value": 11543.14,
-   "date": "2026-12-02",
-   "filed": "2026-12-04",
-   "link": "https://www.sec.gov/Archives/edgar/data/1034957/000211976426000044/0002119764-26-000044-index.html",
-   "buys": 1
+   "buys": 3
   }
  ]
 }
