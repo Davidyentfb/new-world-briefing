@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:56:20.367942+00:00",
+ "generated_at": "2026-12-11T04:57:27.127230+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -16,6 +16,19 @@
    "buys": 3
   },
   {
+   "insider": "Coliseum Capital Management, LLC",
+   "role": "Director",
+   "company": "Universal Technical Institute Inc",
+   "ticker": "UTI",
+   "shares": 1547546,
+   "price": 21.01,
+   "value": 32518081.7,
+   "date": "2026-12-10",
+   "filed": "2026-12-10",
+   "link": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.html",
+   "buys": 4
+  },
+  {
    "insider": "Sousa Mauad Bruno",
    "role": "Director",
    "company": "Aura Minerals Inc.",
@@ -27,6 +40,45 @@
    "filed": "2026-12-08",
    "link": "https://www.sec.gov/Archives/edgar/data/1468642/000211790526000060/0002117905-26-000060-index.html",
    "buys": 1
+  },
+  {
+   "insider": "Africk Andrew",
+   "role": "Director",
+   "company": "Cvd Equipment Corp",
+   "ticker": "CVV",
+   "shares": 90867,
+   "price": 4.45,
+   "value": 404035.3,
+   "date": "2026-12-08",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.html",
+   "buys": 2
+  },
+  {
+   "insider": "Global GP LLC",
+   "role": "Insider",
+   "company": "Global Partners LP",
+   "ticker": "GLP",
+   "shares": 7338,
+   "price": 40.27,
+   "value": 295513.52,
+   "date": "2026-12-09",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000100/0001339396-26-000100-index.html",
+   "buys": 3
+  },
+  {
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "company": "Agora, Inc.",
+   "ticker": "API",
+   "shares": 77846,
+   "price": 3.28,
+   "value": 255067.19,
+   "date": "2026-12-09",
+   "filed": "2026-12-10",
+   "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526492627/0001193125-26-492627-index.html",
+   "buys": 2
   },
   {
    "insider": "Morris W Howard",
@@ -68,6 +120,19 @@
    "buys": 2
   },
   {
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "ticker": "WSBK",
+   "shares": 3760,
+   "price": 14.14,
+   "value": 53166.4,
+   "date": "2026-12-09",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
+   "buys": 4
+  },
+  {
    "insider": "Adams Timothy P.",
    "role": "Director",
    "company": "SS Innovations International, Inc.",
@@ -81,19 +146,6 @@
    "buys": 5
   },
   {
-   "insider": "Energy Evolution Master Fund, Ltd.",
-   "role": "10% Owner",
-   "company": "Empire Petroleum Corp",
-   "ticker": "EP",
-   "shares": 10800,
-   "price": 3.21,
-   "value": 34618.33,
-   "date": "2026-12-04",
-   "filed": "2026-12-04",
-   "link": "https://www.sec.gov/Archives/edgar/data/887396/000107261326000947/0001072613-26-000947-index.html",
-   "buys": 2
-  },
-  {
    "insider": "Brinton Jon",
    "role": "Chief Revenue Officer",
    "company": "Crexendo, Inc.",
@@ -105,19 +157,6 @@
    "filed": "2026-12-08",
    "link": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000135/0001075736-26-000135-index.html",
    "buys": 2
-  },
-  {
-   "insider": "Waters Bryan W.",
-   "role": "Director",
-   "company": "Galaxy Gaming, Inc.",
-   "ticker": "GLXZ",
-   "shares": 9300,
-   "price": 1.64,
-   "value": 15238.31,
-   "date": "2026-12-03",
-   "filed": "2026-12-04",
-   "link": "https://www.sec.gov/Archives/edgar/data/13156/000119312526488229/0001193125-26-488229-index.html",
-   "buys": 3
   }
  ]
 }
