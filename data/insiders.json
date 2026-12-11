@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:57:27.127230+00:00",
+ "generated_at": "2026-12-11T22:37:50.855111+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -40,6 +40,19 @@
    "filed": "2026-12-08",
    "link": "https://www.sec.gov/Archives/edgar/data/1468642/000211790526000060/0002117905-26-000060-index.html",
    "buys": 1
+  },
+  {
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "company": "Atlassian Corp",
+   "ticker": "TEAM",
+   "shares": 13400,
+   "price": 131.05,
+   "value": 1756069.01,
+   "date": "2026-12-10",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/0001666120-26-000053-index.html",
+   "buys": 7
   },
   {
    "insider": "Africk Andrew",
@@ -120,17 +133,17 @@
    "buys": 2
   },
   {
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "ticker": "WSBK",
-   "shares": 3760,
-   "price": 14.14,
-   "value": 53166.4,
-   "date": "2026-12-09",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
-   "buys": 4
+   "insider": "Haas G Hunter IV",
+   "role": "Chief Financial Officer",
+   "company": "Bimini Capital Management, Inc.",
+   "ticker": "BMNM",
+   "shares": 15164,
+   "price": 2.72,
+   "value": 41300.0,
+   "date": "2026-12-10",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/1275477/000143774926039513/0001437749-26-039513-index.html",
+   "buys": 6
   },
   {
    "insider": "Adams Timothy P.",
@@ -144,19 +157,6 @@
    "filed": "2026-12-08",
    "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026127737/0001213900-26-127737-index.html",
    "buys": 5
-  },
-  {
-   "insider": "Brinton Jon",
-   "role": "Chief Revenue Officer",
-   "company": "Crexendo, Inc.",
-   "ticker": "CXDO",
-   "shares": 5000,
-   "price": 4.69,
-   "value": 23450.0,
-   "date": "2026-12-08",
-   "filed": "2026-12-08",
-   "link": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000135/0001075736-26-000135-index.html",
-   "buys": 2
   }
  ]
 }
