@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:37:50.855111+00:00",
+ "generated_at": "2026-12-12T12:50:02.211986+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -55,6 +55,19 @@
    "buys": 7
   },
   {
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "company": "Agora, Inc.",
+   "ticker": "API",
+   "shares": 137926,
+   "price": 3.34,
+   "value": 460643.68,
+   "date": "2026-12-11",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526494930/0001193125-26-494930-index.html",
+   "buys": 4
+  },
+  {
    "insider": "Africk Andrew",
    "role": "Director",
    "company": "Cvd Equipment Corp",
@@ -79,19 +92,6 @@
    "filed": "2026-12-09",
    "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000100/0001339396-26-000100-index.html",
    "buys": 3
-  },
-  {
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "company": "Agora, Inc.",
-   "ticker": "API",
-   "shares": 77846,
-   "price": 3.28,
-   "value": 255067.19,
-   "date": "2026-12-09",
-   "filed": "2026-12-10",
-   "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526492627/0001193125-26-492627-index.html",
-   "buys": 2
   },
   {
    "insider": "Morris W Howard",
@@ -120,19 +120,6 @@
    "buys": 1
   },
   {
-   "insider": "Reed Scott A.",
-   "role": "Director",
-   "company": "C1 Fund Inc.",
-   "ticker": "CFND",
-   "shares": 50000,
-   "price": 1.55,
-   "value": 77300.0,
-   "date": "2026-12-04",
-   "filed": "2026-12-07",
-   "link": "https://www.sec.gov/Archives/edgar/data/2044327/000110465926135305/0001104659-26-135305-index.html",
-   "buys": 2
-  },
-  {
    "insider": "Haas G Hunter IV",
    "role": "Chief Financial Officer",
    "company": "Bimini Capital Management, Inc.",
@@ -144,6 +131,19 @@
    "filed": "2026-12-11",
    "link": "https://www.sec.gov/Archives/edgar/data/1275477/000143774926039513/0001437749-26-039513-index.html",
    "buys": 6
+  },
+  {
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "ticker": "WSBK",
+   "shares": 2820,
+   "price": 14.24,
+   "value": 40147.4,
+   "date": "2026-12-09",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
+   "buys": 3
   },
   {
    "insider": "Adams Timothy P.",
