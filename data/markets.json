@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:26:30.013193+00:00",
+ "generated_at": "2026-12-13T02:11:20.985980+00:00",
  "quotes": [
   {
    "symbol": "^DJI",
@@ -21,7 +21,7 @@
    "symbol": "^IXIC",
    "name": "Nasdaq",
    "price": 23587.96,
-   "change": 253.62,
+   "change": 253.66,
    "change_pct": 1.09,
    "currency": "USD"
   },
@@ -60,9 +60,9 @@
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 47714.65,
-   "change": 780.18,
-   "change_pct": 1.66,
+   "price": 47868.53,
+   "change": 267.06,
+   "change_pct": 0.56,
    "currency": "USD"
   },
   {
