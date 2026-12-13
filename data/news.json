@@ -1,117 +1,198 @@
 {
- "generated_at": "2026-12-13T02:11:20.985980+00:00",
+ "generated_at": "2026-12-13T16:23:54.560824+00:00",
  "boards": {
   "Top News": [
    {
-    "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-    "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-13T02:09:38+00:00"
-   },
-   {
-    "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-13T00:13:23+00:00"
-   },
-   {
-    "title": "500 applications and no luck: A top student's battle to find a job in China",
-    "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-12T22:59:55+00:00"
-   },
-   {
-    "title": "How poetry can help you when you have a beauty emergency",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-    "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+    "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+    "summary": "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-12T17:35:43-05:00"
+    "published": "2026-12-13T11:15:09-05:00"
    },
    {
-    "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-    "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+    "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+    "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-12T17:33:45-05:00"
+    "published": "2026-12-13T07:45:12-05:00"
    },
    {
-    "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
-    "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+    "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+    "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-12T15:20:28-05:00"
+    "published": "2026-12-13T07:04:23-05:00"
    },
    {
-    "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-    "summary": "Three days of national mourning have been declared after the overnight explosion in Bari\u010d near Belgrade.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+    "title": "Protest against Israel's new government leads to arrests",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+    "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-13T06:52:27-05:00"
+   },
+   {
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-12T19:36:43+00:00"
+    "published": "2026-12-13T11:33:40+00:00"
    },
    {
-    "title": "Belgium's prime minister resigns after failed budget negotiations",
-    "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-12T19:03:04+00:00"
+    "published": "2026-12-13T10:38:08+00:00"
    },
    {
-    "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-    "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
+    "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+    "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-12T13:21:24-05:00"
+    "published": "2026-12-13T05:00:00-05:00"
    },
    {
-    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-    "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+    "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+    "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-12T09:05:15-05:00"
+    "published": "2026-12-13T05:00:00-05:00"
    },
    {
-    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+    "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+    "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-13T05:00:00-05:00"
+   },
+   {
+    "title": "New law bans Japanese princess from becoming empress, prompting protests",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+    "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-13T04:07:25-05:00"
+   },
+   {
+    "title": "What we know about the deadly Serbia factory blast",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-12T13:56:31+00:00"
+    "published": "2026-12-13T06:34:05+00:00"
    },
    {
-    "title": "Perspective: Let the woman have her lobster salad!",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
-    "summary": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched back.",
-    "image": "",
-    "source": "NPR",
+    "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+    "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-12T08:00:00-05:00"
+    "published": "2026-12-13T04:13:21+00:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
+    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+    "image": "https://images.mktw.net/im-86144657",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T15:56:00+00:00"
+   },
+   {
+    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T15:46:31+00:00"
+   },
+   {
+    "title": "Micron could bump Nvidia as the S&P 500\u2019s top profit grower this year. Its next big test is this week.",
+    "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+    "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+    "image": "https://images.mktw.net/im-68787435",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T15:00:00+00:00"
+   },
+   {
+    "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+    "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T14:50:37+00:00"
+   },
+   {
+    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
+    "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+    "summary": "Financial markets are flashing several warning signs about the U.S. economy\u2019s resilience.",
+    "image": "https://images.mktw.net/im-41533031",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T14:00:00+00:00"
+   },
+   {
+    "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T13:40:54+00:00"
+   },
+   {
+    "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+    "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+    "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T13:37:55+00:00"
+   },
+   {
+    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+    "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T13:00:01+00:00"
+   },
+   {
+    "title": "AI is changing how shoppers find gifts this holiday season",
+    "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+    "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T13:00:01+00:00"
+   },
    {
     "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
@@ -138,90 +219,108 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-12T22:30:00+00:00"
-   },
-   {
-    "title": "Trump signs funding bill to avoid government shutdown",
-    "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-    "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-12T22:01:53+00:00"
-   },
-   {
-    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-    "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-    "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-12T20:28:14+00:00"
-   },
-   {
-    "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-    "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-    "image": "https://images.mktw.net/im-16896310",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T19:50:00+00:00"
-   },
-   {
-    "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-    "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-    "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-    "image": "https://images.mktw.net/im-56232384",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T19:16:00+00:00"
-   },
-   {
-    "title": "These investors didn\u2019t blink when their retirement accounts fell 30%",
-    "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-    "summary": "Lessons about whether to \u201csell or stay\u201d as prices fall off a cliff.",
-    "image": "https://images.mktw.net/im-51188040",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T18:41:00+00:00"
-   },
-   {
-    "title": "Medicaid work-rule \u2018grace period\u2019 allows millions to keep health insurance for now",
-    "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-    "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-    "image": "https://images.mktw.net/im-72496932",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T18:28:00+00:00"
-   },
-   {
-    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-12T18:00:01+00:00"
-   },
-   {
-    "title": "I inherited my dad\u2019s Roth IRA five years ago. When did the clock start for me to empty it?",
-    "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-    "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-    "image": "https://images.mktw.net/im-40723611",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T17:57:00+00:00"
-   },
-   {
-    "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
-    "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-    "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-12T16:28:45+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Nintendo\u2019s Switch 2 Sports Resort bundle is $30 off for the holidays",
+    "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+    "summary": "If you\u2019re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you\u2019re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T10:34:23-05:00"
+   },
+   {
+    "title": "My favorite albums of 2026",
+    "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+    "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T10:30:00-05:00"
+   },
+   {
+    "title": "Sega wants players to vote on what franchise to bring back in 2027",
+    "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+    "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its\u2026",
+    "image": "",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T10:28:44-05:00"
+   },
+   {
+    "title": "Boox\u2019s Picco takes the tiny e-reader crown",
+    "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "summary": "Boox\u2019s phone-sized Palma was one of the first pocketable e-readers, and Xteink\u2019s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox\u2019s attempt to compete with Xteink\u2019s e-readers by trading Android for simplified\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T10:00:00-05:00"
+   },
+   {
+    "title": "Why I\u2019m returning the hottest cameras of the year",
+    "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+    "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T09:00:00-05:00"
+   },
+   {
+    "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+    "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here.\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T08:00:00-05:00"
+   },
+   {
+    "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+    "link": "https://www.wired.com/review/rocco-essential-fridge/",
+    "summary": "The brand\u2019s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+    "image": "https://media.wired.com/photos/6b1c7c578b9c6b8f1b91ea78/master/pass/Review--Rocco-Essential-Fridge.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-13T12:04:00+00:00"
+   },
+   {
+    "title": "They Started a Threads Community for Black \u2018Gilded Age\u2019 Fans. They Want to Keep It That Way",
+    "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+    "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users\u2014but white people want in.",
+    "image": "https://media.wired.com/photos/6b1ae21bd1aff5e4ba11da98/master/pass/culture_white_people_black_threads.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-13T12:00:00+00:00"
+   },
+   {
+    "title": "I Tried Google\u2019s Nano Banana 3\u2014and AI\u2019s Editing Era Is Officially Here",
+    "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "summary": "Google\u2019s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision\u2014making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-13T11:30:00+00:00"
+   },
+   {
+    "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+    "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+    "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
+    "image": "https://media.wired.com/photos/6b1c514f482bc7fa53c74737/master/pass/Dyson-Gifting-Sale--Save-Hundreds-on-Our-Favorite-Vacuums-and-Hair-Tools.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-13T10:45:00+00:00"
+   },
+   {
+    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+    "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+    "summary": "\u201cThere\u2019s nothing more exciting for a scientific field than a moment of crisis,\u201d said one origins-of-life expert. \u201cThat\u2019s when I think breakthroughs happen.\u201d",
+    "image": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/master/pass/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-13T10:00:00+00:00"
+   },
    {
     "title": "Researchers derailed AI cyberattacks with video games",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -230,105 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-12T14:13:02-05:00"
-   },
-   {
-    "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-    "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-    "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console\u2019s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T13:00:00-05:00"
-   },
-   {
-    "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
-    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T12:24:57-05:00"
-   },
-   {
-    "title": "Ledger tells Taproot users to move funds",
-    "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-    "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T12:20:14-05:00"
-   },
-   {
-    "title": "Boys Noize on his tech obsessions and investing in yourself",
-    "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-    "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T11:00:00-05:00"
-   },
-   {
-    "title": "Why the SpaceX-Tesla merger fell apart",
-    "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-    "summary": "Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal to cover Tesla. He&#8217;s here to talk about one of the biggest surprises in Elon Musk&#8217;s world in a while: the proposed merger between SpaceX and\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T10:00:00-05:00"
-   },
-   {
-    "title": "Teenage Engineering\u2019s KO-Amp is almost a knockout",
-    "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-    "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T09:00:00-05:00"
-   },
-   {
-    "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
-    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she\u2019s thinking about this moment of hacks, outages, and fear.",
-    "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-12T13:00:00+00:00"
-   },
-   {
-    "title": "Time to get back into Fortnite",
-    "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-    "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T08:00:00-05:00"
-   },
-   {
-    "title": "\u2018Zombie Planets\u2019 Appear to Harbor Life, but That May Be an Illusion",
-    "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-    "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet\u2019s atmosphere can be deceiving.",
-    "image": "https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/master/pass/trappist.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-12T12:00:00+00:00"
-   },
-   {
-    "title": "The Arctic Gets a Failing Report Card for 2026",
-    "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-    "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-    "image": "https://media.wired.com/photos/6b1a63147618cd7046ba42b2/master/pass/GettyImages-1288858789.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-12T11:30:00+00:00"
-   },
-   {
-    "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-    "link": "https://www.wired.com/story/gifts-for-book-lovers/",
-    "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-    "image": "https://media.wired.com/photos/6b1c5006ed0a34c06bb348b8/master/pass/The-Best-Gifts-for-Book-Lovers,-According-to-an-Avid-Reader.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-12T11:04:00+00:00"
    }
   ]
  },
