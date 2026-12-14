@@ -1,7 +1,189 @@
 {
- "generated_at": "2026-12-13T16:23:54.560824+00:00",
+ "generated_at": "2026-12-14T06:37:55.196295+00:00",
  "boards": {
+  "Markets & Money": [
+   {
+    "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
+    "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T06:28:19+00:00"
+   },
+   {
+    "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+    "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+    "summary": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T06:27:40+00:00"
+   },
+   {
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+    "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T06:25:38+00:00"
+   },
+   {
+    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+    "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T04:25:20+00:00"
+   },
+   {
+    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T03:39:23+00:00"
+   },
+   {
+    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+    "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T03:17:35+00:00"
+   },
+   {
+    "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+    "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+    "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-14T03:13:05+00:00"
+   },
+   {
+    "title": "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
+    "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+    "summary": "In an exclusive interview with CNBC\u2019s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the \u201cKorea discount.\u201d",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-13T23:00:01+00:00"
+   },
+   {
+    "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
+    "image": "https://images.mktw.net/im-83587290",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T18:15:00+00:00"
+   },
+   {
+    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+    "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
+    "image": "https://images.mktw.net/im-33581610",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T18:00:00+00:00"
+   },
+   {
+    "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
+    "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "summary": "\u201cI finally decided on two separate brokerage accounts.\u201d",
+    "image": "https://images.mktw.net/im-93027223",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T17:30:00+00:00"
+   },
+   {
+    "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
+    "image": "https://images.mktw.net/im-75736016",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-13T17:00:00+00:00"
+   }
+  ],
   "Top News": [
+   {
+    "title": "Burnham will call out Putin if he joins G20 via video",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-14T01:18:38+00:00"
+   },
+   {
+    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-14T01:08:02+00:00"
+   },
+   {
+    "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+    "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-13T17:28:54-05:00"
+   },
+   {
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-13T20:59:41+00:00"
+   },
+   {
+    "title": "Journey drummer Deen Castronovo dies aged 62",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-13T20:10:42+00:00"
+   },
+   {
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff76/live/da07a8b0-f752-11f1-8195-9b194497d3ab.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-13T19:02:42+00:00"
+   },
+   {
+    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+    "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-13T18:45:13+00:00"
+   },
+   {
+    "title": "New York Archbishop named among Pope Leo's first new cardinals",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+    "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-13T12:58:29-05:00"
+   },
    {
     "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
     "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
@@ -37,191 +219,18 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-13T06:52:27-05:00"
-   },
-   {
-    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-    "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-13T11:33:40+00:00"
-   },
-   {
-    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-    "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-13T10:38:08+00:00"
-   },
-   {
-    "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-    "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-13T05:00:00-05:00"
-   },
-   {
-    "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
-    "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-13T05:00:00-05:00"
-   },
-   {
-    "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-    "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-13T05:00:00-05:00"
-   },
-   {
-    "title": "New law bans Japanese princess from becoming empress, prompting protests",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-    "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-13T04:07:25-05:00"
-   },
-   {
-    "title": "What we know about the deadly Serbia factory blast",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-13T06:34:05+00:00"
-   },
-   {
-    "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-    "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-    "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-13T04:13:21+00:00"
-   }
-  ],
-  "Markets & Money": [
-   {
-    "title": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-    "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-    "image": "https://images.mktw.net/im-86144657",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-13T15:56:00+00:00"
-   },
-   {
-    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-    "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-    "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-13T15:46:31+00:00"
-   },
-   {
-    "title": "Micron could bump Nvidia as the S&P 500\u2019s top profit grower this year. Its next big test is this week.",
-    "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-    "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-    "image": "https://images.mktw.net/im-68787435",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-13T15:00:00+00:00"
-   },
-   {
-    "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-    "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-    "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-13T14:50:37+00:00"
-   },
-   {
-    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
-    "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-    "summary": "Financial markets are flashing several warning signs about the U.S. economy\u2019s resilience.",
-    "image": "https://images.mktw.net/im-41533031",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-13T14:00:00+00:00"
-   },
-   {
-    "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-13T13:40:54+00:00"
-   },
-   {
-    "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-    "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-    "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-13T13:37:55+00:00"
-   },
-   {
-    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-    "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-    "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-13T13:00:01+00:00"
-   },
-   {
-    "title": "AI is changing how shoppers find gifts this holiday season",
-    "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-    "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-13T13:00:01+00:00"
-   },
-   {
-    "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
-    "image": "https://images.mktw.net/im-83587290",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T23:00:00+00:00"
-   },
-   {
-    "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
-    "image": "https://images.mktw.net/im-75736016",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T22:45:00+00:00"
-   },
-   {
-    "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
-    "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-    "summary": "\u201cI finally decided on two separate brokerage accounts.\u201d",
-    "image": "https://images.mktw.net/im-93027223",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-12T22:30:00+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Justice made more music for GTA VI than the rest of their albums combined",
+    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-13T14:43:13-05:00"
+   },
    {
     "title": "Nintendo\u2019s Switch 2 Sports Resort bundle is $30 off for the holidays",
     "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
@@ -320,15 +329,6 @@
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-13T10:00:00+00:00"
-   },
-   {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-12T14:13:02-05:00"
    }
   ]
  },
