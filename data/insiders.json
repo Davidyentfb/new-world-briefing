@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-13T07:12:30.568440+00:00",
+ "generated_at": "2026-12-14T02:51:11.587661+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
+  {
+   "insider": "APMH Invest A/S",
+   "role": "10% Owner",
+   "company": "Noble Corp plc",
+   "ticker": "NE",
+   "shares": 900000,
+   "price": 39.86,
+   "value": 35873662.2,
+   "date": "2026-12-08",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1895262/000095010326019036/0000950103-26-019036-index.html",
+   "buys": 3
+  },
   {
    "insider": "Coliseum Capital Management, LLC",
    "role": "Director",
@@ -144,19 +157,6 @@
    "filed": "2026-12-08",
    "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026127737/0001213900-26-127737-index.html",
    "buys": 5
-  },
-  {
-   "insider": "Brinton Jon",
-   "role": "Chief Revenue Officer",
-   "company": "Crexendo, Inc.",
-   "ticker": "CXDO",
-   "shares": 5000,
-   "price": 4.69,
-   "value": 23450.0,
-   "date": "2026-12-08",
-   "filed": "2026-12-08",
-   "link": "https://www.sec.gov/Archives/edgar/data/1075736/000107573626000135/0001075736-26-000135-index.html",
-   "buys": 2
   }
  ]
 }
