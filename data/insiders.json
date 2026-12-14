@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:51:11.587661+00:00",
+ "generated_at": "2026-12-14T23:47:49.171345+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -81,19 +81,6 @@
    "buys": 2
   },
   {
-   "insider": "Global GP LLC",
-   "role": "Insider",
-   "company": "Global Partners LP",
-   "ticker": "GLP",
-   "shares": 7338,
-   "price": 40.27,
-   "value": 295513.52,
-   "date": "2026-12-09",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000100/0001339396-26-000100-index.html",
-   "buys": 3
-  },
-  {
    "insider": "Morris W Howard",
    "role": "Director",
    "company": "Virtus Investment Partners, Inc.",
@@ -105,6 +92,19 @@
    "filed": "2026-12-09",
    "link": "https://www.sec.gov/Archives/edgar/data/883237/000138526626000010/0001385266-26-000010-index.html",
    "buys": 3
+  },
+  {
+   "insider": "Global GP LLC",
+   "role": "Insider",
+   "company": "Global Partners LP",
+   "ticker": "GLP",
+   "shares": 5000,
+   "price": 40.38,
+   "value": 201900.0,
+   "date": "2026-12-09",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000100/0001339396-26-000100-index.html",
+   "buys": 2
   },
   {
    "insider": "Hulls Chris",
@@ -120,6 +120,32 @@
    "buys": 1
   },
   {
+   "insider": "Perry Griffin",
+   "role": "Director",
+   "company": "Granite Ridge Resources, Inc.",
+   "ticker": "GRNT",
+   "shares": 20000,
+   "price": 4.74,
+   "value": 94800.0,
+   "date": "2026-12-11",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026078761/0001628280-26-078761-index.html",
+   "buys": 1
+  },
+  {
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "company": "American Shared Hospital Services",
+   "ticker": "AMS",
+   "shares": 56782,
+   "price": 0.91,
+   "value": 51671.62,
+   "date": "2026-12-11",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/744825/000143774926039755/0001437749-26-039755-index.html",
+   "buys": 2
+  },
+  {
    "insider": "Haas G Hunter IV",
    "role": "Chief Financial Officer",
    "company": "Bimini Capital Management, Inc.",
@@ -131,32 +157,6 @@
    "filed": "2026-12-11",
    "link": "https://www.sec.gov/Archives/edgar/data/1275477/000143774926039513/0001437749-26-039513-index.html",
    "buys": 6
-  },
-  {
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "ticker": "WSBK",
-   "shares": 2820,
-   "price": 14.24,
-   "value": 40147.4,
-   "date": "2026-12-09",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
-   "buys": 3
-  },
-  {
-   "insider": "Adams Timothy P.",
-   "role": "Director",
-   "company": "SS Innovations International, Inc.",
-   "ticker": "SSII",
-   "shares": 30100,
-   "price": 1.32,
-   "value": 39880.0,
-   "date": "2026-12-08",
-   "filed": "2026-12-08",
-   "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026127737/0001213900-26-127737-index.html",
-   "buys": 5
   }
  ]
 }
