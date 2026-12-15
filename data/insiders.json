@@ -1,20 +1,7 @@
 {
- "generated_at": "2026-12-14T23:47:49.171345+00:00",
+ "generated_at": "2026-12-15T17:27:25.783622+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
-  {
-   "insider": "APMH Invest A/S",
-   "role": "10% Owner",
-   "company": "Noble Corp plc",
-   "ticker": "NE",
-   "shares": 900000,
-   "price": 39.86,
-   "value": 35873662.2,
-   "date": "2026-12-08",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/1895262/000095010326019036/0000950103-26-019036-index.html",
-   "buys": 3
-  },
   {
    "insider": "Coliseum Capital Management, LLC",
    "role": "Director",
@@ -29,17 +16,17 @@
    "buys": 4
   },
   {
-   "insider": "Sousa Mauad Bruno",
-   "role": "Director",
-   "company": "Aura Minerals Inc.",
-   "ticker": "AUGO",
-   "shares": 50000,
-   "price": 70.57,
-   "value": 3528500.0,
-   "date": "2026-12-07",
-   "filed": "2026-12-08",
-   "link": "https://www.sec.gov/Archives/edgar/data/1468642/000211790526000060/0002117905-26-000060-index.html",
-   "buys": 1
+   "insider": "APMH Invest A/S",
+   "role": "10% Owner",
+   "company": "Noble Corp plc",
+   "ticker": "NE",
+   "shares": 400000,
+   "price": 40.45,
+   "value": 16178662.2,
+   "date": "2026-12-08",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1895262/000095010326019036/0000950103-26-019036-index.html",
+   "buys": 2
   },
   {
    "insider": "Cannon-Brookes Michael",
@@ -66,32 +53,6 @@
    "filed": "2026-12-11",
    "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526494930/0001193125-26-494930-index.html",
    "buys": 4
-  },
-  {
-   "insider": "Africk Andrew",
-   "role": "Director",
-   "company": "Cvd Equipment Corp",
-   "ticker": "CVV",
-   "shares": 90867,
-   "price": 4.45,
-   "value": 404035.3,
-   "date": "2026-12-08",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.html",
-   "buys": 2
-  },
-  {
-   "insider": "Morris W Howard",
-   "role": "Director",
-   "company": "Virtus Investment Partners, Inc.",
-   "ticker": "VRTS",
-   "shares": 2036.913,
-   "price": 110.95,
-   "value": 226000.22,
-   "date": "2026-12-07",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/883237/000138526626000010/0001385266-26-000010-index.html",
-   "buys": 3
   },
   {
    "insider": "Global GP LLC",
@@ -133,6 +94,19 @@
    "buys": 1
   },
   {
+   "insider": "Africk Andrew",
+   "role": "Director",
+   "company": "Cvd Equipment Corp",
+   "ticker": "CVV",
+   "shares": 18350,
+   "price": 4.63,
+   "value": 84960.5,
+   "date": "2026-12-08",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.html",
+   "buys": 1
+  },
+  {
    "insider": "Stachowiak Raymond C",
    "role": "Executive Chairman",
    "company": "American Shared Hospital Services",
@@ -156,6 +130,32 @@
    "date": "2026-12-10",
    "filed": "2026-12-11",
    "link": "https://www.sec.gov/Archives/edgar/data/1275477/000143774926039513/0001437749-26-039513-index.html",
+   "buys": 6
+  },
+  {
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "ticker": "WSBK",
+   "shares": 1880,
+   "price": 14.39,
+   "value": 27062.6,
+   "date": "2026-12-09",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
+   "buys": 2
+  },
+  {
+   "insider": "Keenan Walter C",
+   "role": "Director",
+   "company": "Lument Finance Trust, Inc.",
+   "ticker": "LFT",
+   "shares": 1760,
+   "price": 13.19,
+   "value": 23219.39,
+   "date": "2026-12-11",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1547546/000164030926000018/0001640309-26-000018-index.html",
    "buys": 6
   }
  ]
