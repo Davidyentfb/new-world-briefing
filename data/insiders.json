@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:27:25.783622+00:00",
+ "generated_at": "2026-12-16T21:06:23.189066+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -7,25 +7,12 @@
    "role": "Director",
    "company": "Universal Technical Institute Inc",
    "ticker": "UTI",
-   "shares": 1547546,
-   "price": 21.01,
-   "value": 32518081.7,
+   "shares": 1308158,
+   "price": 20.97,
+   "value": 27438387.2,
    "date": "2026-12-10",
    "filed": "2026-12-10",
    "link": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.html",
-   "buys": 4
-  },
-  {
-   "insider": "APMH Invest A/S",
-   "role": "10% Owner",
-   "company": "Noble Corp plc",
-   "ticker": "NE",
-   "shares": 400000,
-   "price": 40.45,
-   "value": 16178662.2,
-   "date": "2026-12-08",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/1895262/000095010326019036/0000950103-26-019036-index.html",
    "buys": 2
   },
   {
@@ -33,25 +20,38 @@
    "role": "CEO, Co-Founder",
    "company": "Atlassian Corp",
    "ticker": "TEAM",
-   "shares": 13400,
-   "price": 131.05,
-   "value": 1756069.01,
-   "date": "2026-12-10",
-   "filed": "2026-12-11",
-   "link": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/0001666120-26-000053-index.html",
-   "buys": 7
+   "shares": 26800,
+   "price": 128.53,
+   "value": 3444662.71,
+   "date": "2026-12-11",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/0001666120-26-000054-index.html",
+   "buys": 13
   },
   {
    "insider": "Zhao Bin",
    "role": "Chief Executive Officer",
    "company": "Agora, Inc.",
    "ticker": "API",
-   "shares": 137926,
-   "price": 3.34,
-   "value": 460643.68,
+   "shares": 99205,
+   "price": 3.37,
+   "value": 334231.23,
    "date": "2026-12-11",
    "filed": "2026-12-11",
    "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526494930/0001193125-26-494930-index.html",
+   "buys": 3
+  },
+  {
+   "insider": "Cohen David Seth",
+   "role": "Director",
+   "company": "Precipio, Inc.",
+   "ticker": "PRPO",
+   "shares": 5586,
+   "price": 22.65,
+   "value": 126509.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
    "buys": 4
   },
   {
@@ -59,25 +59,12 @@
    "role": "Insider",
    "company": "Global Partners LP",
    "ticker": "GLP",
-   "shares": 5000,
-   "price": 40.38,
-   "value": 201900.0,
+   "shares": 2500,
+   "price": 40.29,
+   "value": 100725.0,
    "date": "2026-12-09",
    "filed": "2026-12-09",
    "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000100/0001339396-26-000100-index.html",
-   "buys": 2
-  },
-  {
-   "insider": "Hulls Chris",
-   "role": "Director",
-   "company": "Life360, Inc.",
-   "ticker": "LIF",
-   "shares": 66031,
-   "price": 2.53,
-   "value": 167058.43,
-   "date": "2026-12-08",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000209/0001581760-26-000209-index.html",
    "buys": 1
   },
   {
@@ -91,19 +78,6 @@
    "date": "2026-12-11",
    "filed": "2026-12-14",
    "link": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026078761/0001628280-26-078761-index.html",
-   "buys": 1
-  },
-  {
-   "insider": "Africk Andrew",
-   "role": "Director",
-   "company": "Cvd Equipment Corp",
-   "ticker": "CVV",
-   "shares": 18350,
-   "price": 4.63,
-   "value": 84960.5,
-   "date": "2026-12-08",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.html",
    "buys": 1
   },
   {
@@ -133,19 +107,6 @@
    "buys": 6
   },
   {
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "ticker": "WSBK",
-   "shares": 1880,
-   "price": 14.39,
-   "value": 27062.6,
-   "date": "2026-12-09",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
-   "buys": 2
-  },
-  {
    "insider": "Keenan Walter C",
    "role": "Director",
    "company": "Lument Finance Trust, Inc.",
@@ -157,6 +118,45 @@
    "filed": "2026-12-14",
    "link": "https://www.sec.gov/Archives/edgar/data/1547546/000164030926000018/0001640309-26-000018-index.html",
    "buys": 6
+  },
+  {
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "ticker": "WSBK",
+   "shares": 940,
+   "price": 14.51,
+   "value": 13639.4,
+   "date": "2026-12-09",
+   "filed": "2026-12-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
+   "buys": 1
+  },
+  {
+   "insider": "Burleson Gene E",
+   "role": "Director",
+   "company": "Regional Health Properties, Inc",
+   "ticker": "RHEP",
+   "shares": 9550,
+   "price": 0.8,
+   "value": 7642.55,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1004724/000149315226056887/0001493152-26-056887-index.html",
+   "buys": 3
+  },
+  {
+   "insider": "Liu Chang",
+   "role": "Chief Executive Officer",
+   "company": "17 Education & Technology Group Inc.",
+   "ticker": "YQ",
+   "shares": 1033,
+   "price": 2.35,
+   "value": 2430.34,
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526498589/0001193125-26-498589-index.html",
+   "buys": 1
   }
  ]
 }
