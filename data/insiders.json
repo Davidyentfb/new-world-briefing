@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:09:15.457134+00:00",
+ "generated_at": "2026-12-17T22:08:37.371836+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -42,19 +42,6 @@
    "buys": 1
   },
   {
-   "insider": "Levy Paul S",
-   "role": "Director",
-   "company": "ContextLogic Holdings Inc.",
-   "ticker": "LOGC",
-   "shares": 65443,
-   "price": 14.79,
-   "value": 967809.26,
-   "date": "2026-12-16",
-   "filed": "2026-12-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526499802/0001193125-26-499802-index.html",
-   "buys": 3
-  },
-  {
    "insider": "Zhao Bin",
    "role": "Chief Executive Officer",
    "company": "Agora, Inc.",
@@ -72,13 +59,13 @@
    "role": "Director",
    "company": "Precipio, Inc.",
    "ticker": "PRPO",
-   "shares": 7966,
-   "price": 23.05,
-   "value": 183629.0,
+   "shares": 5586,
+   "price": 22.65,
+   "value": 126509.0,
    "date": "2026-12-15",
    "filed": "2026-12-15",
    "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
-   "buys": 5
+   "buys": 4
   },
   {
    "insider": "Stachowiak Raymond C",
@@ -130,6 +117,19 @@
    "date": "2026-12-11",
    "filed": "2026-12-14",
    "link": "https://www.sec.gov/Archives/edgar/data/1547546/000164030926000018/0001640309-26-000018-index.html",
+   "buys": 6
+  },
+  {
+   "insider": "Matergia Ralph A",
+   "role": "Director",
+   "company": "Norwood Financial Corp",
+   "ticker": "NWFL",
+   "shares": 740,
+   "price": 30.59,
+   "value": 22640.19,
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "link": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526500974/0001193125-26-500974-index.html",
    "buys": 6
   },
   {
