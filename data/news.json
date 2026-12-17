@@ -1,117 +1,25 @@
 {
- "generated_at": "2026-12-17T01:23:49.295642+00:00",
+ "generated_at": "2026-12-17T07:44:41.588054+00:00",
  "boards": {
-  "Markets & Money": [
-   {
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
-    "image": "https://images.mktw.net/im-33581610",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-17T01:16:00+00:00"
-   },
-   {
-    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
-    "image": "https://images.mktw.net/im-40530185",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-17T01:15:00+00:00"
-   },
-   {
-    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-17T00:52:38+00:00"
-   },
-   {
-    "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-    "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-    "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-    "image": "https://images.mktw.net/im-58162765",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T23:27:00+00:00"
-   },
-   {
-    "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-    "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T23:18:14+00:00"
-   },
-   {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T23:10:02+00:00"
-   },
-   {
-    "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-    "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-    "image": "https://images.mktw.net/im-59621753",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T22:48:00+00:00"
-   },
-   {
-    "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-    "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an \u201calready heavy\u201d backdrop for Nvidia investors.",
-    "image": "https://images.mktw.net/im-63949548",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T22:46:00+00:00"
-   },
-   {
-    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-    "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-    "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T22:45:46+00:00"
-   },
-   {
-    "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T22:44:02+00:00"
-   },
-   {
-    "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-    "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-    "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-    "image": "https://images.mktw.net/im-40268001",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T21:54:00+00:00"
-   },
-   {
-    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-    "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-    "summary": "The S&P 500 is down around 5% so far this month",
-    "image": "https://images.mktw.net/im-97681715",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T21:41:00+00:00"
-   }
-  ],
   "Top News": [
+   {
+    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T07:32:21+00:00"
+   },
+   {
+    "title": "Trump vetoes second Epstein transparency bill",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+    "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-17T00:26:09-05:00"
+   },
    {
     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
@@ -119,7 +27,25 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-17T01:00:52+00:00"
+    "published": "2026-12-17T04:43:02+00:00"
+   },
+   {
+    "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+    "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T02:00:49+00:00"
+   },
+   {
+    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T00:59:09+00:00"
    },
    {
     "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
@@ -183,45 +109,155 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-16T15:51:51-05:00"
-   },
+   }
+  ],
+  "Markets & Money": [
    {
-    "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T19:26:16+00:00"
-   },
-   {
-    "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-    "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one \u2014 and now, social media can't get enough.",
+    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T13:37:36-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T07:29:23+00:00"
    },
    {
-    "title": "Florida couple charged after pet raccoon kills baby at nursery",
-    "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T17:46:06+00:00"
+    "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
+    "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+    "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T06:00:01+00:00"
    },
    {
-    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-    "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T17:45:34+00:00"
+    "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T05:07:40+00:00"
+   },
+   {
+    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+    "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:34:16+00:00"
+   },
+   {
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "summary": "\u201cI cannot get my head around spending.\u201d",
+    "image": "https://images.mktw.net/im-38260927",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:30:00+00:00"
+   },
+   {
+    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+    "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
+    "image": "https://images.mktw.net/im-33581610",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:16:00+00:00"
+   },
+   {
+    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
+    "image": "https://images.mktw.net/im-40530185",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:15:00+00:00"
+   },
+   {
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:14:18+00:00"
+   },
+   {
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T00:52:38+00:00"
+   },
+   {
+    "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T00:01:01+00:00"
+   },
+   {
+    "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+    "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+    "image": "https://images.mktw.net/im-58162765",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-16T23:27:00+00:00"
+   },
+   {
+    "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
+    "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-16T23:18:14+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Home Depot Promo Codes: 30% Off in December 2026",
+    "link": "https://www.wired.com/story/home-depot-promo-code/",
+    "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-17T06:00:00+00:00"
+   },
+   {
+    "title": "Pura Promo Codes: $20 Off December 2026",
+    "link": "https://www.wired.com/story/pura-promo-code/",
+    "summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
+    "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-17T06:00:00+00:00"
+   },
+   {
+    "title": "Dermstore Coupons: 25% Off for December 2026",
+    "link": "https://www.wired.com/story/dermstore-promo-code/",
+    "summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
+    "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-17T06:00:00+00:00"
+   },
+   {
+    "title": "ABT Promo Codes & Discounts for December 2026",
+    "link": "https://www.wired.com/story/abt-promo-code/",
+    "summary": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
+    "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-17T06:00:00+00:00"
+   },
    {
     "title": "My AI Agents Are Starting to Anticipate My Needs, and I\u2019m Scared",
     "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
@@ -293,42 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-16T13:20:59-05:00"
-   },
-   {
-    "title": "Even Apple can\u2019t make \u2018health age\u2019 a good idea",
-    "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-    "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T13:00:00-05:00"
-   },
-   {
-    "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
-    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-16T14:10:00+00:00"
-   },
-   {
-    "title": "Bots have taken over the internet. The data confirms it",
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-16T14:00:00+00:00"
-   },
-   {
-    "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-    "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-    "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
-    "image": "https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/master/pass/Steil-01.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-16T13:57:42+00:00"
    }
   ]
  },
