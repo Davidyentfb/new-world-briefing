@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:06:23.189066+00:00",
+ "generated_at": "2026-12-17T05:56:59.174263+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -7,65 +7,91 @@
    "role": "Director",
    "company": "Universal Technical Institute Inc",
    "ticker": "UTI",
-   "shares": 1308158,
-   "price": 20.97,
-   "value": 27438387.2,
+   "shares": 792790,
+   "price": 20.8,
+   "value": 16487177.96,
    "date": "2026-12-10",
    "filed": "2026-12-10",
    "link": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.html",
-   "buys": 2
+   "buys": 1
   },
   {
    "insider": "Cannon-Brookes Michael",
    "role": "CEO, Co-Founder",
    "company": "Atlassian Corp",
    "ticker": "TEAM",
-   "shares": 26800,
-   "price": 128.53,
-   "value": 3444662.71,
-   "date": "2026-12-11",
-   "filed": "2026-12-14",
-   "link": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/0001666120-26-000054-index.html",
-   "buys": 13
+   "shares": 13400,
+   "price": 131.05,
+   "value": 1756069.01,
+   "date": "2026-12-10",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000053/0001666120-26-000053-index.html",
+   "buys": 7
+  },
+  {
+   "insider": "Kieser Brian Joseph",
+   "role": "Interim CEO",
+   "company": "Nexgel, Inc.",
+   "ticker": "NXGL",
+   "shares": 202693,
+   "price": 5.5,
+   "value": 1114811.5,
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057031/0001493152-26-057031-index.html",
+   "buys": 1
+  },
+  {
+   "insider": "Levy Paul S",
+   "role": "Director",
+   "company": "ContextLogic Holdings Inc.",
+   "ticker": "LOGC",
+   "shares": 65443,
+   "price": 14.79,
+   "value": 967809.26,
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526499802/0001193125-26-499802-index.html",
+   "buys": 3
   },
   {
    "insider": "Zhao Bin",
    "role": "Chief Executive Officer",
    "company": "Agora, Inc.",
    "ticker": "API",
-   "shares": 99205,
-   "price": 3.37,
-   "value": 334231.23,
+   "shares": 60080,
+   "price": 3.42,
+   "value": 205576.49,
    "date": "2026-12-11",
    "filed": "2026-12-11",
    "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526494930/0001193125-26-494930-index.html",
-   "buys": 3
+   "buys": 2
   },
   {
    "insider": "Cohen David Seth",
    "role": "Director",
    "company": "Precipio, Inc.",
    "ticker": "PRPO",
-   "shares": 5586,
-   "price": 22.65,
-   "value": 126509.0,
+   "shares": 7966,
+   "price": 23.05,
+   "value": 183629.0,
    "date": "2026-12-15",
    "filed": "2026-12-15",
    "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
-   "buys": 4
+   "buys": 5
   },
   {
-   "insider": "Global GP LLC",
-   "role": "Insider",
-   "company": "Global Partners LP",
-   "ticker": "GLP",
-   "shares": 2500,
-   "price": 40.29,
-   "value": 100725.0,
-   "date": "2026-12-09",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000100/0001339396-26-000100-index.html",
-   "buys": 1
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "company": "American Shared Hospital Services",
+   "ticker": "AMS",
+   "shares": 127278,
+   "price": 0.94,
+   "value": 119287.92,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040049/0001437749-26-040049-index.html",
+   "buys": 4
   },
   {
    "insider": "Perry Griffin",
@@ -79,19 +105,6 @@
    "filed": "2026-12-14",
    "link": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026078761/0001628280-26-078761-index.html",
    "buys": 1
-  },
-  {
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "company": "American Shared Hospital Services",
-   "ticker": "AMS",
-   "shares": 56782,
-   "price": 0.91,
-   "value": 51671.62,
-   "date": "2026-12-11",
-   "filed": "2026-12-14",
-   "link": "https://www.sec.gov/Archives/edgar/data/744825/000143774926039755/0001437749-26-039755-index.html",
-   "buys": 2
   },
   {
    "insider": "Haas G Hunter IV",
@@ -120,17 +133,17 @@
    "buys": 6
   },
   {
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "ticker": "WSBK",
-   "shares": 940,
-   "price": 14.51,
-   "value": 13639.4,
-   "date": "2026-12-09",
-   "filed": "2026-12-09",
-   "link": "https://www.sec.gov/Archives/edgar/data/2047235/000119312526491874/0001193125-26-491874-index.html",
-   "buys": 1
+   "insider": "Warbington Timothy",
+   "role": "President & CEO",
+   "company": "Creative Medical Technology Holdings, Inc.",
+   "ticker": "CELZ",
+   "shares": 15000,
+   "price": 0.53,
+   "value": 7890.19,
+   "date": "2026-12-15-05:00",
+   "filed": "2026-12-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1187953/000147793226007595/0001477932-26-007595-index.html",
+   "buys": 5
   },
   {
    "insider": "Burleson Gene E",
@@ -144,19 +157,6 @@
    "filed": "2026-12-15",
    "link": "https://www.sec.gov/Archives/edgar/data/1004724/000149315226056887/0001493152-26-056887-index.html",
    "buys": 3
-  },
-  {
-   "insider": "Liu Chang",
-   "role": "Chief Executive Officer",
-   "company": "17 Education & Technology Group Inc.",
-   "ticker": "YQ",
-   "shares": 1033,
-   "price": 2.35,
-   "value": 2430.34,
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526498589/0001193125-26-498589-index.html",
-   "buys": 1
   }
  ]
 }
