@@ -1,7 +1,88 @@
 {
- "generated_at": "2026-12-16T19:38:18.482223+00:00",
+ "generated_at": "2026-12-17T01:23:49.295642+00:00",
  "boards": {
   "Markets & Money": [
+   {
+    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+    "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
+    "image": "https://images.mktw.net/im-33581610",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:16:00+00:00"
+   },
+   {
+    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
+    "image": "https://images.mktw.net/im-40530185",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T01:15:00+00:00"
+   },
+   {
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T00:52:38+00:00"
+   },
+   {
+    "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+    "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+    "image": "https://images.mktw.net/im-58162765",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-16T23:27:00+00:00"
+   },
+   {
+    "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
+    "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-16T23:18:14+00:00"
+   },
+   {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-16T23:10:02+00:00"
+   },
+   {
+    "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+    "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+    "image": "https://images.mktw.net/im-59621753",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-16T22:48:00+00:00"
+   },
+   {
+    "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+    "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an \u201calready heavy\u201d backdrop for Nvidia investors.",
+    "image": "https://images.mktw.net/im-63949548",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-16T22:46:00+00:00"
+   },
+   {
+    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+    "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+    "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-16T22:45:46+00:00"
+   },
    {
     "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
     "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
@@ -9,126 +90,108 @@
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-16T19:37:50+00:00"
+    "published": "2026-12-16T22:44:02+00:00"
    },
    {
-    "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
-    "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-    "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T19:33:04+00:00"
-   },
-   {
-    "title": "A massive trade just happened in Anthropic. Watch Options Action live",
-    "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-    "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T19:31:42+00:00"
-   },
-   {
-    "title": "Missed RMDs cost Americans over $1 billion a year. Here\u2019s an easy fix.",
-    "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-    "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
-    "image": "https://images.mktw.net/im-64287415",
+    "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
+    "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+    "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+    "image": "https://images.mktw.net/im-40268001",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-16T19:12:00+00:00"
+    "published": "2026-12-16T21:54:00+00:00"
    },
    {
-    "title": "Here\u2019s how to get your spark back at work",
-    "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-    "summary": "U.S. worker engagement fell to 29% this year \u2014 the lowest it\u2019s been since 2011.",
-    "image": "https://images.mktw.net/im-24318172",
+    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+    "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+    "summary": "The S&P 500 is down around 5% so far this month",
+    "image": "https://images.mktw.net/im-97681715",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-16T19:04:00+00:00"
-   },
-   {
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:52:01+00:00"
-   },
-   {
-    "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-    "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-    "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
-    "image": "https://images.mktw.net/im-98106607",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:49:00+00:00"
-   },
-   {
-    "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-    "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-    "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:44:55+00:00"
-   },
-   {
-    "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-    "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-    "summary": "Is bitcoin\u2019s slump an AI-driven existential threat or just normal market noise?",
-    "image": "https://images.mktw.net/im-00946355",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:30:00+00:00"
-   },
-   {
-    "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-    "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-    "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:19:10+00:00"
-   },
-   {
-    "title": "Don\u2019t blame your doctor for being burned out and distracted. Take these steps instead to make sure you\u2019re heard.",
-    "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-    "summary": "I\u2019m an ER doctor. When I needed care, I felt gaslit in the exam room. Here\u2019s what I\u2019ll do next time.",
-    "image": "https://images.mktw.net/im-20135594",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:19:00+00:00"
-   },
-   {
-    "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
-    "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-    "summary": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
-    "image": "https://images.mktw.net/im-21328629",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-16T18:15:00+00:00"
+    "published": "2026-12-16T21:41:00+00:00"
    }
   ],
   "Top News": [
    {
-    "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T01:00:52+00:00"
+   },
+   {
+    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+    "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-16T17:57:06-05:00"
+   },
+   {
+    "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+    "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-16T17:52:15-05:00"
+   },
+   {
+    "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
+    "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-16T17:38:59-05:00"
+   },
+   {
+    "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+    "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-16T17:01:42-05:00"
+   },
+   {
+    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+    "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-16T16:52:47-05:00"
+   },
+   {
+    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-16T21:50:42+00:00"
+   },
+   {
+    "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+    "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-16T15:51:51-05:00"
+   },
+   {
+    "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
     "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-16T19:26:16+00:00"
-   },
-   {
-    "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T19:24:43+00:00"
    },
    {
     "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
@@ -156,72 +219,54 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-16T17:45:34+00:00"
-   },
-   {
-    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T16:54:50+00:00"
-   },
-   {
-    "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-    "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T11:45:02-05:00"
-   },
-   {
-    "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-    "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to \u00e0 la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T11:32:04-05:00"
-   },
-   {
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T14:22:58+00:00"
-   },
-   {
-    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T14:21:56+00:00"
-   },
-   {
-    "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-    "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T08:58:16-05:00"
-   },
-   {
-    "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-    "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-    "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T13:27:46+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I\u2019m Scared",
+    "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+    "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-16T20:45:00+00:00"
+   },
+   {
+    "title": "This compact 45W power bank with two built-in cables is down to $30",
+    "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+    "summary": "Whether you\u2019re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-16T15:30:00-05:00"
+   },
+   {
+    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple\u2019s stores",
+    "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-16T15:21:56-05:00"
+   },
+   {
+    "title": "Alexa is coming to the Amazon Photos app",
+    "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+    "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-16T15:06:29-05:00"
+   },
+   {
+    "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+    "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+    "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&#038;strip=all&#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-16T14:45:40-05:00"
+   },
    {
     "title": "I tested several cases for the Switch 2 and these are the best",
     "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
@@ -259,42 +304,6 @@
     "published": "2026-12-16T13:00:00-05:00"
    },
    {
-    "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-    "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-    "summary": "With Christmas around the corner and Black Friday behind us, you might think you\u2019ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that\u2019s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T12:26:06-05:00"
-   },
-   {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T11:33:19-05:00"
-   },
-   {
-    "title": "8BitDo\u2019s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-    "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-    "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T11:00:00-05:00"
-   },
-   {
-    "title": "Photoshop and Lightroom will let you disable generative AI",
-    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T10:45:27-05:00"
-   },
-   {
     "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
     "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
     "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels\u2026",
@@ -320,15 +329,6 @@
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-16T13:57:42+00:00"
-   },
-   {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-16T13:30:00+00:00"
    }
   ]
  },
