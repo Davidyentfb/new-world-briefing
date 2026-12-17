@@ -1,152 +1,24 @@
 {
- "generated_at": "2026-12-17T07:44:41.588054+00:00",
+ "generated_at": "2026-12-17T15:01:48.986090+00:00",
  "boards": {
-  "Top News": [
-   {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-17T07:32:21+00:00"
-   },
-   {
-    "title": "Trump vetoes second Epstein transparency bill",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-    "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-17T00:26:09-05:00"
-   },
-   {
-    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-17T04:43:02+00:00"
-   },
-   {
-    "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-    "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-17T02:00:49+00:00"
-   },
-   {
-    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-17T00:59:09+00:00"
-   },
-   {
-    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-    "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T17:57:06-05:00"
-   },
-   {
-    "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-    "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T17:52:15-05:00"
-   },
-   {
-    "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-    "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T17:38:59-05:00"
-   },
-   {
-    "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-    "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T17:01:42-05:00"
-   },
-   {
-    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-    "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T16:52:47-05:00"
-   },
-   {
-    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-16T21:50:42+00:00"
-   },
-   {
-    "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-    "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-16T15:51:51-05:00"
-   }
-  ],
   "Markets & Money": [
    {
-    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
-    "image": "",
-    "source": "CNBC",
+    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
+    "image": "https://images.mktw.net/im-40530185",
+    "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T07:29:23+00:00"
+    "published": "2026-12-17T15:00:00+00:00"
    },
    {
-    "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-    "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-    "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-    "image": "",
-    "source": "CNBC",
+    "title": "I\u2019m an ER doctor. Here\u2019s what to do if your doctor is distracted and your symptoms get brushed off.",
+    "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+    "summary": "When I needed care, I felt gaslit in the exam room. Here\u2019s what I\u2019ll do next time.",
+    "image": "https://images.mktw.net/im-20135594",
+    "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T06:00:01+00:00"
-   },
-   {
-    "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
-    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-17T05:07:40+00:00"
-   },
-   {
-    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-    "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-17T01:34:16+00:00"
+    "published": "2026-12-17T14:55:00+00:00"
    },
    {
     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -155,180 +27,308 @@
     "image": "https://images.mktw.net/im-38260927",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T01:30:00+00:00"
+    "published": "2026-12-17T14:45:00+00:00"
    },
    {
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-    "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
-    "image": "https://images.mktw.net/im-33581610",
+    "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+    "link": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+    "summary": "The European Central Bank delivered its third interest-rate increase this year to fight high inflation, warning that the energy shock from the Iran war \u201chas proved more persistent\u201d in recent months.",
+    "image": "https://images.mktw.net/im-19436329",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T01:16:00+00:00"
+    "published": "2026-12-17T14:45:00+00:00"
    },
    {
-    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
-    "image": "https://images.mktw.net/im-40530185",
+    "title": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
+    "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+    "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+    "image": "https://images.mktw.net/im-98081803",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T01:15:00+00:00"
+    "published": "2026-12-17T14:43:00+00:00"
    },
    {
-    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-    "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+    "title": "New York City Council votes on delivery bill Amazon has fought for months",
+    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-17T01:14:18+00:00"
+    "published": "2026-12-17T14:39:23+00:00"
    },
    {
-    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "summary": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-17T00:52:38+00:00"
+    "published": "2026-12-17T14:32:08+00:00"
    },
    {
-    "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-    "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-17T00:01:01+00:00"
-   },
-   {
-    "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-    "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-    "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-    "image": "https://images.mktw.net/im-58162765",
+    "title": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein",
+    "link": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+    "summary": "Major food brands are packing healthier ingredients into their soups as they try to turn the category into an all-weather option for protein-hungry consumers.",
+    "image": "https://images.mktw.net/im-78757163",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-16T23:27:00+00:00"
+    "published": "2026-12-17T14:31:00+00:00"
    },
    {
-    "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-    "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-16T23:18:14+00:00"
+    "published": "2026-12-17T14:30:01+00:00"
+   },
+   {
+    "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d",
+    "image": "https://images.mktw.net/im-73075737",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T14:30:00+00:00"
+   },
+   {
+    "title": "Missed RMDs cost Americans over $1 billion a year. Here\u2019s an easy fix.",
+    "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+    "summary": "The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided.",
+    "image": "https://images.mktw.net/im-64287415",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-17T14:27:00+00:00"
+   },
+   {
+    "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "link": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+    "summary": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-17T14:25:44+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T14:55:05+00:00"
+   },
+   {
+    "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T14:03:48+00:00"
+   },
+   {
+    "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+    "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T13:52:29+00:00"
+   },
+   {
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\u201d.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dee/live/77209530-fa14-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T13:27:38+00:00"
+   },
+   {
+    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The teacher was also found to have placed sticky notes on two of the children\u2019s foreheads.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T12:55:51+00:00"
+   },
+   {
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+    "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-17T07:13:24-05:00"
+   },
+   {
+    "title": "How to stop trying to fix yourself and unlock contentment",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+    "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-17T07:00:00-05:00"
+   },
+   {
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T11:20:14+00:00"
+   },
+   {
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+    "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-17T05:22:33-05:00"
+   },
+   {
+    "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+    "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-17T10:12:48+00:00"
+   },
+   {
+    "title": "'Walking soccer' keeps athletes on the field into old age",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-17T05:06:00-05:00"
+   },
+   {
+    "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+    "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-17T05:00:00-05:00"
    }
   ],
   "AI & Tech": [
    {
-    "title": "Home Depot Promo Codes: 30% Off in December 2026",
-    "link": "https://www.wired.com/story/home-depot-promo-code/",
-    "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "title": "GTA VI had the biggest game launch in US history",
+    "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+    "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-17T09:54:28-05:00"
+   },
+   {
+    "title": "GTA VI has made me obsessed with virtual photography",
+    "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+    "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-17T09:00:00-05:00"
+   },
+   {
+    "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-17T08:30:00-05:00"
+   },
+   {
+    "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+    "link": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+    "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+    "image": "https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T06:00:00+00:00"
+    "published": "2026-12-17T13:10:27+00:00"
    },
    {
-    "title": "Pura Promo Codes: $20 Off December 2026",
-    "link": "https://www.wired.com/story/pura-promo-code/",
-    "summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
-    "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+    "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-17T13:10:00+00:00"
+   },
+   {
+    "title": "TikTok hit with record $1.6 billion EU fine over \u2018addictive\u2019 design",
+    "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+    "summary": "TikTok has been fined &#8364;1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-17T08:07:21-05:00"
+   },
+   {
+    "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+    "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+    "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-17T08:00:00-05:00"
+   },
+   {
+    "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+    "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+    "summary": "Now-patched vulnerabilities potentially exposed WeChat\u2019s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
+    "image": "https://media.wired.com/photos/6b22f484fd22d297b5a17116/master/pass/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T06:00:00+00:00"
+    "published": "2026-12-17T12:00:00+00:00"
    },
    {
-    "title": "Dermstore Coupons: 25% Off for December 2026",
-    "link": "https://www.wired.com/story/dermstore-promo-code/",
-    "summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
-    "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png",
+    "title": "Tesla spent 2026 quietly quitting the car business",
+    "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+    "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-17T07:00:00-05:00"
+   },
+   {
+    "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+    "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+    "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it\u2014the other says it\u2019s not his problem that people don\u2019t fact-check.",
+    "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T06:00:00+00:00"
+    "published": "2026-12-17T11:45:00+00:00"
    },
    {
-    "title": "ABT Promo Codes & Discounts for December 2026",
-    "link": "https://www.wired.com/story/abt-promo-code/",
-    "summary": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
-    "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+    "title": "A New \u2018Pristine Galaxy\u2019 Is Challenging Astronomers\u2019 Ideas About How Stars Form",
+    "link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+    "summary": "The galaxy\u2019s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+    "image": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/master/pass/Pristine-Galaxy-Science-1962401946.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T06:00:00+00:00"
+    "published": "2026-12-17T11:30:00+00:00"
    },
    {
-    "title": "My AI Agents Are Starting to Anticipate My Needs, and I\u2019m Scared",
-    "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-    "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-    "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-16T20:45:00+00:00"
-   },
-   {
-    "title": "This compact 45W power bank with two built-in cables is down to $30",
-    "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-    "summary": "Whether you\u2019re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Google is limiting Search results for users who aren\u2019t signed in",
+    "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+    "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-16T15:30:00-05:00"
-   },
-   {
-    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple\u2019s stores",
-    "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T15:21:56-05:00"
-   },
-   {
-    "title": "Alexa is coming to the Amazon Photos app",
-    "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-    "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T15:06:29-05:00"
-   },
-   {
-    "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-    "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-    "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&#038;strip=all&#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T14:45:40-05:00"
-   },
-   {
-    "title": "I tested several cases for the Switch 2 and these are the best",
-    "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-    "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it\u2019s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches \u2014 or worse. I\u2019ve tested\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T13:31:40-05:00"
-   },
-   {
-    "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T13:30:00-05:00"
-   },
-   {
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-16T13:20:59-05:00"
+    "published": "2026-12-17T06:26:21-05:00"
    }
   ]
  },
