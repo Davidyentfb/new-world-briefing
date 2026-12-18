@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:49:32.857035+00:00",
+ "generated_at": "2026-12-18T22:01:44.300331+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -16,32 +16,6 @@
    "buys": 1
   },
   {
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "company": "Precipio, Inc.",
-   "ticker": "PRPO",
-   "shares": 5586,
-   "price": 22.65,
-   "value": 126509.0,
-   "date": "2026-12-15",
-   "filed": "2026-12-15",
-   "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
-   "buys": 4
-  },
-  {
-   "insider": "Perry Griffin",
-   "role": "Director",
-   "company": "Granite Ridge Resources, Inc.",
-   "ticker": "GRNT",
-   "shares": 20000,
-   "price": 4.74,
-   "value": 94800.0,
-   "date": "2026-12-11",
-   "filed": "2026-12-14",
-   "link": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026078761/0001628280-26-078761-index.html",
-   "buys": 1
-  },
-  {
    "insider": "Brown Kyle Steven",
    "role": "CEO, President and CIO",
    "company": "Trinity Capital Inc.",
@@ -53,19 +27,6 @@
    "filed": "2026-12-17",
    "link": "https://www.sec.gov/Archives/edgar/data/1786108/000119312526501656/0001193125-26-501656-index.html",
    "buys": 1
-  },
-  {
-   "insider": "Keenan Walter C",
-   "role": "Director",
-   "company": "Lument Finance Trust, Inc.",
-   "ticker": "LFT",
-   "shares": 1760,
-   "price": 13.19,
-   "value": 23219.39,
-   "date": "2026-12-11",
-   "filed": "2026-12-14",
-   "link": "https://www.sec.gov/Archives/edgar/data/1547546/000164030926000018/0001640309-26-000018-index.html",
-   "buys": 6
   },
   {
    "insider": "Matergia Ralph A",
