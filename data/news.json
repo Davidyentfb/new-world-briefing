@@ -1,60 +1,161 @@
 {
- "generated_at": "2026-12-18T09:26:55.950155+00:00",
+ "generated_at": "2026-12-18T15:56:20.071503+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "German states back commission to assess possible ban on far-right AfD",
+    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T15:51:58+00:00"
+   },
+   {
+    "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+    "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:26:52-05:00"
+   },
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T15:16:26+00:00"
+   },
+   {
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T14:43:54+00:00"
+   },
+   {
+    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T09:15:36-05:00"
+   },
+   {
+    "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+    "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy \u2014 replete with coding, gaming, trash talk and testosterone.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T09:01:47-05:00"
+   },
+   {
+    "title": "Remembering artist, writer and filmmaker Frank Miller",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+    "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T08:12:39-05:00"
+   },
+   {
+    "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+    "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T08:03:38-05:00"
+   },
+   {
+    "title": "Justin Timberlake tells documentary he was abused as a toddler",
+    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T12:49:23+00:00"
+   },
+   {
+    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+    "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T07:24:39-05:00"
+   },
+   {
+    "title": "How does parental leave affect consumption habits?",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+    "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T07:00:00-05:00"
+   },
+   {
+    "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T11:57:00+00:00"
+   }
+  ],
   "Markets & Money": [
    {
-    "title": "Why Micron\u2019s stock is dropping after earnings \u2014 and weighing down the broader AI trade",
+    "title": "Why Micron\u2019s stock is sliding after earnings \u2014 and weighing down the broader AI trade",
     "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
     "summary": "Micron\u2019s earnings report failed to quell Wall Street\u2019s fears that the memory boom is peaking.",
     "image": "https://images.mktw.net/im-41304049",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-18T09:07:00+00:00"
+    "published": "2026-12-18T15:51:00+00:00"
    },
    {
-    "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
-    "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-    "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T07:24:26+00:00"
-   },
-   {
-    "title": "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
-    "link": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-    "summary": "The threat of a first-ever strike looms over South Korea\u2019s central bank amid opposition to its potential relocation outside Seoul.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T06:19:28+00:00"
-   },
-   {
-    "title": "How managers can coach their teams as AI changes the job",
-    "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-    "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T05:01:01+00:00"
-   },
-   {
-    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-    "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T03:58:03+00:00"
-   },
-   {
-    "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
-    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-    "summary": "Revenue drops again, with particular weakness in Greater China.",
-    "image": "https://images.mktw.net/im-09152203",
+    "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "summary": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
+    "image": "https://images.mktw.net/im-71332581",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-18T02:46:00+00:00"
+    "published": "2026-12-18T15:18:00+00:00"
+   },
+   {
+    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+    "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+    "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
+    "image": "https://images.mktw.net/im-22197097",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T15:17:00+00:00"
+   },
+   {
+    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+    "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+    "summary": "",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T15:15:23+00:00"
+   },
+   {
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T15:02:49+00:00"
    },
    {
     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -63,25 +164,43 @@
     "image": "https://images.mktw.net/im-38260927",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-18T01:45:00+00:00"
+    "published": "2026-12-18T15:00:00+00:00"
    },
    {
-    "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
+    "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019ve enjoyed not having to take required minimum distributions while still working.\u201d",
+    "image": "https://images.mktw.net/im-39828210",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T15:00:00+00:00"
+   },
+   {
+    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T14:48:16+00:00"
+   },
+   {
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T14:43:00+00:00"
+   },
+   {
+    "title": "Micron\u2019s days of blowout earnings forecasts may be in the past",
     "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
     "summary": "Micron\u2019s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
     "image": "https://images.mktw.net/im-51502756",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-18T01:07:00+00:00"
-   },
-   {
-    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
-    "image": "https://images.mktw.net/im-40530185",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T00:00:00+00:00"
+    "published": "2026-12-18T14:32:00+00:00"
    },
    {
     "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -90,245 +209,126 @@
     "image": "https://images.mktw.net/im-73075737",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T23:18:00+00:00"
+    "published": "2026-12-18T14:15:00+00:00"
    },
    {
-    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-    "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-    "summary": "It's the first approval of a product that combines GLP-1 \u2013 the active ingredient in Novo's Wegovy \u2013 with another compound that targets the amylin pathway.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-17T23:15:12+00:00"
-   },
-   {
-    "title": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
-    "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-    "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-    "image": "https://images.mktw.net/im-20434440",
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked, not me being scammed personally.\u201d",
+    "image": "https://images.mktw.net/im-45418197",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-17T23:11:00+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-    "summary": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T04:01:41-05:00"
-   },
-   {
-    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T08:22:27+00:00"
-   },
-   {
-    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T08:07:32+00:00"
-   },
-   {
-    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T07:48:21+00:00"
-   },
-   {
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T07:06:04+00:00"
-   },
-   {
-    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T07:05:36+00:00"
-   },
-   {
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T05:44:39+00:00"
-   },
-   {
-    "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-    "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-    "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T03:13:59+00:00"
-   },
-   {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T00:32:48+00:00"
-   },
-   {
-    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-    "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-17T17:09:22-05:00"
-   },
-   {
-    "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
-    "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-17T14:04:18-05:00"
-   },
-   {
-    "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-    "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-17T13:25:13-05:00"
+    "published": "2026-12-18T14:04:00+00:00"
    }
   ],
   "AI & Tech": [
    {
-    "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
+    "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+    "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon\u2019s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T21:01:55-05:00"
+    "published": "2026-12-18T10:21:38-05:00"
    },
    {
-    "title": "NYC passes Delivery Protection Act that would limit Amazon\u2019s third-party deliveries",
-    "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-    "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels,\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "007 First Light is getting a sequel",
+    "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+    "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T18:52:44-05:00"
+    "published": "2026-12-18T10:18:04-05:00"
    },
    {
-    "title": "The Gear That\u2019s Helping Me Become a Minimalist Traveler",
-    "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-    "summary": "I haven\u2019t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-    "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
+    "title": "The Snap Specs are a disaster",
+    "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+    "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T09:39:32-05:00"
+   },
+   {
+    "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
+    "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
+    "summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
+    "image": "https://media.wired.com/photos/6b247c097c8bdb3b5dfb137c/master/pass/The-Stick-Vacuum-I-Can't-Stop-Using-Is-On-Sale.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T23:18:08+00:00"
+    "published": "2026-12-18T14:34:03+00:00"
    },
    {
-    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-    "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "The first live-action Zelda movie footage is coming next week",
+    "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+    "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T18:05:35-05:00"
+    "published": "2026-12-18T09:21:39-05:00"
    },
    {
-    "title": "Netflix will stream the World Cup in 2030 and 2034",
-    "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-    "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+    "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T18:04:20-05:00"
+    "published": "2026-12-18T09:18:28-05:00"
    },
    {
-    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-    "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Silksong\u2019s first expansion feels like a grand pirate adventure",
+    "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+    "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T17:00:03-05:00"
+    "published": "2026-12-18T09:00:00-05:00"
    },
    {
-    "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "The Download: Changing Hollywood\u2019s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-18T13:10:00+00:00"
+   },
+   {
+    "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T16:56:23-05:00"
+    "published": "2026-12-18T08:00:03-05:00"
    },
    {
-    "title": "Why Do Feds Care About AI Researchers\u2019 Sex Lives?",
-    "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "summary": "This week on \u201cUncanny Valley,\u201d we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick\u2019s Senate hearing\u2014and answer listeners\u2019 questions.",
-    "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
+    "title": "Duolingo Went \u2018AI First.\u2019 Some Power Users Are Rage-Quitting",
+    "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T21:19:42+00:00"
+    "published": "2026-12-18T12:00:00+00:00"
    },
    {
-    "title": "I\u2019ve tested many Switch 2 controllers, and these are the best",
-    "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-    "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot \u2014 and get a lot in return. Buying Nintendo\u2019s own $89 Switch 2 Pro Controller, for instance, will net you the console\u2019s only wireless controller with a 3.5mm headphone jack for private\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "In 2026, we asked what TVs were really doing with our data",
+    "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+    "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data.\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-17T16:00:00-05:00"
+    "published": "2026-12-18T07:00:00-05:00"
    },
    {
-    "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It\u2014and Him",
-    "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-    "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane\u2014and spoke to Mahn, who claims to be in Russia.",
-    "image": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/master/pass/20261217_133902.jpg",
+    "title": "The Best Internet and Cell Phone Bundles (2026)",
+    "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
+    "summary": "I dug through the fine print to find out what major carriers\u2019 bundles actually cost, who qualifies, and what happens when the discounts end.",
+    "image": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-17T20:47:10+00:00"
-   },
-   {
-    "title": "Hoto\u2019s electric PixelDrive screwdriver is matching its lowest price to date",
-    "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-    "summary": "If you\u2019re looking to expand your toolbox and tackle some projects over the holidays, Hoto\u2019s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company\u2019s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-17T15:15:00-05:00"
-   },
-   {
-    "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone\u2019s Fault but His Own",
-    "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-    "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration\u2014but senators weren\u2019t buying it.",
-    "image": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-17T19:36:49+00:00"
+    "published": "2026-12-18T11:30:00+00:00"
    }
   ]
  },
