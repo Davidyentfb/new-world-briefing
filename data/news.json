@@ -1,7 +1,189 @@
 {
- "generated_at": "2026-12-18T15:56:20.071503+00:00",
+ "generated_at": "2026-12-18T20:28:43.353681+00:00",
  "boards": {
+  "Markets & Money": [
+   {
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T20:27:28+00:00"
+   },
+   {
+    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+    "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T19:58:58+00:00"
+   },
+   {
+    "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+    "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+    "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T19:25:48+00:00"
+   },
+   {
+    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+    "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+    "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:38:32+00:00"
+   },
+   {
+    "title": "Warren Buffett\u2019s will is full of information \u2014 but is it too much information?",
+    "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+    "summary": "When you\u2019re planning for yourself, you might choose a trust instead to protect your heirs.",
+    "image": "https://images.mktw.net/im-13449975",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:37:00+00:00"
+   },
+   {
+    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+    "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+    "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:25:00+00:00"
+   },
+   {
+    "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+    "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+    "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they\u2019re working out how to make money doing it.",
+    "image": "https://images.mktw.net/im-67772216",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:25:00+00:00"
+   },
+   {
+    "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
+    "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+    "summary": "We know it\u2019s scary, but recent changes to federal loans mean now is the time to check on your repayment plan \u2014 no matter how long it\u2019s been",
+    "image": "https://images.mktw.net/im-89098429",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:24:00+00:00"
+   },
+   {
+    "title": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
+    "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+    "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+    "image": "https://images.mktw.net/im-97968200",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:18:00+00:00"
+   },
+   {
+    "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+    "link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+    "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:15:23+00:00"
+   },
+   {
+    "title": "We traveled to Italy on a Social Security budget \u2014 and saved hundreds using AI",
+    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+    "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+    "image": "https://images.mktw.net/im-65199147",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:14:00+00:00"
+   },
+   {
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "summary": "\u201cI cannot get my head around spending.\u201d",
+    "image": "https://images.mktw.net/im-38260927",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T18:00:00+00:00"
+   }
+  ],
   "Top News": [
+   {
+    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T20:23:54+00:00"
+   },
+   {
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T19:57:35+00:00"
+   },
+   {
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T19:55:02+00:00"
+   },
+   {
+    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T19:09:26+00:00"
+   },
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T18:22:59+00:00"
+   },
+   {
+    "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T16:24:32+00:00"
+   },
+   {
+    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+    "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:53:15-05:00"
+   },
+   {
+    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+    "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:52:14-05:00"
+   },
    {
     "title": "German states back commission to assess possible ban on far-right AfD",
     "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
@@ -21,24 +203,6 @@
     "published": "2026-12-18T10:26:52-05:00"
    },
    {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T15:16:26+00:00"
-   },
-   {
-    "title": "US man who faced nine execution dates told by judge he can walk free from court",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-    "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T14:43:54+00:00"
-   },
-   {
     "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
     "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
     "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
@@ -55,173 +219,27 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-18T09:01:47-05:00"
-   },
-   {
-    "title": "Remembering artist, writer and filmmaker Frank Miller",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-    "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T08:12:39-05:00"
-   },
-   {
-    "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-    "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T08:03:38-05:00"
-   },
-   {
-    "title": "Justin Timberlake tells documentary he was abused as a toddler",
-    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T12:49:23+00:00"
-   },
-   {
-    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-    "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T07:24:39-05:00"
-   },
-   {
-    "title": "How does parental leave affect consumption habits?",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-    "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T07:00:00-05:00"
-   },
-   {
-    "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-    "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T11:57:00+00:00"
-   }
-  ],
-  "Markets & Money": [
-   {
-    "title": "Why Micron\u2019s stock is sliding after earnings \u2014 and weighing down the broader AI trade",
-    "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-    "summary": "Micron\u2019s earnings report failed to quell Wall Street\u2019s fears that the memory boom is peaking.",
-    "image": "https://images.mktw.net/im-41304049",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:51:00+00:00"
-   },
-   {
-    "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-    "summary": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
-    "image": "https://images.mktw.net/im-71332581",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:18:00+00:00"
-   },
-   {
-    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-    "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-    "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
-    "image": "https://images.mktw.net/im-22197097",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:17:00+00:00"
-   },
-   {
-    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-    "summary": "",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:15:23+00:00"
-   },
-   {
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:02:49+00:00"
-   },
-   {
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "summary": "\u201cI cannot get my head around spending.\u201d",
-    "image": "https://images.mktw.net/im-38260927",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:00:00+00:00"
-   },
-   {
-    "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-    "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-    "summary": "\u201cI\u2019ve enjoyed not having to take required minimum distributions while still working.\u201d",
-    "image": "https://images.mktw.net/im-39828210",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T15:00:00+00:00"
-   },
-   {
-    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T14:48:16+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T14:43:00+00:00"
-   },
-   {
-    "title": "Micron\u2019s days of blowout earnings forecasts may be in the past",
-    "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-    "summary": "Micron\u2019s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-    "image": "https://images.mktw.net/im-51502756",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T14:32:00+00:00"
-   },
-   {
-    "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d",
-    "image": "https://images.mktw.net/im-73075737",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T14:15:00+00:00"
-   },
-   {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked, not me being scammed personally.\u201d",
-    "image": "https://images.mktw.net/im-45418197",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T14:04:00+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Vampire Survivors\u2019 new \u2018time-waster\u2019 party spinoff is free until Sunday",
+    "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+    "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T14:01:12-05:00"
+   },
+   {
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-18T16:00:00+00:00"
+   },
    {
     "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
     "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
@@ -311,24 +329,6 @@
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-18T12:00:00+00:00"
-   },
-   {
-    "title": "In 2026, we asked what TVs were really doing with our data",
-    "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-    "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data.\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T07:00:00-05:00"
-   },
-   {
-    "title": "The Best Internet and Cell Phone Bundles (2026)",
-    "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-    "summary": "I dug through the fine print to find out what major carriers\u2019 bundles actually cost, who qualifies, and what happens when the discounts end.",
-    "image": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-18T11:30:00+00:00"
    }
   ]
  },
