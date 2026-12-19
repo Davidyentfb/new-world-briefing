@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T23:52:32.653374+00:00",
+ "generated_at": "2026-12-19T04:59:16.086483+00:00",
  "quotes": [
   {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 49574.63,
-   "change": 600.84,
+   "price": 49574.6,
+   "change": 600.8,
    "change_pct": 1.23,
    "currency": "USD"
   },
@@ -60,9 +60,9 @@
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 45784.15,
-   "change": 1014.68,
-   "change_pct": 2.27,
+   "price": 46889.0,
+   "change": 1186.27,
+   "change_pct": 2.6,
    "currency": "USD"
   },
   {

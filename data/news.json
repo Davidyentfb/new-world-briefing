@@ -1,6 +1,226 @@
 {
- "generated_at": "2026-12-18T23:52:32.653374+00:00",
+ "generated_at": "2026-12-19T04:59:16.086483+00:00",
  "boards": {
+  "Markets & Money": [
+   {
+    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-19T04:28:46+00:00"
+   },
+   {
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "summary": "\u201cI cannot get my head around spending.\u201d",
+    "image": "https://images.mktw.net/im-38260927",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-19T00:15:00+00:00"
+   },
+   {
+    "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d",
+    "image": "https://images.mktw.net/im-73075737",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T23:45:00+00:00"
+   },
+   {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked, not me being scammed personally.\u201d",
+    "image": "https://images.mktw.net/im-45418197",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T23:32:00+00:00"
+   },
+   {
+    "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+    "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+    "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+    "image": "https://images.mktw.net/im-49241169",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T23:12:00+00:00"
+   },
+   {
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T22:43:03+00:00"
+   },
+   {
+    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T22:13:40+00:00"
+   },
+   {
+    "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+    "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
+    "image": "https://images.mktw.net/im-771629",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T22:01:00+00:00"
+   },
+   {
+    "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+    "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+    "summary": "Nvidia\u2019s stock performance ranks second-to-last in a major chip index for the year.",
+    "image": "https://images.mktw.net/im-54768770",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T21:47:00+00:00"
+   },
+   {
+    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+    "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+    "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-18T21:38:05+00:00"
+   },
+   {
+    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+    "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+    "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge\u2019s recommendation.",
+    "image": "https://images.mktw.net/im-45894442",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T21:37:00+00:00"
+   },
+   {
+    "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
+    "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+    "summary": "You\u2019ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+    "image": "https://images.mktw.net/im-57267185",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-18T20:47:00+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T03:33:24+00:00"
+   },
+   {
+    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T03:10:23+00:00"
+   },
+   {
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T00:33:50+00:00"
+   },
+   {
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T00:12:39+00:00"
+   },
+   {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T23:54:54+00:00"
+   },
+   {
+    "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+    "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T18:47:40-05:00"
+   },
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T21:45:15+00:00"
+   },
+   {
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T21:18:24+00:00"
+   },
+   {
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T19:55:02+00:00"
+   },
+   {
+    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+    "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:53:15-05:00"
+   },
+   {
+    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+    "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:52:14-05:00"
+   },
+   {
+    "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+    "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:26:52-05:00"
+   }
+  ],
   "AI & Tech": [
    {
     "title": "Linux app support fixes one of the Googlebooks\u2019 biggest problems",
@@ -109,226 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-18T09:21:39-05:00"
-   }
-  ],
-  "Markets & Money": [
-   {
-    "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "summary": "\u201cHe\u2019s promised to pay me back in full by the end of March.\u201d",
-    "image": "https://images.mktw.net/im-73075737",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T23:45:00+00:00"
-   },
-   {
-    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T23:35:23+00:00"
-   },
-   {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked, not me being scammed personally.\u201d",
-    "image": "https://images.mktw.net/im-45418197",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T23:32:00+00:00"
-   },
-   {
-    "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-    "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-    "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-    "image": "https://images.mktw.net/im-49241169",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T23:12:00+00:00"
-   },
-   {
-    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-    "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T22:43:03+00:00"
-   },
-   {
-    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-    "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T22:13:40+00:00"
-   },
-   {
-    "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
-    "image": "https://images.mktw.net/im-771629",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T22:01:00+00:00"
-   },
-   {
-    "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
-    "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-    "summary": "Nvidia\u2019s stock performance ranks second-to-last in a major chip index for the year.",
-    "image": "https://images.mktw.net/im-54768770",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T21:47:00+00:00"
-   },
-   {
-    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-    "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T21:38:05+00:00"
-   },
-   {
-    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-    "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-    "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge\u2019s recommendation.",
-    "image": "https://images.mktw.net/im-45894442",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T21:37:00+00:00"
-   },
-   {
-    "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
-    "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-    "summary": "You\u2019ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-    "image": "https://images.mktw.net/im-57267185",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T20:47:00+00:00"
-   },
-   {
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-    "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-18T19:58:58+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T23:17:49+00:00"
-   },
-   {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T22:41:40+00:00"
-   },
-   {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T21:45:15+00:00"
-   },
-   {
-    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T21:18:24+00:00"
-   },
-   {
-    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T20:23:54+00:00"
-   },
-   {
-    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T19:57:35+00:00"
-   },
-   {
-    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T19:55:02+00:00"
-   },
-   {
-    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-    "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T10:53:15-05:00"
-   },
-   {
-    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-    "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T10:52:14-05:00"
-   },
-   {
-    "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-    "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T10:26:52-05:00"
-   },
-   {
-    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-    "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T09:15:36-05:00"
-   },
-   {
-    "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-    "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy \u2014 replete with coding, gaming, trash talk and testosterone.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T09:01:47-05:00"
    }
   ]
  },
