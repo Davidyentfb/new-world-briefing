@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-18T22:01:44.300331+00:00",
+ "generated_at": "2026-12-19T05:16:07.487245+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
+  {
+   "insider": "Berkshire Hathaway Inc",
+   "role": "10% Owner",
+   "company": "Delta Air Lines, Inc.",
+   "ticker": "DAL",
+   "shares": 3815762,
+   "price": 80.83,
+   "value": 308416553.3,
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "link": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.html",
+   "buys": 6
+  },
   {
    "insider": "Kieser Brian Joseph",
    "role": "Interim CEO",
@@ -14,6 +27,32 @@
    "filed": "2026-12-16",
    "link": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057031/0001493152-26-057031-index.html",
    "buys": 1
+  },
+  {
+   "insider": "Lorber David A",
+   "role": "CHAIRMAN AND CEO",
+   "company": "PhenixFIN Corp",
+   "ticker": "PFX",
+   "shares": 4447,
+   "price": 44.26,
+   "value": 196835.61,
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "link": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026131061/0001213900-26-131061-index.html",
+   "buys": 9
+  },
+  {
+   "insider": "Cohen David Seth",
+   "role": "Director",
+   "company": "Precipio, Inc.",
+   "ticker": "PRPO",
+   "shares": 5586,
+   "price": 22.65,
+   "value": 126509.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
+   "buys": 4
   },
   {
    "insider": "Brown Kyle Steven",
@@ -40,6 +79,19 @@
    "filed": "2026-12-17",
    "link": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526500974/0001193125-26-500974-index.html",
    "buys": 6
+  },
+  {
+   "insider": "Lesser David H",
+   "role": "CEO, CFO, Secretary, Treasurer",
+   "company": "Power REIT",
+   "ticker": "PW",
+   "shares": 1677,
+   "price": 5.15,
+   "value": 8636.3,
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "link": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226057517/0001493152-26-057517-index.html",
+   "buys": 2
   },
   {
    "insider": "Liu Chang",
