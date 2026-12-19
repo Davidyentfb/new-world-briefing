@@ -1,7 +1,245 @@
 {
- "generated_at": "2026-12-19T04:59:16.086483+00:00",
+ "generated_at": "2026-12-19T10:41:31.779438+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-19T05:00:00-05:00"
+   },
+   {
+    "title": "Chinese premiere of Dune: Part Three cancelled",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T08:04:25+00:00"
+   },
+   {
+    "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+    "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+    "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-19T02:29:05-05:00"
+   },
+   {
+    "title": "US says thousands of Somali refugees could be deported",
+    "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T07:27:23+00:00"
+   },
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T05:13:33+00:00"
+   },
+   {
+    "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+    "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T04:47:47+00:00"
+   },
+   {
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T00:33:50+00:00"
+   },
+   {
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-19T00:12:39+00:00"
+   },
+   {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T23:54:54+00:00"
+   },
+   {
+    "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+    "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T18:47:40-05:00"
+   },
+   {
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-18T19:55:02+00:00"
+   },
+   {
+    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+    "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-18T10:53:15-05:00"
+   }
+  ],
+  "AI & Tech": [
+   {
+    "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+    "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+    "summary": "The results don\u2019t fit with a long-standing central theory of cosmology. \u201cIt\u2019s certainly enough to make you either uncomfortable or excited,\u201d one expert said.",
+    "image": "https://media.wired.com/photos/6b1bff418b70ba29c758c29a/master/pass/DES-cr.CTIO_NOIRLab_NSF_AURA_T.%20Matsopoulos-Lede.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-19T10:00:00+00:00"
+   },
+   {
+    "title": "I Spent Months in Strutt\u2019s Smart Wheelchair. Here\u2019s What It\u2019s Actually Like",
+    "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+    "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs\u2014and accessibility.",
+    "image": "https://media.wired.com/photos/6b2409f65f734d952d8163f0/master/pass/DSC_0751.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-19T10:00:00+00:00"
+   },
+   {
+    "title": "Vevor Coupon Codes & Discounts for January 2027",
+    "link": "https://www.wired.com/story/vevor-promo-code/",
+    "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
+    "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-19T06:00:00+00:00"
+   },
+   {
+    "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+    "link": "https://www.wired.com/story/dazn-promo-code/",
+    "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
+    "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-19T06:00:00+00:00"
+   },
+   {
+    "title": "Linux app support fixes one of the Googlebooks\u2019 biggest problems",
+    "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T18:47:42-05:00"
+   },
+   {
+    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+    "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+    "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicol\u00e1s Maduro\u2019s capture is a setback for federal efforts to police insider trading on prediction markets",
+    "image": "https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-18T23:41:56+00:00"
+   },
+   {
+    "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T18:04:08-05:00"
+   },
+   {
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T17:37:33-05:00"
+   },
+   {
+    "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+    "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+    "summary": "Verizon\u2019s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+    "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-18T22:30:00+00:00"
+   },
+   {
+    "title": "Vampire Survivors\u2019 new \u2018time-waster\u2019 party spinoff is free until Sunday",
+    "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+    "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T14:01:12-05:00"
+   },
+   {
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-18T16:00:00+00:00"
+   },
+   {
+    "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
+    "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+    "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon\u2019s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-18T10:21:38-05:00"
+   }
+  ],
   "Markets & Money": [
+   {
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-19T09:46:52+00:00"
+   },
+   {
+    "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+    "summary": "Nuclear is back in fashion \u2014 and governments are turning to cheaper, quicker small modular reactors.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-19T06:00:01+00:00"
+   },
    {
     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
     "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
@@ -91,244 +329,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-18T21:38:05+00:00"
-   },
-   {
-    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-    "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-    "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge\u2019s recommendation.",
-    "image": "https://images.mktw.net/im-45894442",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T21:37:00+00:00"
-   },
-   {
-    "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
-    "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-    "summary": "You\u2019ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-    "image": "https://images.mktw.net/im-57267185",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-18T20:47:00+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T03:33:24+00:00"
-   },
-   {
-    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T03:10:23+00:00"
-   },
-   {
-    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T00:33:50+00:00"
-   },
-   {
-    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T00:12:39+00:00"
-   },
-   {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T23:54:54+00:00"
-   },
-   {
-    "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-    "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T18:47:40-05:00"
-   },
-   {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T21:45:15+00:00"
-   },
-   {
-    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T21:18:24+00:00"
-   },
-   {
-    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-18T19:55:02+00:00"
-   },
-   {
-    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-    "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T10:53:15-05:00"
-   },
-   {
-    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-    "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T10:52:14-05:00"
-   },
-   {
-    "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-    "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-18T10:26:52-05:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "Linux app support fixes one of the Googlebooks\u2019 biggest problems",
-    "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-    "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T18:47:42-05:00"
-   },
-   {
-    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-    "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-    "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicol\u00e1s Maduro\u2019s capture is a setback for federal efforts to police insider trading on prediction markets",
-    "image": "https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-18T23:41:56+00:00"
-   },
-   {
-    "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T18:04:08-05:00"
-   },
-   {
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T17:37:33-05:00"
-   },
-   {
-    "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-    "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-    "summary": "Verizon\u2019s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-    "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-18T22:30:00+00:00"
-   },
-   {
-    "title": "Vampire Survivors\u2019 new \u2018time-waster\u2019 party spinoff is free until Sunday",
-    "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-    "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T14:01:12-05:00"
-   },
-   {
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-18T16:00:00+00:00"
-   },
-   {
-    "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
-    "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-    "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon\u2019s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T10:21:38-05:00"
-   },
-   {
-    "title": "007 First Light is getting a sequel",
-    "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-    "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T10:18:04-05:00"
-   },
-   {
-    "title": "The Snap Specs are a disaster",
-    "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-    "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T09:39:32-05:00"
-   },
-   {
-    "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-    "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
-    "summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
-    "image": "https://media.wired.com/photos/6b247c097c8bdb3b5dfb137c/master/pass/The-Stick-Vacuum-I-Can't-Stop-Using-Is-On-Sale.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-18T14:34:03+00:00"
-   },
-   {
-    "title": "The first live-action Zelda movie footage is coming next week",
-    "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-    "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-18T09:21:39-05:00"
    }
   ]
  },
