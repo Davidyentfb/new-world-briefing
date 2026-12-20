@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-19T22:58:13.082693+00:00",
+ "generated_at": "2026-12-20T01:51:04.502884+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+    "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-19T19:38:41-05:00"
+   },
    {
     "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
     "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
@@ -21,7 +30,7 @@
     "published": "2026-12-19T16:00:36-05:00"
    },
    {
-    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
     "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
@@ -100,18 +109,18 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-19T05:00:00-05:00"
-   },
-   {
-    "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-    "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-    "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T02:29:05-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "summary": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
+    "image": "https://images.mktw.net/im-40530185",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-19T23:00:00+00:00"
+   },
    {
     "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
     "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -174,15 +183,6 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-19T15:13:00+00:00"
-   },
-   {
-    "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-    "summary": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
-    "image": "https://images.mktw.net/im-71332581",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-19T15:00:00+00:00"
    },
    {
     "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
