@@ -1,7 +1,16 @@
 {
- "generated_at": "2026-12-20T18:48:20.663392+00:00",
+ "generated_at": "2026-12-20T20:12:02.977037+00:00",
  "boards": {
   "Markets & Money": [
+   {
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-20T20:06:14+00:00"
+   },
    {
     "title": "Anthropic to block Claude from being used to pretrain new AI models",
     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -9,7 +18,7 @@
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-20T18:19:02+00:00"
+    "published": "2026-12-20T19:30:58+00:00"
    },
    {
     "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
@@ -19,15 +28,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-20T18:18:29+00:00"
-   },
-   {
-    "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-20T17:39:54+00:00"
    },
    {
     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
@@ -232,7 +232,7 @@
     "published": "2026-12-20T17:57:08+00:00"
    },
    {
-    "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
     "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
     "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
     "image": "",
@@ -252,7 +252,7 @@
    {
     "title": "Vance calls out hecklers as he's booed at conservative conference",
     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
     "source": "BBC World",
     "category": "Top News",
@@ -313,18 +313,18 @@
     "published": "2026-12-20T11:14:22+00:00"
    },
    {
-    "title": "What to know about Trump Accounts \u2014 and its $1,000 gift",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-20T05:00:00-05:00"
    },
    {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
     "image": "",
     "source": "NPR",
     "category": "Top News",

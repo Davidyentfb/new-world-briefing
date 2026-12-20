@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:48:20.663392+00:00",
+ "generated_at": "2026-12-20T20:12:02.977037+00:00",
  "quotes": [
   {
    "symbol": "^DJI",
@@ -60,9 +60,9 @@
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 46853.85,
-   "change": -184.22,
-   "change_pct": -0.39,
+   "price": 46873.05,
+   "change": -165.02,
+   "change_pct": -0.35,
    "currency": "USD"
   },
   {
