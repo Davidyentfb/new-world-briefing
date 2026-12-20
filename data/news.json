@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-20T01:51:04.502884+00:00",
+ "generated_at": "2026-12-20T07:58:05.144881+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting\u2026",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T01:27:11-05:00"
+   },
+   {
+    "title": "Dozens injured as Israel anti-government protests turn violent",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T05:48:41+00:00"
+   },
+   {
+    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T05:26:43+00:00"
+   },
+   {
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T04:15:07+00:00"
+   },
+   {
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T02:00:53+00:00"
+   },
    {
     "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
     "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
@@ -28,15 +73,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-19T16:00:36-05:00"
-   },
-   {
-    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T20:38:17+00:00"
    },
    {
     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -73,42 +109,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-19T15:59:59+00:00"
-   },
-   {
-    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T12:37:58+00:00"
-   },
-   {
-    "title": "As in-laws take their property, these widows have no time to mourn",
-    "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T06:58:09-05:00"
-   },
-   {
-    "title": "High fuel costs are eating into city budgets, which has a domino effect",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-    "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T06:00:00-05:00"
-   },
-   {
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T05:00:00-05:00"
    }
   ],
   "Markets & Money": [
