@@ -1,7 +1,88 @@
 {
- "generated_at": "2026-12-20T07:58:05.144881+00:00",
+ "generated_at": "2026-12-20T14:25:20.601130+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T09:12:40-05:00"
+   },
+   {
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T08:41:34-05:00"
+   },
+   {
+    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T13:11:23+00:00"
+   },
+   {
+    "title": "Jordan executes three men over deadly church shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T11:32:25+00:00"
+   },
+   {
+    "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T11:14:22+00:00"
+   },
+   {
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T05:00:00-05:00"
+   },
+   {
+    "title": "What to know about Trump Accounts \u2014 and its $1,000 gift",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T05:00:00-05:00"
+   },
+   {
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T09:37:08+00:00"
+   },
+   {
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T03:27:10-05:00"
+   },
    {
     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
     "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
@@ -10,15 +91,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-20T01:27:11-05:00"
-   },
-   {
-    "title": "Dozens injured as Israel anti-government protests turn violent",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T05:48:41+00:00"
    },
    {
     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -33,85 +105,94 @@
     "title": "Vance calls out hecklers as he's booed at conservative conference",
     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
     "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-20T04:15:07+00:00"
-   },
-   {
-    "title": "Serbia seeks international help to investigate factory explosion",
-    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T02:00:53+00:00"
-   },
-   {
-    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-    "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T19:38:41-05:00"
-   },
-   {
-    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-    "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T17:31:42-05:00"
-   },
-   {
-    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-    "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-19T16:00:36-05:00"
-   },
-   {
-    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-    "summary": "The US Department of State says it will sell $7.8bn (\u00a36.1bn) in weapons to four allies.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T19:12:38+00:00"
-   },
-   {
-    "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-    "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T19:07:20+00:00"
-   },
-   {
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T17:22:40+00:00"
-   },
-   {
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-19T15:59:59+00:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "summary": "\u201cI cannot get my head around spending.\u201d",
+    "image": "https://images.mktw.net/im-38260927",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-20T14:00:00+00:00"
+   },
+   {
+    "title": "Can stocks pull off a Christmas miracle like we haven\u2019t seen in 18 years?",
+    "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "summary": "All investors want for Christmas is to break even in December.",
+    "image": "https://images.mktw.net/im-07525768",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-20T14:00:00+00:00"
+   },
+   {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked.\u201d",
+    "image": "https://images.mktw.net/im-45418197",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-20T13:30:00+00:00"
+   },
+   {
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-20T13:26:34+00:00"
+   },
+   {
+    "title": "Running shoes are booming. Wall Street isn't sold",
+    "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+    "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-20T13:00:01+00:00"
+   },
+   {
+    "title": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
+    "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+    "summary": "Contrarian analysts continue to believe the market\u2019s trend is down",
+    "image": "https://images.mktw.net/im-76242235",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-20T13:00:00+00:00"
+   },
+   {
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
+    "image": "https://images.mktw.net/im-87755380",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-20T13:00:00+00:00"
+   },
+   {
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-20T12:45:45+00:00"
+   },
+   {
+    "title": "New Berkshire buys push its Delta stake above 10%",
+    "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+    "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-20T12:30:21+00:00"
+   },
    {
     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
     "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
@@ -131,33 +212,6 @@
     "published": "2026-12-19T22:00:00+00:00"
    },
    {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
-    "image": "https://images.mktw.net/im-87755380",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-19T22:00:00+00:00"
-   },
-   {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "\u201cI\u2019m referring to banks and other institutions being cyber attacked.\u201d",
-    "image": "https://images.mktw.net/im-45418197",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-19T21:30:00+00:00"
-   },
-   {
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "summary": "\u201cI cannot get my head around spending.\u201d",
-    "image": "https://images.mktw.net/im-38260927",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-19T20:15:00+00:00"
-   },
-   {
     "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
     "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
     "summary": "\u2018I left the jewelry box at my father\u2019s house for personal reasons\u2019",
@@ -165,63 +219,90 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-19T20:00:00+00:00"
-   },
-   {
-    "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
-    "image": "https://images.mktw.net/im-771629",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-19T19:31:00+00:00"
-   },
-   {
-    "title": "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
-    "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-    "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here\u2019s why we\u2019re returning to retro devices and analog everything.",
-    "image": "https://images.mktw.net/im-27939126",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-19T15:13:00+00:00"
-   },
-   {
-    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-    "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-19T14:59:19+00:00"
-   },
-   {
-    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
-    "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-    "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-19T14:30:01+00:00"
-   },
-   {
-    "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-    "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-    "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-19T13:00:01+00:00"
-   },
-   {
-    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-    "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-    "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-19T12:00:01+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
+    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+    "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T09:00:00-05:00"
+   },
+   {
+    "title": "The US is supercharging car dependency",
+    "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T08:00:00-05:00"
+   },
+   {
+    "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+    "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+    "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+    "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T12:30:00+00:00"
+   },
+   {
+    "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+    "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+    "summary": "Tired of AI-polished smartphone photos? Rolling Square\u2019s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+    "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T12:00:00+00:00"
+   },
+   {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T06:59:15-05:00"
+   },
+   {
+    "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+    "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+    "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+    "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T11:30:00+00:00"
+   },
+   {
+    "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+    "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
+    "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+    "image": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T11:15:00+00:00"
+   },
+   {
+    "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+    "link": "https://www.wired.com/story/best-coffee-subscription/",
+    "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+    "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T11:06:00+00:00"
+   },
+   {
+    "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+    "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "summary": "OpenAI\u2019s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It\u2019s scary fast and got me $20 off.",
+    "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T10:30:00+00:00"
+   },
    {
     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
     "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
@@ -248,87 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-19T10:00:00-05:00"
-   },
-   {
-    "title": "Of course AI can\u2019t make GTA VI",
-    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-19T09:00:00-05:00"
-   },
-   {
-    "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-    "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-    "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-19T09:00:00-05:00"
-   },
-   {
-    "title": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
-    "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-    "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven\u2019t been notified about possible privacy risks.",
-    "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-19T13:00:00+00:00"
-   },
-   {
-    "title": "Our favorite Installer things of 2026",
-    "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-19T08:00:00-05:00"
-   },
-   {
-    "title": "\u2018Dune: Part Three\u2019 Review: Stunning Spectacle, Shallow Story",
-    "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-    "summary": "Denis Villeneuve\u2019s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-    "image": "https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-19T12:30:00+00:00"
-   },
-   {
-    "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-    "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-    "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
-    "image": "https://media.wired.com/photos/6b25a9f9079c7c4cdf93d47a/master/pass/Gear_Your%20Phone%20Now%20Comes%20With%20a%20Feature%20to%20Cure%20Your%20Car%20Sickness-v1.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-19T12:00:00+00:00"
-   },
-   {
-    "title": "Best AT&T Plan (2026): From Value to Elite",
-    "link": "https://www.wired.com/story/best-atandt-plan/",
-    "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
-    "image": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-19T11:30:00+00:00"
-   },
-   {
-    "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-    "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-    "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-    "image": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-19T11:00:00+00:00"
-   },
-   {
-    "title": "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should",
-    "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-    "summary": "Frank Herbert\u2019s Dune novels take place in a universe where \u201cthinking machines\u201d are banned. Maybe 21st-century humans should pay attention.",
-    "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-19T11:00:00+00:00"
    }
   ]
  },
