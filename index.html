@@ -124,6 +124,26 @@
   footer{padding:22px 0 40px;color:var(--muted);font-size:.82rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
   .loading{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--muted);padding:20px 0}
+
+  /* IG marketing neon — Waiting Room colors */
+  :root{--cream:#070b1e;--ink:#f4fbff;--gold:#ff8a00;--gold2:#ffb300;--muted:#9fd8e8;--line:#1e3a5f;--up:#00e5c7;--down:#ff2e88}
+  body{background:radial-gradient(900px 500px at 50% -100px,rgba(255,138,0,.35),transparent 60%),radial-gradient(800px 500px at 85% 0,rgba(255,46,136,.25),transparent 60%),linear-gradient(180deg,#070b1e,#0a1230 45%,#070b1e);color:var(--ink)}
+  .masthead h1{background:linear-gradient(90deg,#00e5ff,#00e5c7,#ffb300,#ff8a00,#ff2e88);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(0,229,255,.35))}
+  .mast-logo{width:190px;filter:drop-shadow(0 0 22px rgba(255,138,0,.55)) saturate(1.3);animation:floaty 5s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .dateline{color:#bffcff}.topnav nav a{color:#dffaff}.topnav nav a:hover{color:#ff2e88}
+  .subscribe{border-color:#00e5ff;color:#dffaff}.subscribe:hover{background:linear-gradient(90deg,#00b8d9,#ff2e88);color:#fff}
+  .ticker{border-top:2px solid #ff8a00;border-bottom:2px solid #00e5ff;background:rgba(0,229,255,.07);overflow:hidden}
+  .ticker-in{animation:tickslide 28s linear infinite;width:max-content}
+  @keyframes tickslide{0%{transform:translateX(0)}100%{transform:translateX(-35%)}}
+  .ticker .lbl{color:#ffb300}.up{color:#00e5c7}.down{color:#ff2e88}
+  .lead h2 .accent{color:#ff8a00}.lead .dek,.card p,.insider-dek{color:#cfeef7}
+  .rail{border-left:2px solid #ff2e88;background:linear-gradient(180deg,rgba(255,46,136,.10),rgba(0,229,255,.05));padding:16px 18px;border-radius:14px;box-shadow:0 0 28px rgba(255,46,136,.18)}
+  .rail h3{border-bottom:2px solid #00e5ff;color:#fff}
+  .rail-item{border-bottom:1px solid rgba(0,229,255,.25);transition:.25s}.rail-item:hover{transform:translateX(4px);color:#ffb300}
+  .board-head{border-bottom:2px solid #ff8a00}.card{border-top:2px solid #00e5ff}.card .cat,.seeall{color:#ff2e88}
+  .room{background:linear-gradient(135deg,#0a1230,#2a0a2e);color:#fff}.seg{border-top-color:#00e5ff}
+  @media(prefers-reduced-motion:reduce){.ticker-in,.mast-logo{animation:none}}
 </style>
 </head>
 <body>
