@@ -1,15 +1,134 @@
 {
- "generated_at": "2026-12-21T01:32:18.993744+00:00",
+ "generated_at": "2026-12-21T03:11:08.676819+00:00",
  "boards": {
+  "AI & Tech": [
+   {
+    "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T21:03:04-05:00"
+   },
+   {
+    "title": "The Verge\u2019s 2026 holiday gift guide",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T13:00:00-05:00"
+   },
+   {
+    "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
+    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+    "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T09:00:00-05:00"
+   },
+   {
+    "title": "The US is supercharging car dependency",
+    "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T08:00:00-05:00"
+   },
+   {
+    "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+    "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+    "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+    "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T12:30:00+00:00"
+   },
+   {
+    "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+    "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+    "summary": "Tired of AI-polished smartphone photos? Rolling Square\u2019s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+    "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T12:00:00+00:00"
+   },
+   {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-20T06:59:15-05:00"
+   },
+   {
+    "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+    "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+    "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+    "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T11:30:00+00:00"
+   },
+   {
+    "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+    "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
+    "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+    "image": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T11:15:00+00:00"
+   },
+   {
+    "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+    "link": "https://www.wired.com/story/best-coffee-subscription/",
+    "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+    "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T11:06:00+00:00"
+   },
+   {
+    "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+    "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "summary": "OpenAI\u2019s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It\u2019s scary fast and got me $20 off.",
+    "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-20T10:30:00+00:00"
+   },
+   {
+    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+    "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+    "summary": "With Christmas around the corner and Black Friday behind us, you might think you\u2019ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that\u2019s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-19T13:00:00-05:00"
+   }
+  ],
   "Markets & Money": [
    {
-    "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+    "title": "Nvidia customer Megaspeed could face further action in Singapore",
+    "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-21T02:02:34+00:00"
+   },
+   {
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
     "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-21T01:31:55+00:00"
+    "published": "2026-12-21T01:35:58+00:00"
    },
    {
     "title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
@@ -100,15 +219,6 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-20T14:00:00+00:00"
-   },
-   {
-    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-    "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-    "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-20T13:26:34+00:00"
    }
   ],
   "Top News": [
@@ -219,116 +329,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-20T05:00:00-05:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "The Verge\u2019s 2026 holiday gift guide",
-    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-20T13:00:00-05:00"
-   },
-   {
-    "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
-    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-    "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-20T09:00:00-05:00"
-   },
-   {
-    "title": "The US is supercharging car dependency",
-    "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-20T08:00:00-05:00"
-   },
-   {
-    "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-    "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
-    "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
-    "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-20T12:30:00+00:00"
-   },
-   {
-    "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-    "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
-    "summary": "Tired of AI-polished smartphone photos? Rolling Square\u2019s Await gives you charming, grainy snaps and automates the trip to the print shop.",
-    "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-20T12:00:00+00:00"
-   },
-   {
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-20T06:59:15-05:00"
-   },
-   {
-    "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
-    "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
-    "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
-    "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-20T11:30:00+00:00"
-   },
-   {
-    "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
-    "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
-    "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
-    "image": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-20T11:15:00+00:00"
-   },
-   {
-    "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
-    "link": "https://www.wired.com/story/best-coffee-subscription/",
-    "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
-    "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-20T11:06:00+00:00"
-   },
-   {
-    "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
-    "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-    "summary": "OpenAI\u2019s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It\u2019s scary fast and got me $20 off.",
-    "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-20T10:30:00+00:00"
-   },
-   {
-    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-    "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-    "summary": "With Christmas around the corner and Black Friday behind us, you might think you\u2019ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that\u2019s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-19T13:00:00-05:00"
-   },
-   {
-    "title": "The Verge\u2019s 2026 holiday gift guide for kids",
-    "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-    "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-19T10:00:00-05:00"
    }
   ]
  },
