@@ -175,6 +175,26 @@
   .lead img.lowres,.card img.lowres{width:auto;max-width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
   .card img{image-rendering:auto}
   @media(max-width:600px){.lead img{max-height:300px}}
+
+  /* Option 1 exact match 2026-12-21: black hero, white title, blue trust, red loud */
+  body{background:#ffffff}
+  .topnav,.masthead{background:#05070d;color:#ffffff;box-shadow:0 0 0 100vmax #05070d;clip-path:inset(0 -100vmax)}
+  .topnav{padding-top:16px;padding-bottom:6px}
+  .topnav nav a{color:#ffffff}.topnav nav a:hover{color:#4d7cff}
+  .subscribe{border-color:#ffffff;color:#ffffff;background:transparent}
+  .subscribe:hover{background:#e60012;border-color:#e60012;color:#ffffff}
+  .burger{border-color:#ffffff;color:#ffffff}
+  .masthead{padding:10px 0 22px}
+  .masthead h1{color:#ffffff;letter-spacing:.04em}
+  .dateline{color:#dbeafe;border-top:1px solid transparent;background:linear-gradient(90deg,transparent,#0047ff 30%,#e60012 70%,transparent) top/72% 1px no-repeat;padding-top:14px}
+  .dateline .sep{color:#e60012}
+  .mast-logo-wrap{background:transparent;border:none;box-shadow:none;padding:0}
+  .mast-logo{background:transparent;border:none;box-shadow:none;filter:drop-shadow(0 0 18px rgba(0,71,255,.35)) drop-shadow(0 8px 18px rgba(230,0,18,.22))}
+  .ticker{background:#05070d;color:#ffffff;border-top:2px solid #0047ff;border-bottom:1px solid #1e3a5f}
+  .ticker .lbl{color:#ffffff}.up{color:#22c55e}.down{color:#ff3b30}
+  :root{--trust:#0047ff;--urgent:#e60012;--gold:#0047ff;--down:#e60012}
+  .rail{border-left-color:#e60012}.card{border-top-color:#0047ff}
+  .cta{background:#e60012}.cta:hover{background:#0047ff}
 </style>
 </head>
 <body>
