@@ -144,6 +144,16 @@
   .board-head{border-bottom:2px solid #ff8a00}.card{border-top:2px solid #00e5ff}.card .cat,.seeall{color:#ff2e88}
   .room{background:linear-gradient(135deg,#0a1230,#2a0a2e);color:#fff}.seg{border-top-color:#00e5ff}
   @media(prefers-reduced-motion:reduce){.ticker-in,.mast-logo{animation:none}}
+
+  /* Logo + article image sizing fix 2026-12-21 */
+  .masthead{padding-top:26px;overflow:visible}
+  .mast-logo-wrap{display:inline-block;background:radial-gradient(120% 120% at 50% 20%,#1a2348,#070b1e 75%);border:1px solid rgba(0,229,255,.35);border-radius:18px;padding:14px 18px 10px;box-shadow:0 0 28px rgba(0,229,255,.18);margin:0 auto 10px}
+  .mast-logo{width:min(210px,58vw);max-width:100%;height:auto;max-height:270px;object-fit:contain;object-position:center;margin:0 auto;filter:none;animation:none}
+  img{max-width:100%}
+  .lead img{width:100%;max-height:420px;aspect-ratio:16/9;object-fit:cover;object-position:center}
+  .card img{width:100%;max-height:220px;aspect-ratio:16/9;object-fit:cover;object-position:center}
+  .popup img{max-height:140px;object-fit:cover}
+  @media(max-width:600px){.lead img{max-height:260px}.card img{max-height:200px}.mast-logo{width:min(180px,62vw)}}
 </style>
 </head>
 <body>
@@ -166,7 +176,7 @@
 
 <header class="masthead">
   <div class="wrap">
-    <img class="mast-logo" src="assets/nwb-logo-transparent.png" alt="New World Briefing" onerror="this.remove()">
+    <span class="mast-logo-wrap"><img class="mast-logo" src="assets/nwb-logo-transparent.png" width="480" height="603" alt="New World Briefing" fetchpriority="high" decoding="async" onerror="this.parentNode.remove()"></span>
     <h1>NEW WORLD BRIEFING</h1>
     <div class="dateline" id="dateline">—</div>
   </div>
@@ -279,7 +289,7 @@ async function load(){
     const lead = top.find(i => i.image) || top[0];
     if (lead){
       $("lead").innerHTML =
-        (lead.image ? '<img src="' + esc(lead.image) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
+        (lead.image ? '<img src="' + esc(lead.image) + '" alt="" width="960" height="540" sizes="(max-width:900px) 100vw, 760px" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : "") +
         '<h2><a href="' + esc(lead.link) + '" target="_blank" rel="noopener">' + accentTitle(lead.title) + '</a></h2>' +
         (lead.summary ? '<p class="dek">' + esc(lead.summary) + '</p>' : "") +
         '<div class="byline">BY ' + esc(lead.source.toUpperCase()) + ' — ' + timeAgo(lead.published) + ' — <span class="rep">REPORTED</span></div>';
@@ -292,7 +302,7 @@ async function load(){
 
     const card = (i) =>
       '<article class="card">' +
-      (i.image ? '<img src="' + esc(i.image) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
+      (i.image ? '<img src="' + esc(i.image) + '" alt="" width="640" height="360" sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 360px" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : "") +
       '<div class="cat">' + esc(i.source) + '</div>' +
       '<h4><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h4>' +
       (i.summary ? '<p>' + esc(i.summary.slice(0, 170)) + (i.summary.length > 170 ? "…" : "") + '</p>' : "") +
