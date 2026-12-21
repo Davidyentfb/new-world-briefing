@@ -125,29 +125,44 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
   .loading{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--muted);padding:20px 0}
 
-  /* IG marketing neon — Waiting Room colors */
-  :root{--cream:#070b1e;--ink:#f4fbff;--gold:#ff8a00;--gold2:#ffb300;--muted:#9fd8e8;--line:#1e3a5f;--up:#00e5c7;--down:#ff2e88}
-  body{background:radial-gradient(900px 500px at 50% -100px,rgba(255,138,0,.35),transparent 60%),radial-gradient(800px 500px at 85% 0,rgba(255,46,136,.25),transparent 60%),linear-gradient(180deg,#070b1e,#0a1230 45%,#070b1e);color:var(--ink)}
-  .masthead h1{background:linear-gradient(90deg,#00e5ff,#00e5c7,#ffb300,#ff8a00,#ff2e88);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(0,229,255,.35))}
-  .mast-logo{width:190px;filter:drop-shadow(0 0 22px rgba(255,138,0,.55)) saturate(1.3);animation:floaty 5s ease-in-out infinite}
-  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-  .dateline{color:#bffcff}.topnav nav a{color:#dffaff}.topnav nav a:hover{color:#ff2e88}
-  .subscribe{border-color:#00e5ff;color:#dffaff}.subscribe:hover{background:linear-gradient(90deg,#00b8d9,#ff2e88);color:#fff}
-  .ticker{border-top:2px solid #ff8a00;border-bottom:2px solid #00e5ff;background:rgba(0,229,255,.07);overflow:hidden}
+  /* Marketing colors refined (reels DSP3WvXkukZ + telloscales):
+     two quiet colors set the mood — black/white clarity+power with trust blue structure;
+     ONE loud color stands out — red urgency only. Orange/yellow sparingly, no purple/neon. */
+  :root{--cream:#ffffff;--ink:#111111;--gold:#1d4ed8;--gold2:#111111;--muted:#6b7280;--line:#d1d5db;--up:#16a34a;--down:#dc2626;
+    --trust:#1d4ed8;--urgent:#dc2626;--action:#f97316;--attention:#facc15}
+  body{background:#ffffff;color:#111111}
+  .masthead h1{color:#111111}
+  .dateline{color:#6b7280}.dateline .sep{color:var(--urgent)}
+  .topnav nav a{color:#111111}.topnav nav a:hover{color:var(--trust)}
+  .subscribe{border-color:#111111;color:#111111;background:#fff}
+  .subscribe:hover{background:#111111;border-color:#111111;color:#fff}
+  .burger{border-color:#111111;color:#111111}
+  .ticker{border-top:1px solid #111111;border-bottom:1px solid #111111;background:#111111;color:#ffffff;overflow:hidden}
   .ticker-in{animation:tickslide 28s linear infinite;width:max-content}
   @keyframes tickslide{0%{transform:translateX(0)}100%{transform:translateX(-35%)}}
-  .ticker .lbl{color:#ffb300}.up{color:#00e5c7}.down{color:#ff2e88}
-  .lead h2 .accent{color:#ff8a00}.lead .dek,.card p,.insider-dek{color:#cfeef7}
-  .rail{border-left:2px solid #ff2e88;background:linear-gradient(180deg,rgba(255,46,136,.10),rgba(0,229,255,.05));padding:16px 18px;border-radius:14px;box-shadow:0 0 28px rgba(255,46,136,.18)}
-  .rail h3{border-bottom:2px solid #00e5ff;color:#fff}
-  .rail-item{border-bottom:1px solid rgba(0,229,255,.25);transition:.25s}.rail-item:hover{transform:translateX(4px);color:#ffb300}
-  .board-head{border-bottom:2px solid #ff8a00}.card{border-top:2px solid #00e5ff}.card .cat,.seeall{color:#ff2e88}
-  .room{background:linear-gradient(135deg,#0a1230,#2a0a2e);color:#fff}.seg{border-top-color:#00e5ff}
-  @media(prefers-reduced-motion:reduce){.ticker-in,.mast-logo{animation:none}}
+  .ticker .lbl{color:var(--attention)}.up{color:#4ade80}.down{color:#f87171}
+  .lead h2{color:#111111}.lead h2 .accent{color:var(--urgent)}
+  .lead .dek,.card p,.insider-dek{color:#374151}
+  .byline .rep{color:var(--trust)}
+  .rail{border-left:4px solid var(--urgent);background:#f9fafb;padding:16px 18px;border-radius:0 12px 12px 0}
+  .rail h3{border-bottom:2px solid #111111;color:#111111}
+  .rail-item{border-bottom:1px solid #e5e7eb;transition:.25s}.rail-item:hover{transform:translateX(4px);color:var(--trust)}
+  .rail-item .cat{color:var(--urgent);font-weight:700}
+  .board-head{border-bottom:2px solid #111111}.board-head .fig{color:var(--trust)}
+  .card{border-top:2px solid var(--trust)}.card .cat,.seeall{color:var(--trust);font-weight:700}
+  .insider-row .sec{color:var(--trust)}
+  .room{background:#111111;color:#ffffff}.room h3 span{color:#ffffff}
+  .room .when{color:#d1d5db}.seg{border-top-color:var(--trust)}.seg p{color:#e5e7eb}
+  .standard{border-top-color:#374151;color:#f3f4f6}
+  .cta{background:var(--urgent);color:#ffffff}.cta:hover{background:var(--action);color:#fff}
+  .popup{background:#111111;color:#ffffff;border-color:#374151;border-top:4px solid var(--urgent)}
+  .popup-body .kicker,.popup h3 span{color:#ffffff}
+  footer{color:#6b7280}
+  @media(prefers-reduced-motion:reduce){.ticker-in{animation:none}}
 
   /* Logo + article image sizing fix 2026-12-21 */
   .masthead{padding-top:26px;overflow:visible}
-  .mast-logo-wrap{display:inline-block;background:radial-gradient(120% 120% at 50% 20%,#1a2348,#070b1e 75%);border:1px solid rgba(0,229,255,.35);border-radius:18px;padding:14px 18px 10px;box-shadow:0 0 28px rgba(0,229,255,.18);margin:0 auto 10px}
+  .mast-logo-wrap{display:inline-block;background:#111111;border:2px solid #111111;border-radius:18px;padding:14px 18px 10px;box-shadow:0 10px 28px rgba(17,17,17,.22);margin:0 auto 10px}
   .mast-logo{width:min(210px,58vw);max-width:100%;height:auto;max-height:270px;object-fit:contain;object-position:center;margin:0 auto;filter:none;animation:none}
   img{max-width:100%}
   .lead img{width:100%;max-height:420px;aspect-ratio:16/9;object-fit:cover;object-position:center}
