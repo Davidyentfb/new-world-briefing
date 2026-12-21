@@ -1,7 +1,25 @@
 {
- "generated_at": "2026-12-20T23:41:09.521522+00:00",
+ "generated_at": "2026-12-21T01:32:18.993744+00:00",
  "boards": {
   "Markets & Money": [
+   {
+    "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-21T01:31:55+00:00"
+   },
+   {
+    "title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
+    "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+    "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-20T23:45:53+00:00"
+   },
    {
     "title": "SpaceX aborts Starship test flight due to fuel leak",
     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
@@ -91,27 +109,18 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-20T13:26:34+00:00"
-   },
-   {
-    "title": "Running shoes are booming. Wall Street isn't sold",
-    "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-    "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-20T13:00:01+00:00"
-   },
-   {
-    "title": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
-    "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-    "summary": "Contrarian analysts continue to believe the market\u2019s trend is down",
-    "image": "https://images.mktw.net/im-76242235",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-20T13:00:00+00:00"
    }
   ],
   "Top News": [
+   {
+    "title": "Many Americans balk at AI in a new poll; Timoth\u00e9e Chalamet is right there with them",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T19:08:55-05:00"
+   },
    {
     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -206,15 +215,6 @@
     "title": "4 million Americans have no vote in Congress. Who represents them?",
     "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
     "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T05:00:00-05:00"
-   },
-   {
-    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
