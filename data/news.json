@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-20T22:18:37.923493+00:00",
+ "generated_at": "2026-12-20T23:41:09.521522+00:00",
  "boards": {
   "Markets & Money": [
    {
-    "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+    "title": "SpaceX aborts Starship test flight due to fuel leak",
     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
     "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-20T21:30:01+00:00"
+    "published": "2026-12-20T22:39:30+00:00"
    },
    {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -109,6 +109,116 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-20T13:00:00+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T22:19:15+00:00"
+   },
+   {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T17:57:08+00:00"
+   },
+   {
+    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+    "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T12:02:00-05:00"
+   },
+   {
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T15:29:13+00:00"
+   },
+   {
+    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T10:23:20-05:00"
+   },
+   {
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T09:12:40-05:00"
+   },
+   {
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T08:41:34-05:00"
+   },
+   {
+    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+    "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T13:11:23+00:00"
+   },
+   {
+    "title": "Jordan executes three men over deadly church shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T11:32:25+00:00"
+   },
+   {
+    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-20T11:14:22+00:00"
+   },
+   {
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T05:00:00-05:00"
+   },
+   {
+    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-20T05:00:00-05:00"
    }
   ],
   "AI & Tech": [
@@ -219,116 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-19T10:00:00-05:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T17:57:08+00:00"
-   },
-   {
-    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-    "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-    "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T12:02:00-05:00"
-   },
-   {
-    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T15:50:30+00:00"
-   },
-   {
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T15:29:13+00:00"
-   },
-   {
-    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-    "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T10:23:20-05:00"
-   },
-   {
-    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-    "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T09:12:40-05:00"
-   },
-   {
-    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T08:41:34-05:00"
-   },
-   {
-    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T13:11:23+00:00"
-   },
-   {
-    "title": "Jordan executes three men over deadly church shooting",
-    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T11:32:25+00:00"
-   },
-   {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-20T11:14:22+00:00"
-   },
-   {
-    "title": "What to know about Trump Accounts \u2014 and their $1,000 gift",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T05:00:00-05:00"
-   },
-   {
-    "title": "4 million Americans have no vote in Congress. Who represents them?",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-20T05:00:00-05:00"
    }
   ]
  },
