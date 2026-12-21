@@ -195,6 +195,13 @@
   :root{--trust:#0047ff;--urgent:#e60012;--gold:#0047ff;--down:#e60012}
   .rail{border-left-color:#e60012}.card{border-top-color:#0047ff}
   .cta{background:#e60012}.cta:hover{background:#0047ff}
+
+  /* Hero logo exact 2026-12-21: chrome NWB + red glow + globe on pure black, full, no box */
+  .topnav,.masthead{background:#000000;box-shadow:0 0 0 100vmax #000000}
+  .masthead{padding:6px 0 24px;overflow:visible}
+  .mast-logo-wrap{display:block;background:#000000;border:none;border-radius:0;box-shadow:none;padding:0;margin:0 auto}
+  .mast-logo{display:block;width:min(430px,88vw);max-width:88vw;height:auto;max-height:none;object-fit:contain;object-position:center;margin:0 auto;padding:0;background:#000000;border:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 0 22px rgba(230,0,18,.45))}
+  @media(max-width:600px){.mast-logo{width:min(360px,88vw);max-width:88vw}}
 </style>
 </head>
 <body>
@@ -217,7 +224,7 @@
 
 <header class="masthead">
   <div class="wrap">
-    <span class="mast-logo-wrap"><img class="mast-logo" src="assets/nwb-logo-transparent.png?v=20261221b" width="480" height="603" alt="New World Briefing" fetchpriority="high" decoding="async" onerror="this.parentNode.remove()"></span>
+    <span class="mast-logo-wrap"><img class="mast-logo" src="assets/nwb-logo-transparent.png?v=20261221c" width="480" height="603" alt="New World Briefing" fetchpriority="high" decoding="async" onerror="this.parentNode.remove()"></span>
     <h1>NEW WORLD BRIEFING</h1>
     <div class="dateline" id="dateline">—</div>
   </div>
