@@ -55,6 +55,24 @@ IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 MRSS = {"m": "http://search.yahoo.com/mrss/", "a": "http://www.w3.org/2005/Atom"}
 
 
+def upgrade_image_url(url):
+    """Feed thumbs are often tiny (BBC RSS = 240px wide) and blur when the
+    lead slot stretches them. Bump known CDN size segments to hi-res."""
+    if not url:
+        return url
+    url = re.sub(
+        r"(ichef\.bbci\.co\.uk/ace/(?:standard|ws)/)(\d+)(/)",
+        lambda m: m.group(1) + ("976" if int(m.group(2)) < 976 else m.group(2)) + m.group(3),
+        url,
+    )
+    url = re.sub(
+        r"([?&](?:width|w)=)(\d+)",
+        lambda m: m.group(1) + ("976" if int(m.group(2)) < 976 else m.group(2)),
+        url,
+    )
+    return url
+
+
 def find_image(node):
     """Best-effort image URL for a feed item; '' when none. Never raises."""
     try:
@@ -64,19 +82,19 @@ def find_image(node):
                 medium = (el.get("medium") or "").lower()
                 etype = (el.get("type") or "").lower()
                 if url and (medium in ("", "image") or etype.startswith("image")):
-                    return url
+                    return upgrade_image_url(url)
         for el in node.findall("enclosure"):
             if (el.get("type") or "").lower().startswith("image") and el.get("url"):
-                return el.get("url").strip()
+                return upgrade_image_url(el.get("url").strip())
         for el in node.findall("a:link", MRSS):
             if el.get("rel") == "enclosure" and (el.get("type") or "").lower().startswith("image") and el.get("href"):
-                return el.get("href").strip()
+                return upgrade_image_url(el.get("href").strip())
         for tag in ("description", "summary", "content", "a:summary", "a:content"):
             el = node.find(tag, MRSS)
             if el is not None and el.text:
                 m = IMG_RE.search(el.text)
                 if m:
-                    return m.group(1).strip()
+                    return upgrade_image_url(m.group(1).strip())
     except Exception:
         pass
     return ""
@@ -170,7 +188,7 @@ def fetch_news():
                     "title": clean(row.get("headline", ""), 200),
                     "link": row.get("url", ""),
                     "summary": clean(row.get("summary", "")),
-                    "image": (row.get("image") or "").strip(),
+                    "image": upgrade_image_url((row.get("image") or "").strip()),
                     "source": "Finnhub · " + (row.get("source") or "Wire"),
                     "category": "Markets & Money",
                     "published": datetime.fromtimestamp(ts, timezone.utc).isoformat() if ts else None,

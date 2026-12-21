@@ -154,6 +154,12 @@
   .card img{width:100%;max-height:220px;aspect-ratio:16/9;object-fit:cover;object-position:center}
   .popup img{max-height:140px;object-fit:cover}
   @media(max-width:600px){.lead img{max-height:260px}.card img{max-height:200px}.mast-logo{width:min(180px,62vw)}}
+
+  /* Lead image sharpness fix 2026-12-21: never upscale low-res feed thumbs */
+  .lead img{width:min(100%,720px);max-width:720px;max-height:360px;image-rendering:auto}
+  .lead img.lowres,.card img.lowres{width:auto;max-width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
+  .card img{image-rendering:auto}
+  @media(max-width:600px){.lead img{max-height:300px}}
 </style>
 </head>
 <body>
@@ -242,6 +248,29 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => (s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
+/* Feed thumbs are often tiny (BBC RSS = 240px). Upgrade known CDN size
+   segments to a hi-res variant; onerror falls back to the original URL. */
+function hiRes(url){
+  if(!url) return url;
+  return url
+    .replace(/(ichef\.bbci\.co\.uk\/ace\/(?:standard|ws)\/)(\d+)(\/)/, (m,p,n,s)=> p + (parseInt(n,10) < 976 ? "976" : n) + s)
+    .replace(/([?&](?:width|w)=)(\d+)/, (m,p,n)=> p + (parseInt(n,10) < 976 ? "976" : n));
+}
+/* If the source is still smaller than the slot, show it at natural size
+   instead of stretching it blurry. */
+function fitNatural(img){
+  if(img.naturalWidth && img.naturalWidth < 720){
+    img.classList.add("lowres");
+    img.style.width = "min(100%," + img.naturalWidth + "px)";
+  }
+}
+function imgTag(url, attrs){
+  const hi = hiRes(url);
+  return '<img src="' + esc(hi) + '" data-orig="' + esc(url) + '" alt="" ' + attrs +
+    ' decoding="async" referrerpolicy="no-referrer" onload="fitNatural(this)"' +
+    ' onerror="if(this.dataset.orig&&this.src!==this.dataset.orig){this.src=this.dataset.orig}else{this.remove()}">';
+}
+
 function timeAgo(iso){
   if(!iso) return "";
   const s = (Date.now() - new Date(iso).getTime()) / 1000;
@@ -289,7 +318,7 @@ async function load(){
     const lead = top.find(i => i.image) || top[0];
     if (lead){
       $("lead").innerHTML =
-        (lead.image ? '<img src="' + esc(lead.image) + '" alt="" width="960" height="540" sizes="(max-width:900px) 100vw, 760px" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : "") +
+        (lead.image ? imgTag(lead.image, 'width="720" height="360" sizes="(max-width:900px) 100vw, 720px" loading="eager" fetchpriority="high"') : "") +
         '<h2><a href="' + esc(lead.link) + '" target="_blank" rel="noopener">' + accentTitle(lead.title) + '</a></h2>' +
         (lead.summary ? '<p class="dek">' + esc(lead.summary) + '</p>' : "") +
         '<div class="byline">BY ' + esc(lead.source.toUpperCase()) + ' — ' + timeAgo(lead.published) + ' — <span class="rep">REPORTED</span></div>';
@@ -302,7 +331,7 @@ async function load(){
 
     const card = (i) =>
       '<article class="card">' +
-      (i.image ? '<img src="' + esc(i.image) + '" alt="" width="640" height="360" sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 360px" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : "") +
+      (i.image ? imgTag(i.image, 'width="640" height="360" sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 360px" loading="lazy"') : "") +
       '<div class="cat">' + esc(i.source) + '</div>' +
       '<h4><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h4>' +
       (i.summary ? '<p>' + esc(i.summary.slice(0, 170)) + (i.summary.length > 170 ? "…" : "") + '</p>' : "") +
