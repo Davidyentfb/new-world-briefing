@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-22T07:00:19.490230+00:00",
+ "generated_at": "2026-12-22T13:25:05.060886+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-22T08:13:23-05:00"
+   },
+   {
+    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-22T08:10:33-05:00"
+   },
+   {
+    "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-22T12:57:35+00:00"
+   },
+   {
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-22T12:47:13+00:00"
+   },
    {
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -9,326 +45,290 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-22T06:54:51+00:00"
+    "published": "2026-12-22T12:47:12+00:00"
    },
    {
-    "title": "Why Canada is asking citizens to keep cash on hand",
-    "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-    "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+    "title": "Major Xbox outage stops some gamers from logging in and playing games",
+    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-21T23:02:47+00:00"
+    "published": "2026-12-22T12:44:31+00:00"
    },
    {
-    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-21T22:44:35+00:00"
-   },
-   {
-    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+    "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+    "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-21T17:29:58-05:00"
+    "published": "2026-12-22T07:20:54-05:00"
    },
    {
-    "title": "2026: The images that stayed with us",
-    "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-    "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+    "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+    "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+    "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-21T15:36:21-05:00"
+    "published": "2026-12-22T07:16:06-05:00"
    },
    {
-    "title": "The lawsuits are starting. When could we see more Epstein files?",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-    "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-22T12:11:00+00:00"
+   },
+   {
+    "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-22T11:56:42+00:00"
+   },
+   {
+    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+    "summary": "The demand for \"compute\" \u2014 shorthand for \"computing power\" \u2014 is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-21T15:23:58-05:00"
+    "published": "2026-12-22T06:00:00-05:00"
    },
    {
-    "title": "Two polar bears killed in Iceland after rare sighting in country",
-    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-21T18:58:37+00:00"
-   },
-   {
-    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-    "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-21T18:35:49+00:00"
-   },
-   {
-    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-21T17:59:27+00:00"
-   },
-   {
-    "title": "Greenland's PM says plan made in case he was seized by US",
-    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-21T16:47:35+00:00"
-   },
-   {
-    "title": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-    "summary": "U.S. Soccer has announced Roberto Mart\u00ednez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+    "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+    "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-21T09:02:39-05:00"
-   },
-   {
-    "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-    "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-    "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-21T07:10:21-05:00"
+    "published": "2026-12-22T06:00:00-05:00"
    }
   ],
   "Markets & Money": [
    {
-    "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
-    "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-    "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
+    "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+    "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+    "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here\u2019s the story they tell about the country.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-22T06:00:01+00:00"
+    "published": "2026-12-22T13:12:44+00:00"
    },
    {
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T05:53:00+00:00"
-   },
-   {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
-    "image": "https://images.mktw.net/im-87755380",
+    "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+    "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
+    "image": "https://images.mktw.net/im-728692",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-22T05:35:00+00:00"
+    "published": "2026-12-22T13:11:00+00:00"
    },
    {
-    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-    "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T04:04:18+00:00"
-   },
-   {
-    "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-    "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T03:10:35+00:00"
-   },
-   {
-    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-    "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T02:53:49+00:00"
-   },
-   {
-    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-    "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T02:48:32+00:00"
-   },
-   {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "summary": "\u201cI participate in a 12-step program and enabling is something we don\u2019t do.\u201d",
-    "image": "https://images.mktw.net/im-83833120",
+    "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here\u2019s what kept investors from flinching this time.",
+    "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+    "summary": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
+    "image": "https://images.mktw.net/im-20160782",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-22T01:35:00+00:00"
+    "published": "2026-12-22T13:03:00+00:00"
    },
    {
-    "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
-    "image": "https://images.mktw.net/im-45176413",
+    "title": "3 reasons this is a great time to buy stocks \u2014 and 3 stocks that insiders love",
+    "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+    "summary": "Corporate insiders are unusually bullish, and that\u2019s a good sign for everyday investors",
+    "image": "https://images.mktw.net/im-73090214",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-21T23:45:00+00:00"
+    "published": "2026-12-22T13:01:00+00:00"
    },
    {
-    "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-    "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-    "image": "https://images.mktw.net/im-77770215",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T23:25:00+00:00"
-   },
-   {
-    "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
-    "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-    "summary": "Those pervasive consumer installment loans are a \u2018slippery slope\u2019 for young consumers",
-    "image": "https://images.mktw.net/im-69618437",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T22:47:00+00:00"
-   },
-   {
-    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+    "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+    "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-21T22:08:11+00:00"
+    "published": "2026-12-22T12:54:40+00:00"
+   },
+   {
+    "title": "Four investing themes emerging on Wall Street for 2027",
+    "link": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
+    "summary": "Mike Santoli breaks down 'Own the AI adopters' and the other major investing themes that appear to be the consensus views on Wall Street.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T12:41:13+00:00"
+   },
+   {
+    "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+    "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+    "summary": "Fundstrat\u2019s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic\u2019s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+    "image": "https://images.mktw.net/im-48973511",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-22T12:37:00+00:00"
+   },
+   {
+    "title": "Medicare Advantage\u2019s biggest winner in 2026? Humana\u2019s stock.",
+    "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+    "summary": "The health insurer\u2019s stock has soared 72% so far this year. Will next year be another banner year?",
+    "image": "https://images.mktw.net/im-30449385",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-22T12:31:00+00:00"
+   },
+   {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+    "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T12:29:11+00:00"
+   },
+   {
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T12:26:53+00:00"
+   },
+   {
+    "title": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
+    "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+    "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
+    "image": "https://images.mktw.net/im-15140400",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-22T12:10:00+00:00"
+   },
+   {
+    "title": "History now suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+    "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+    "summary": "A record high may come in 2027, but investors should not try to time this market.",
+    "image": "https://images.mktw.net/im-98140085",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-22T11:57:00+00:00"
    }
   ],
   "AI & Tech": [
    {
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "Xbox is down, stopping users from signing in and playing games",
+    "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-21T18:05:26-05:00"
+    "published": "2026-12-22T08:07:33-05:00"
    },
    {
-    "title": "Congress approves warrantless surveillance \u2014 but swears change is coming",
-    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant.\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "The Arc browser is dead. It\u2019s also everywhere",
+    "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+    "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-21T17:37:01-05:00"
+    "published": "2026-12-22T08:00:00-05:00"
    },
    {
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "summary": "Nvidia CEO Jensen Huang\u2019s affairs galvanized Congress to pass sweeping measures designed to slow China\u2019s development of advanced AI.",
-    "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+    "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+    "link": "https://www.wired.com/story/the-best-android-tablets/",
+    "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+    "image": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-21T21:52:38+00:00"
+    "published": "2026-12-22T12:30:00+00:00"
    },
    {
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "The danger in Surprise",
+    "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+    "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-21T16:42:20-05:00"
+    "published": "2026-12-22T07:30:00-05:00"
    },
    {
-    "title": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
-    "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-21T15:50:41-05:00"
-   },
-   {
-    "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-    "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-    "summary": "Don\u2019t buy a loved one something you wouldn\u2019t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-    "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
+    "title": "I Don\u2019t Have to Touch My Toilet, and Neither Should You",
+    "link": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+    "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
+    "image": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-21T20:15:00+00:00"
+    "published": "2026-12-22T12:00:00+00:00"
    },
    {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-21T19:26:41+00:00"
-   },
-   {
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "title": "The smart home in 2026 was all talk",
+    "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+    "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "source": "The Verge",
     "category": "AI & Tech",
-    "published": "2026-12-21T14:00:00-05:00"
+    "published": "2026-12-22T07:00:00-05:00"
    },
    {
-    "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn\u2019t JD Vance",
-    "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-    "summary": "At Turning Point USA\u2019s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their \u201cdark horse\u201d candidate for 2028.",
-    "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
+    "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+    "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+    "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+    "image": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-21T18:11:26+00:00"
+    "published": "2026-12-22T11:30:00+00:00"
    },
    {
-    "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-    "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-    "summary": "With Christmas just days away, it\u2019s getting harder to find gifts on sale that\u2019ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon\u2019s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-21T12:57:29-05:00"
-   },
-   {
-    "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
-    "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-    "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-21T12:22:16-05:00"
-   },
-   {
-    "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-    "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-    "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-    "image": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
+    "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+    "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+    "summary": "A judge has temporarily blocked the government from dumping more internal USAID records online\u2014but lawyers in related cases say what\u2019s already been released undermines government claims.",
+    "image": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
-    "published": "2026-12-21T16:23:31+00:00"
+    "published": "2026-12-22T11:15:00+00:00"
+   },
+   {
+    "title": "MAGA Is Dead. The Battle for \u2018America First\u2019 Has Begun",
+    "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+    "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they\u2019re resurrecting an old standby that inspired Trumpism in the first place.",
+    "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-22T11:00:00+00:00"
+   },
+   {
+    "title": "Audiences Don\u2019t Want AI. Hollywood Should Listen to Them",
+    "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "summary": "Some of 2026\u2019s biggest movies at the box office\u2014The Odyssey, Backrooms, Dune: Part Three\u2014looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-22T11:00:00+00:00"
+   },
+   {
+    "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+    "link": "https://www.wired.com/review/amflow-tl-carbon/",
+    "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+    "image": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-22T10:45:00+00:00"
+   },
+   {
+    "title": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-22T05:41:22-05:00"
    }
   ]
  },
