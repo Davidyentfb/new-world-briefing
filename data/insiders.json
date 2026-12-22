@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:27:36.205995+00:00",
+ "generated_at": "2026-12-22T14:04:54.882437+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -16,17 +16,43 @@
    "buys": 6
   },
   {
-   "insider": "Kieser Brian Joseph",
-   "role": "Interim CEO",
-   "company": "Nexgel, Inc.",
-   "ticker": "NXGL",
-   "shares": 202693,
-   "price": 5.5,
-   "value": 1114811.5,
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057031/0001493152-26-057031-index.html",
-   "buys": 1
+   "insider": "Dunlap Michael S",
+   "role": "Executive Chairman of Board",
+   "company": "Nelnet Inc",
+   "ticker": "NNI",
+   "shares": 1056681.5,
+   "price": 108.11,
+   "value": 114243120.36,
+   "date": "2026-12-17",
+   "filed": "2026-12-21",
+   "link": "https://www.sec.gov/Archives/edgar/data/1258602/000100888626000272/0001008886-26-000272-index.html",
+   "buys": 10
+  },
+  {
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "company": "Atlassian Corp",
+   "ticker": "TEAM",
+   "shares": 13400,
+   "price": 126.44,
+   "value": 1694360.79,
+   "date": "2026-12-18",
+   "filed": "2026-12-21",
+   "link": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000059/0001666120-26-000059-index.html",
+   "buys": 9
+  },
+  {
+   "insider": "Global GP LLC",
+   "role": "Insider",
+   "company": "Global Partners LP",
+   "ticker": "GLP",
+   "shares": 6656,
+   "price": 43.89,
+   "value": 292120.08,
+   "date": "2026-12-21",
+   "filed": "2026-12-21",
+   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000104/0001339396-26-000104-index.html",
+   "buys": 3
   },
   {
    "insider": "Lorber David A",
@@ -46,13 +72,13 @@
    "role": "Director",
    "company": "Precipio, Inc.",
    "ticker": "PRPO",
-   "shares": 5586,
-   "price": 22.65,
-   "value": 126509.0,
+   "shares": 2966,
+   "price": 23.59,
+   "value": 69959.0,
    "date": "2026-12-15",
    "filed": "2026-12-15",
    "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
-   "buys": 4
+   "buys": 2
   },
   {
    "insider": "Brown Kyle Steven",
@@ -94,30 +120,17 @@
    "buys": 2
   },
   {
-   "insider": "Liu Chang",
-   "role": "Chief Executive Officer",
-   "company": "17 Education & Technology Group Inc.",
-   "ticker": "YQ",
-   "shares": 1033,
-   "price": 2.35,
-   "value": 2430.34,
-   "date": "2026-12-14",
-   "filed": "2026-12-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526498589/0001193125-26-498589-index.html",
-   "buys": 1
-  },
-  {
    "insider": "Manfre Thomas S.",
    "role": "EVP and CFO",
    "company": "Hoyne Bancorp, Inc.",
    "ticker": "HYNE",
-   "shares": 131,
-   "price": 17.51,
-   "value": 2293.67,
+   "shares": 47,
+   "price": 17.49,
+   "value": 821.99,
    "date": "2026-12-15",
    "filed": "2026-12-15",
    "link": "https://www.sec.gov/Archives/edgar/data/2073153/000110465926137365/0001104659-26-137365-index.html",
-   "buys": 5
+   "buys": 4
   }
  ]
 }
