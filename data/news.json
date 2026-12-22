@@ -1,125 +1,15 @@
 {
- "generated_at": "2026-12-22T02:59:57.967306+00:00",
+ "generated_at": "2026-12-22T07:00:19.490230+00:00",
  "boards": {
-  "Markets & Money": [
-   {
-    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-    "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T02:53:49+00:00"
-   },
-   {
-    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-    "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T02:52:26+00:00"
-   },
-   {
-    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-    "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T02:48:32+00:00"
-   },
-   {
-    "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-    "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T02:43:08+00:00"
-   },
-   {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "summary": "\u201cI participate in a 12-step program and enabling is something we don\u2019t do.\u201d",
-    "image": "https://images.mktw.net/im-83833120",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-22T01:35:00+00:00"
-   },
-   {
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T01:14:14+00:00"
-   },
-   {
-    "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
-    "image": "https://images.mktw.net/im-45176413",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T23:45:00+00:00"
-   },
-   {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
-    "image": "https://images.mktw.net/im-87755380",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T23:35:00+00:00"
-   },
-   {
-    "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-    "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-    "image": "https://images.mktw.net/im-77770215",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T23:25:00+00:00"
-   },
-   {
-    "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
-    "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-    "summary": "Those pervasive consumer installment loans are a \u2018slippery slope\u2019 for young consumers",
-    "image": "https://images.mktw.net/im-69618437",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T22:47:00+00:00"
-   },
-   {
-    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-21T22:08:11+00:00"
-   },
-   {
-    "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-    "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-    "image": "https://images.mktw.net/im-81977171",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-21T22:07:00+00:00"
-   }
-  ],
   "Top News": [
    {
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-22T01:35:15+00:00"
+    "published": "2026-12-22T06:54:51+00:00"
    },
    {
     "title": "Why Canada is asking citizens to keep cash on hand",
@@ -219,6 +109,116 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-21T07:10:21-05:00"
+   }
+  ],
+  "Markets & Money": [
+   {
+    "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
+    "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+    "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T06:00:01+00:00"
+   },
+   {
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T05:53:00+00:00"
+   },
+   {
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
+    "image": "https://images.mktw.net/im-87755380",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-22T05:35:00+00:00"
+   },
+   {
+    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T04:04:18+00:00"
+   },
+   {
+    "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+    "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T03:10:35+00:00"
+   },
+   {
+    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T02:53:49+00:00"
+   },
+   {
+    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-22T02:48:32+00:00"
+   },
+   {
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "summary": "\u201cI participate in a 12-step program and enabling is something we don\u2019t do.\u201d",
+    "image": "https://images.mktw.net/im-83833120",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-22T01:35:00+00:00"
+   },
+   {
+    "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
+    "image": "https://images.mktw.net/im-45176413",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-21T23:45:00+00:00"
+   },
+   {
+    "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
+    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+    "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+    "image": "https://images.mktw.net/im-77770215",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-21T23:25:00+00:00"
+   },
+   {
+    "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
+    "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+    "summary": "Those pervasive consumer installment loans are a \u2018slippery slope\u2019 for young consumers",
+    "image": "https://images.mktw.net/im-69618437",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-21T22:47:00+00:00"
+   },
+   {
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-21T22:08:11+00:00"
    }
   ],
   "AI & Tech": [
