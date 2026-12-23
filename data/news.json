@@ -1,78 +1,206 @@
 {
- "generated_at": "2026-12-23T15:45:06.456833+00:00",
+ "generated_at": "2026-12-23T21:16:53.531967+00:00",
  "boards": {
+  "AI & Tech": [
+   {
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T16:09:22-05:00"
+   },
+   {
+    "title": "The Kobo Libra Colour is a great Kindle alternative that\u2019s $30 off today",
+    "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+    "summary": "Whether you\u2019re looking for something to keep you entertained on a long flight or you\u2019re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T13:47:35-05:00"
+   },
+   {
+    "title": "The problem with crop-based jet fuel",
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes?&#160; That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-23T17:00:00+00:00"
+   },
+   {
+    "title": "See the data behind our investigation of deaths at the border",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-23T17:00:00+00:00"
+   },
+   {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.&#160; Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-23T17:00:00+00:00"
+   },
+   {
+    "title": "Samsung\u2019s new stove will watch your pot so it doesn\u2019t boil over",
+    "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+    "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T11:46:55-05:00"
+   },
+   {
+    "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T11:07:21-05:00"
+   },
+   {
+    "title": "2026, shipped",
+    "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+    "summary": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T11:00:00-05:00"
+   },
+   {
+    "title": "Pikmin 4 is one of Nintendo\u2019s best Switch games, and it\u2019s $20 off",
+    "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+    "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T10:15:42-05:00"
+   },
+   {
+    "title": "Claude is refusing to do a ton of math now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T10:13:22-05:00"
+   },
+   {
+    "title": "Werwulf is Robert Eggers\u2019 nastiest nightmare yet",
+    "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+    "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-23T10:00:00-05:00"
+   },
+   {
+    "title": "The Download: Science\u2019s existential AI crisis and the right to know",
+    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-23T13:10:00+00:00"
+   }
+  ],
   "Markets & Money": [
    {
-    "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-    "summary": "More than 70 million children have a \u201cTrump account\u201d in their name, and more than 30 million accounts have funds waiting to be claimed.",
-    "image": "https://images.mktw.net/im-77770215",
+    "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+    "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+    "summary": "\u2018One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone\u2019",
+    "image": "https://images.mktw.net/im-76392454",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-23T15:40:00+00:00"
+    "published": "2026-12-23T21:04:00+00:00"
    },
    {
-    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
-    "image": "https://images.mktw.net/im-55163284",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-23T15:39:00+00:00"
-   },
-   {
-    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-    "image": "https://images.mktw.net/im-76967397",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-23T15:18:00+00:00"
-   },
-   {
-    "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+    "summary": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-23T15:16:06+00:00"
+    "published": "2026-12-23T21:02:02+00:00"
    },
    {
-    "title": "Republicans are losing faith in the economy under Trump, surveys show",
-    "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-    "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+    "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
+    "image": "https://images.mktw.net/im-45176413",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-23T21:00:00+00:00"
+   },
+   {
+    "title": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack",
+    "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here\u2019s how to protect yourself if airfares drop.",
+    "image": "https://images.mktw.net/im-58821547",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-23T20:54:00+00:00"
+   },
+   {
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+    "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-23T15:03:18+00:00"
+    "published": "2026-12-23T20:36:29+00:00"
    },
    {
-    "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-    "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-    "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+    "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-23T14:53:32+00:00"
+    "published": "2026-12-23T20:22:45+00:00"
    },
    {
-    "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
-    "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-    "summary": "Moderna\u2019s shares soared this year as the biotech company\u2019s personalized cancer vaccine moves closer to reality.",
-    "image": "https://images.mktw.net/im-50342742",
+    "title": "Retailers are patenting tech that could use your data to set in-store prices \u2014 and takes it further online",
+    "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+    "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+    "image": "https://images.mktw.net/im-22206105",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-23T14:37:00+00:00"
+    "published": "2026-12-23T20:21:00+00:00"
    },
    {
-    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-    "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-    "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four years.",
-    "image": "https://images.mktw.net/im-85814560",
+    "title": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014 alongside these under-the-radar stocks",
+    "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+    "summary": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+    "image": "https://images.mktw.net/im-26882294",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-23T14:25:00+00:00"
+    "published": "2026-12-23T19:51:00+00:00"
+   },
+   {
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
+    "image": "https://images.mktw.net/im-87755380",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-23T19:16:00+00:00"
+   },
+   {
+    "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "summary": "\u201cWe\u2019re both married, and over the decades we\u2019ve raised children.\u201d",
+    "image": "https://images.mktw.net/im-00924947",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-23T19:00:00+00:00"
    },
    {
     "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
@@ -81,37 +209,64 @@
     "image": "https://images.mktw.net/im-85577589",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-23T14:15:00+00:00"
+    "published": "2026-12-23T19:00:00+00:00"
    },
    {
-    "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-    "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-    "summary": "The cybersecurity trade is red hot \u2014 and prompting investors to consider whether old-school technologies may be able to offer protections.",
-    "image": "https://images.mktw.net/im-28119437",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-23T14:04:00+00:00"
-   },
-   {
-    "title": "Here\u2019s something to talk about around the table this holiday: Your will and final wishes",
-    "link": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
-    "summary": "These topics are tough to discuss but so important \u2014 both for you and for your loved ones after you\u2019re gone.",
-    "image": "https://images.mktw.net/im-29864063",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-23T14:00:00+00:00"
-   },
-   {
-    "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-    "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+    "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-23T13:51:38+00:00"
+    "published": "2026-12-23T18:50:01+00:00"
    }
   ],
   "Top News": [
+   {
+    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T18:43:15+00:00"
+   },
+   {
+    "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-23T12:19:49-05:00"
+   },
+   {
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T16:56:28+00:00"
+   },
+   {
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T16:54:36+00:00"
+   },
+   {
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T16:02:19+00:00"
+   },
    {
     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -140,15 +295,6 @@
     "published": "2026-12-23T10:06:47-05:00"
    },
    {
-    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-23T13:37:26+00:00"
-   },
-   {
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
     "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
@@ -156,15 +302,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-23T12:36:17+00:00"
-   },
-   {
-    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-23T12:30:29+00:00"
    },
    {
     "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -176,159 +313,22 @@
     "published": "2026-12-23T07:14:37-05:00"
    },
    {
-    "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-    "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-    "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-23T11:09:01+00:00"
-   },
-   {
-    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-23T10:54:54+00:00"
-   },
-   {
-    "title": "Dozens killed in second deadly mudslide in Peru in a week",
-    "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-    "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Ni\u00f1o phenomenon.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-23T10:18:51+00:00"
-   },
-   {
-    "title": "Trump upended education in America. What can a new Congress do about it?",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-    "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can \u2014 and in some cases can't \u2014 do about it.",
+    "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+    "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-23T05:00:00-05:00"
+    "published": "2026-12-23T06:41:43-05:00"
    },
    {
-    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-    "summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
+    "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
     "image": "",
     "source": "NPR",
     "category": "Top News",
-    "published": "2026-12-23T05:00:00-05:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "Pikmin 4 is one of Nintendo\u2019s best Switch games, and it\u2019s $20 off today",
-    "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-    "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T10:15:42-05:00"
-   },
-   {
-    "title": "Claude is refusing to do a ton of math now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T10:13:22-05:00"
-   },
-   {
-    "title": "Werwulf is Robert Eggers\u2019 nastiest nightmare yet",
-    "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-    "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T10:00:00-05:00"
-   },
-   {
-    "title": "Friend\u2019s AI pendant is now $999 per month",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T09:03:21-05:00"
-   },
-   {
-    "title": "I tested five of the latest MacBook Neo competitors \u2014 they\u2019re surprisingly good",
-    "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-    "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T08:30:00-05:00"
-   },
-   {
-    "title": "The Download: Science\u2019s existential AI crisis and the right to know",
-    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-23T13:10:00+00:00"
-   },
-   {
-    "title": "The year wearables got creepy",
-    "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-    "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T08:00:00-05:00"
-   },
-   {
-    "title": "Meta is glasslighting me on smart glasses privacy",
-    "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T07:30:00-05:00"
-   },
-   {
-    "title": "Craighill\u2019s Swingtop Lighter Is Pure Mechanical Joy",
-    "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-    "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-    "image": "https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-23T12:00:00+00:00"
-   },
-   {
-    "title": "No human in the loop",
-    "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-23T07:00:00-05:00"
-   },
-   {
-    "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-    "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
-    "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as \u201ccell towers in the sky\u201d and more.",
-    "image": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/master/pass/Sceye%20ST1%20Lauch%206.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-23T11:45:00+00:00"
-   },
-   {
-    "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-    "link": "https://www.wired.com/story/best-unlimited-phone-plans/",
-    "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers\u2014AT&T, T-Mobile, and Verizon.",
-    "image": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-23T11:30:00+00:00"
+    "published": "2026-12-23T06:41:34-05:00"
    }
   ]
  },
