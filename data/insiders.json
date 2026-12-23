@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:04:54.882437+00:00",
+ "generated_at": "2026-12-23T13:52:21.764899+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -68,43 +68,17 @@
    "buys": 9
   },
   {
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "company": "Precipio, Inc.",
-   "ticker": "PRPO",
-   "shares": 2966,
-   "price": 23.59,
-   "value": 69959.0,
-   "date": "2026-12-15",
-   "filed": "2026-12-15",
-   "link": "https://www.sec.gov/Archives/edgar/data/1043961/000110465926137453/0001104659-26-137453-index.html",
-   "buys": 2
-  },
-  {
-   "insider": "Brown Kyle Steven",
-   "role": "CEO, President and CIO",
-   "company": "Trinity Capital Inc.",
-   "ticker": "TRIN",
-   "shares": 3445,
-   "price": 16.0,
-   "value": 55120.0,
-   "date": "2026-12-15",
-   "filed": "2026-12-17",
-   "link": "https://www.sec.gov/Archives/edgar/data/1786108/000119312526501656/0001193125-26-501656-index.html",
-   "buys": 1
-  },
-  {
-   "insider": "Matergia Ralph A",
-   "role": "Director",
-   "company": "Norwood Financial Corp",
-   "ticker": "NWFL",
-   "shares": 740,
-   "price": 30.59,
-   "value": 22640.19,
-   "date": "2026-12-15",
-   "filed": "2026-12-17",
-   "link": "https://www.sec.gov/Archives/edgar/data/1013272/000119312526500974/0001193125-26-500974-index.html",
-   "buys": 6
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "company": "American Shared Hospital Services",
+   "ticker": "AMS",
+   "shares": 36722,
+   "price": 1.09,
+   "value": 39882.95,
+   "date": "2026-12-22",
+   "filed": "2026-12-22",
+   "link": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040617/0001437749-26-040617-index.html",
+   "buys": 3
   },
   {
    "insider": "Lesser David H",
@@ -118,19 +92,6 @@
    "filed": "2026-12-18",
    "link": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226057517/0001493152-26-057517-index.html",
    "buys": 2
-  },
-  {
-   "insider": "Manfre Thomas S.",
-   "role": "EVP and CFO",
-   "company": "Hoyne Bancorp, Inc.",
-   "ticker": "HYNE",
-   "shares": 47,
-   "price": 17.49,
-   "value": 821.99,
-   "date": "2026-12-15",
-   "filed": "2026-12-15",
-   "link": "https://www.sec.gov/Archives/edgar/data/2073153/000110465926137365/0001104659-26-137365-index.html",
-   "buys": 4
   }
  ]
 }
