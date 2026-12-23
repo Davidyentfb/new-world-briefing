@@ -1,7 +1,153 @@
 {
- "generated_at": "2026-12-23T03:40:02.668081+00:00",
+ "generated_at": "2026-12-23T07:49:23.839075+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T07:21:26+00:00"
+   },
+   {
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T06:15:28+00:00"
+   },
+   {
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-23T01:11:14-05:00"
+   },
+   {
+    "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+    "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+    "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T01:18:57+00:00"
+   },
+   {
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T01:08:35+00:00"
+   },
+   {
+    "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+    "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T00:36:26+00:00"
+   },
+   {
+    "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+    "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+    "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-23T00:23:56+00:00"
+   },
+   {
+    "title": "Inside Trump's $25m deal to buy American Red Cross building",
+    "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-22T23:17:10+00:00"
+   },
+   {
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-22T20:13:34+00:00"
+   },
+   {
+    "title": "CDC releases a measles-response plan, but it's short on specifics",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+    "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-22T12:51:18-05:00"
+   },
+   {
+    "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+    "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-22T11:12:09-05:00"
+   },
+   {
+    "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-22T10:48:40-05:00"
+   }
+  ],
   "Markets & Money": [
+   {
+    "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+    "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+    "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-23T07:17:30+00:00"
+   },
+   {
+    "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+    "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+    "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-23T06:00:01+00:00"
+   },
+   {
+    "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+    "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-23T05:07:39+00:00"
+   },
+   {
+    "title": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
+    "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+    "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-23T04:45:19+00:00"
+   },
    {
     "title": "Trump says 'no immediate plan' for new military action against Iran",
     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
@@ -57,15 +203,6 @@
     "published": "2026-12-23T00:01:00+00:00"
    },
    {
-    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-    "summary": "CNBC\u2019s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T23:56:51+00:00"
-   },
-   {
     "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
     "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
     "summary": "Switzerland\u2019s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
@@ -82,146 +219,18 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-22T22:45:00+00:00"
-   },
-   {
-    "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "summary": "Trump said \u201cwe\u2019ll see\u201d when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T22:38:03+00:00"
-   },
-   {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
-    "image": "https://images.mktw.net/im-87755380",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-22T21:45:00+00:00"
-   },
-   {
-    "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
-    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-    "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-22T21:20:44+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-23T01:08:35+00:00"
-   },
-   {
-    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-22T22:17:03+00:00"
-   },
-   {
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-22T21:32:03+00:00"
-   },
-   {
-    "title": "SpaceX makes historic double catch of Starship rocket",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-22T20:13:34+00:00"
-   },
-   {
-    "title": "What we know about Ukraine's new ballistic missile",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-22T20:04:03+00:00"
-   },
-   {
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-22T17:58:06+00:00"
-   },
-   {
-    "title": "CDC releases a measles-response plan, but it's short on specifics",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-    "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-22T12:51:18-05:00"
-   },
-   {
-    "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-    "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-22T11:12:09-05:00"
-   },
-   {
-    "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-22T10:48:40-05:00"
-   },
-   {
-    "title": "As famine looms, the people of the world's youngest nation are losing hope",
-    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-    "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-22T09:43:21-05:00"
-   },
-   {
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-22T14:38:28+00:00"
-   },
-   {
-    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-    "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-22T08:30:00-05:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+    "summary": "Estonia\u2019s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+    "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-23T07:00:00+00:00"
+   },
    {
     "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -320,15 +329,6 @@
     "source": "MIT Technology Review",
     "category": "AI & Tech",
     "published": "2026-12-22T13:10:00+00:00"
-   },
-   {
-    "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
-    "link": "https://www.wired.com/story/the-best-android-tablets/",
-    "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
-    "image": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-22T12:30:00+00:00"
    }
   ]
  },

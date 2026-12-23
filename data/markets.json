@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:40:02.668081+00:00",
+ "generated_at": "2026-12-23T07:49:23.839075+00:00",
  "quotes": [
   {
    "symbol": "^DJI",
@@ -60,25 +60,25 @@
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 46960.33,
-   "change": -1013.18,
-   "change_pct": -2.11,
+   "price": 47304.0,
+   "change": -669.51,
+   "change_pct": -1.4,
    "currency": "USD"
   },
   {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3614.4,
-   "change": 7.1,
-   "change_pct": 0.2,
+   "price": 3618.5,
+   "change": 11.2,
+   "change_pct": 0.31,
    "currency": "USD"
   },
   {
    "symbol": "CL=F",
    "name": "Crude Oil",
-   "price": 84.11,
-   "change": -0.23,
-   "change_pct": -0.27,
+   "price": 83.11,
+   "change": -1.23,
+   "change_pct": -1.46,
    "currency": "USD"
   }
  ]
