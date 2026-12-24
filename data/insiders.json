@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:52:21.764899+00:00",
+ "generated_at": "2026-12-24T22:58:10.239748+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -7,13 +7,13 @@
    "role": "10% Owner",
    "company": "Delta Air Lines, Inc.",
    "ticker": "DAL",
-   "shares": 3815762,
-   "price": 80.83,
-   "value": 308416553.3,
+   "shares": 3075472,
+   "price": 81.17,
+   "value": 249641006.66,
    "date": "2026-12-18",
    "filed": "2026-12-18",
    "link": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.html",
-   "buys": 6
+   "buys": 5
   },
   {
    "insider": "Dunlap Michael S",
@@ -55,17 +55,30 @@
    "buys": 3
   },
   {
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "company": "Agora, Inc.",
+   "ticker": "API",
+   "shares": 52955,
+   "price": 3.73,
+   "value": 197715.81,
+   "date": "2026-12-21",
+   "filed": "2026-12-21",
+   "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526505928/0001193125-26-505928-index.html",
+   "buys": 3
+  },
+  {
    "insider": "Lorber David A",
    "role": "CHAIRMAN AND CEO",
    "company": "PhenixFIN Corp",
    "ticker": "PFX",
-   "shares": 4447,
-   "price": 44.26,
-   "value": 196835.61,
+   "shares": 3651,
+   "price": 44.11,
+   "value": 161051.92,
    "date": "2026-12-18",
    "filed": "2026-12-18",
    "link": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026131061/0001213900-26-131061-index.html",
-   "buys": 9
+   "buys": 6
   },
   {
    "insider": "Stachowiak Raymond C",
@@ -79,6 +92,19 @@
    "filed": "2026-12-22",
    "link": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040617/0001437749-26-040617-index.html",
    "buys": 3
+  },
+  {
+   "insider": "LaPenta Robert V Jr",
+   "role": "Director",
+   "company": "M-tron Industries, Inc.",
+   "ticker": "MPTI",
+   "shares": 500,
+   "price": 66.98,
+   "value": 33490.0,
+   "date": "2026-12-17",
+   "filed": "2026-12-23",
+   "link": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926040682/0001437749-26-040682-index.html",
+   "buys": 1
   },
   {
    "insider": "Lesser David H",
