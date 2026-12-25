@@ -1,7 +1,144 @@
 {
- "generated_at": "2026-12-25T16:00:50.992781+00:00",
+ "generated_at": "2026-12-25T21:34:19.879167+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T21:15:05+00:00"
+   },
+   {
+    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T21:14:34+00:00"
+   },
+   {
+    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T19:26:38+00:00"
+   },
+   {
+    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T13:50:32-05:00"
+   },
+   {
+    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T12:33:44-05:00"
+   },
+   {
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T16:09:00+00:00"
+   },
+   {
+    "title": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T14:01:20+00:00"
+   },
+   {
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T07:21:37-05:00"
+   },
+   {
+    "title": "How AI companies can avoid paying their fair share",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T07:00:00-05:00"
+   },
+   {
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T05:56:42-05:00"
+   },
+   {
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T05:00:00-05:00"
+   },
+   {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:47:36-05:00"
+   }
+  ],
   "Markets & Money": [
+   {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T20:30:00+00:00"
+   },
+   {
+    "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "summary": "\u201cHer employer does not offer any retirement plan.\u201d",
+    "image": "https://images.mktw.net/im-85577589",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T20:12:00+00:00"
+   },
+   {
+    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
+    "image": "https://images.mktw.net/im-62481411",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T19:15:00+00:00"
+   },
    {
     "title": "Is it fair to ask a family member for a loan right before Christmas?",
     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
@@ -9,7 +146,7 @@
     "image": "https://images.mktw.net/im-83833120",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-25T14:30:00+00:00"
+    "published": "2026-12-25T18:33:00+00:00"
    },
    {
     "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -19,15 +156,6 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-25T13:30:00+00:00"
-   },
-   {
-    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
-    "image": "https://images.mktw.net/im-62481411",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-25T12:30:00+00:00"
    },
    {
     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -91,134 +219,6 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-24T21:03:00+00:00"
-   },
-   {
-    "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-    "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-    "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here\u2019s how financial markets, banks and mail delivery will be affected.",
-    "image": "https://images.mktw.net/im-84333710",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T21:00:00+00:00"
-   },
-   {
-    "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
-    "image": "https://images.mktw.net/im-45176413",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T20:30:00+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "China warns of global economic chaos over US chip law",
-    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T14:01:20+00:00"
-   },
-   {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T13:26:26+00:00"
-   },
-   {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T13:03:48+00:00"
-   },
-   {
-    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T07:21:37-05:00"
-   },
-   {
-    "title": "How AI companies can avoid paying their fair share",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-    "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T07:00:00-05:00"
-   },
-   {
-    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T05:56:42-05:00"
-   },
-   {
-    "title": "How 'love thy neighbor' became a political rallying cry",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T05:00:00-05:00"
-   },
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:47:36-05:00"
-   },
-   {
-    "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-    "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:47:07-05:00"
-   },
-   {
-    "title": "Woman recalls how she became an organ donor for a child",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-    "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:46:32-05:00"
-   },
-   {
-    "title": "California encourages Colorado River states to follow its lead",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-    "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River \u2013 at least for a couple of years. Can its long-term strategy work upstream?",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T00:01:00-05:00"
-   },
-   {
-    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T00:22:28+00:00"
    }
   ],
   "AI & Tech": [
