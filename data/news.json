@@ -1,15 +1,42 @@
 {
- "generated_at": "2026-12-25T01:45:26.786441+00:00",
+ "generated_at": "2026-12-25T08:55:35.129545+00:00",
  "boards": {
   "Top News": [
    {
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T05:56:40+00:00"
+   },
+   {
+    "title": "California encourages Colorado River states to follow its lead",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+    "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River \u2013 at least for a couple of years. Can its long-term strategy work upstream?",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T00:01:00-05:00"
+   },
+   {
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
     "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-25T01:21:15+00:00"
+   },
+   {
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T00:22:28+00:00"
    },
    {
     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
@@ -57,15 +84,6 @@
     "published": "2026-12-24T19:16:27+00:00"
    },
    {
-    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T17:14:35+00:00"
-   },
-   {
     "title": "Belgium's king uses Christmas message to call for end to political crisis",
     "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
     "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
@@ -73,15 +91,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-24T16:58:08+00:00"
-   },
-   {
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T16:40:54+00:00"
    },
    {
     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -100,18 +109,18 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-24T09:40:34-05:00"
-   },
-   {
-    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T06:30:18-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-25T02:26:05+00:00"
+   },
    {
     "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -210,15 +219,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-24T16:34:28+00:00"
-   },
-   {
-    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-    "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-24T14:18:35+00:00"
    }
   ],
   "AI & Tech": [
