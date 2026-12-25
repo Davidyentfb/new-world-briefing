@@ -1,116 +1,6 @@
 {
- "generated_at": "2026-12-25T16:29:53.460748+00:00",
+ "generated_at": "2026-12-25T16:00:50.992781+00:00",
  "boards": {
-  "Top News": [
-   {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T16:19:14+00:00"
-   },
-   {
-    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T16:09:00+00:00"
-   },
-   {
-    "title": "China warns of global economic chaos over US chip law",
-    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T14:01:20+00:00"
-   },
-   {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T13:03:48+00:00"
-   },
-   {
-    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T07:21:37-05:00"
-   },
-   {
-    "title": "How AI companies can avoid paying their fair share",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-    "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T07:00:00-05:00"
-   },
-   {
-    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T05:56:42-05:00"
-   },
-   {
-    "title": "How 'love thy neighbor' became a political rallying cry",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T05:00:00-05:00"
-   },
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:47:36-05:00"
-   },
-   {
-    "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-    "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:47:07-05:00"
-   },
-   {
-    "title": "Woman recalls how she became an organ donor for a child",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-    "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:46:32-05:00"
-   },
-   {
-    "title": "California encourages Colorado River states to follow its lead",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-    "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River \u2013 at least for a couple of years. Can its long-term strategy work upstream?",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T00:01:00-05:00"
-   }
-  ],
   "Markets & Money": [
    {
     "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -219,6 +109,116 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-24T20:30:00+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T14:01:20+00:00"
+   },
+   {
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T13:26:26+00:00"
+   },
+   {
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T13:03:48+00:00"
+   },
+   {
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T07:21:37-05:00"
+   },
+   {
+    "title": "How AI companies can avoid paying their fair share",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T07:00:00-05:00"
+   },
+   {
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T05:56:42-05:00"
+   },
+   {
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T05:00:00-05:00"
+   },
+   {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:47:36-05:00"
+   },
+   {
+    "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+    "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:47:07-05:00"
+   },
+   {
+    "title": "Woman recalls how she became an organ donor for a child",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+    "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:46:32-05:00"
+   },
+   {
+    "title": "California encourages Colorado River states to follow its lead",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+    "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River \u2013 at least for a couple of years. Can its long-term strategy work upstream?",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T00:01:00-05:00"
+   },
+   {
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T00:22:28+00:00"
    }
   ],
   "AI & Tech": [
