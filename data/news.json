@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-24T21:29:06.631246+00:00",
+ "generated_at": "2026-12-25T01:45:26.786441+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T01:21:15+00:00"
+   },
+   {
+    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+    "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-24T16:27:24-05:00"
+   },
+   {
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T20:56:02+00:00"
+   },
+   {
+    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T20:54:43+00:00"
+   },
+   {
+    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+    "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+    "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-24T14:39:49-05:00"
+   },
+   {
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T19:16:27+00:00"
+   },
+   {
+    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T17:14:35+00:00"
+   },
+   {
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T16:58:08+00:00"
+   },
+   {
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T16:40:54+00:00"
+   },
+   {
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-24T15:31:12+00:00"
+   },
+   {
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-24T09:40:34-05:00"
+   },
+   {
+    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-24T06:30:18-05:00"
+   }
+  ],
   "Markets & Money": [
    {
     "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
@@ -9,7 +119,25 @@
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-24T21:23:37+00:00"
+    "published": "2026-12-25T00:22:25+00:00"
+   },
+   {
+    "title": "Business is booming in the year-round Christmas town",
+    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+    "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-24T22:35:24+00:00"
+   },
+   {
+    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
+    "image": "https://images.mktw.net/im-62481411",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-24T22:15:00+00:00"
    },
    {
     "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -75,15 +203,6 @@
     "published": "2026-12-24T19:08:00+00:00"
    },
    {
-    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
-    "image": "https://images.mktw.net/im-62481411",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T19:00:00+00:00"
-   },
-   {
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
@@ -93,15 +212,6 @@
     "published": "2026-12-24T16:34:28+00:00"
    },
    {
-    "title": "Business is booming in the year-round Christmas town",
-    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-    "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-24T16:08:01+00:00"
-   },
-   {
     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
     "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
     "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
@@ -109,116 +219,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-24T14:18:35+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-    "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-    "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T14:39:49-05:00"
-   },
-   {
-    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T17:14:35+00:00"
-   },
-   {
-    "title": "Belgium's king uses Christmas message to call for end to political crisis",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T16:58:08+00:00"
-   },
-   {
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T16:40:54+00:00"
-   },
-   {
-    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T15:31:12+00:00"
-   },
-   {
-    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-    "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T09:40:34-05:00"
-   },
-   {
-    "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-    "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T14:22:48+00:00"
-   },
-   {
-    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T12:52:12+00:00"
-   },
-   {
-    "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-    "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-    "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T12:35:23+00:00"
-   },
-   {
-    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T06:30:18-05:00"
-   },
-   {
-    "title": "Australian mainland set for first white Christmas in 20 years",
-    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T11:29:05+00:00"
-   },
-   {
-    "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-    "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T06:13:06-05:00"
    }
   ],
   "AI & Tech": [
