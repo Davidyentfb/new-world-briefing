@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:50:38.810950+00:00",
+ "generated_at": "2026-12-25T22:58:09.482774+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -146,17 +146,17 @@
    "buys": 2
   },
   {
-   "insider": "Dixon Robert E",
-   "role": "CEO/President",
-   "company": "MacKenzie Realty Capital, Inc.",
-   "ticker": "MKZR",
-   "shares": 20000,
-   "price": 0.69,
-   "value": 13893.43,
-   "date": "2026-12-21",
-   "filed": "2026-12-21",
-   "link": "https://www.sec.gov/Archives/edgar/data/1550913/000158232826000019/0001582328-26-000019-index.html",
-   "buys": 2
+   "insider": "Lesser David H",
+   "role": "CEO, CFO, Secretary, Treasurer",
+   "company": "Power REIT",
+   "ticker": "PW",
+   "shares": 1676,
+   "price": 5.15,
+   "value": 8631.4,
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "link": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226057517/0001493152-26-057517-index.html",
+   "buys": 1
   }
  ]
 }
