@@ -1,15 +1,105 @@
 {
- "generated_at": "2026-12-25T08:55:35.129545+00:00",
+ "generated_at": "2026-12-25T16:29:53.460748+00:00",
  "boards": {
   "Top News": [
    {
-    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-25T05:56:40+00:00"
+    "published": "2026-12-25T16:19:14+00:00"
+   },
+   {
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T16:09:00+00:00"
+   },
+   {
+    "title": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T14:01:20+00:00"
+   },
+   {
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T13:03:48+00:00"
+   },
+   {
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T07:21:37-05:00"
+   },
+   {
+    "title": "How AI companies can avoid paying their fair share",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T07:00:00-05:00"
+   },
+   {
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T05:56:42-05:00"
+   },
+   {
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T05:00:00-05:00"
+   },
+   {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:47:36-05:00"
+   },
+   {
+    "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+    "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:47:07-05:00"
+   },
+   {
+    "title": "Woman recalls how she became an organ donor for a child",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+    "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T04:46:32-05:00"
    },
    {
     "title": "California encourages Colorado River states to follow its lead",
@@ -19,99 +109,63 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-25T00:01:00-05:00"
-   },
-   {
-    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T01:21:15+00:00"
-   },
-   {
-    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T00:22:28+00:00"
-   },
-   {
-    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-    "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T16:27:24-05:00"
-   },
-   {
-    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T20:56:02+00:00"
-   },
-   {
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T20:54:43+00:00"
-   },
-   {
-    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-    "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-    "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T14:39:49-05:00"
-   },
-   {
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T19:16:27+00:00"
-   },
-   {
-    "title": "Belgium's king uses Christmas message to call for end to political crisis",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T16:58:08+00:00"
-   },
-   {
-    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-24T15:31:12+00:00"
-   },
-   {
-    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-    "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-24T09:40:34-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "summary": "\u201cI participate in a 12-step program and enabling is something we don\u2019t do.\u201d",
+    "image": "https://images.mktw.net/im-83833120",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T14:30:00+00:00"
+   },
+   {
+    "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "summary": "\u201cI have no other income beyond Social Security, which I started receiving at 62.\u201d",
+    "image": "https://images.mktw.net/im-81259084",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T13:30:00+00:00"
+   },
+   {
+    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
+    "image": "https://images.mktw.net/im-62481411",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T12:30:00+00:00"
+   },
+   {
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-25T12:00:01+00:00"
+   },
+   {
+    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T11:30:00+00:00"
+   },
+   {
+    "title": "Johnny Depp\u2019s property portfolio: From L.A. and the Bahamas to a French estate",
+    "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+    "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+    "image": "https://images.mktw.net/im-09042543",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-25T10:05:00+00:00"
+   },
    {
     "title": "Copper faces a $332 billion mining investment gap even as prices slide",
     "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
@@ -140,24 +194,6 @@
     "published": "2026-12-24T22:35:24+00:00"
    },
    {
-    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
-    "image": "https://images.mktw.net/im-62481411",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T22:15:00+00:00"
-   },
-   {
-    "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "summary": "\u201cI have no other income beyond Social Security, which I started receiving at 62.\u201d",
-    "image": "https://images.mktw.net/im-81259084",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T21:15:00+00:00"
-   },
-   {
     "title": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
     "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together \u201cFOREVER.\u201d",
@@ -183,45 +219,99 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-24T20:30:00+00:00"
-   },
-   {
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T20:00:00+00:00"
-   },
-   {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
-    "image": "https://images.mktw.net/im-87755380",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T19:30:00+00:00"
-   },
-   {
-    "title": "SpaceX stands to be the biggest contributor to the AI buildout \u2014 and these stocks could benefit",
-    "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-    "summary": "SpaceX\u2019s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-    "image": "https://images.mktw.net/im-99240166",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T19:08:00+00:00"
-   },
-   {
-    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-    "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-24T16:34:28+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-25T08:00:00-05:00"
+   },
+   {
+    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+    "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+    "summary": "Apple\u2019s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro\u2019s lid.",
+    "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-25T12:00:00+00:00"
+   },
+   {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-25T07:00:00-05:00"
+   },
+   {
+    "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
+    "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-25T07:00:00-05:00"
+   },
+   {
+    "title": "Element Roku TV Smart Projector Review: Simply Budget",
+    "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+    "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku\u2019s operating system makes it easy to use.",
+    "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-25T11:15:00+00:00"
+   },
+   {
+    "title": "Folding Phones Finally Broke Through in 2026",
+    "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+    "summary": "Apple\u2019s iPhone Duo finally made folding phones impossible to ignore\u2014and gave Android rivals a sudden boost.",
+    "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-25T11:00:00+00:00"
+   },
+   {
+    "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+    "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+    "summary": "In 2026, I couldn\u2019t spend time online without seeing ads for \u201canti-doomscrolling hobbies.\u201d But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+    "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-25T11:00:00+00:00"
+   },
+   {
+    "title": "Everything to Look for When Buying a New Laptop Right Now",
+    "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+    "summary": "Shopping for a laptop can be infuriating. Here\u2019s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+    "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-25T10:30:00+00:00"
+   },
+   {
+    "title": "This Is What a Quantum Guitar Sounds Like",
+    "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+    "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here\u2019s how it works.",
+    "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-25T10:00:00+00:00"
+   },
+   {
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of\u2026",
+    "image": "",
+    "source": "MIT Technology Review",
+    "category": "AI & Tech",
+    "published": "2026-12-25T10:00:00+00:00"
+   },
    {
     "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -239,96 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-24T10:30:00-05:00"
-   },
-   {
-    "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-24T08:08:03-05:00"
-   },
-   {
-    "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-    "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-    "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-24T08:00:00-05:00"
-   },
-   {
-    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-    "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-    "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-24T07:34:55-05:00"
-   },
-   {
-    "title": "The night sky is not your server farm",
-    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-24T07:00:00-05:00"
-   },
-   {
-    "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-    "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-    "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-    "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-24T11:30:00+00:00"
-   },
-   {
-    "title": "The FCC is retroactively banning \u2018DJI white-label\u2019 products",
-    "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-    "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-24T06:27:03-05:00"
-   },
-   {
-    "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-    "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-    "summary": "EcoFlow\u2019s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-    "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-24T11:02:00+00:00"
-   },
-   {
-    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-    "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-    "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-24T11:00:00+00:00"
-   },
-   {
-    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-    "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV\u2019s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-    "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-24T11:00:00+00:00"
-   },
-   {
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-24T05:50:37-05:00"
    }
   ]
  },
