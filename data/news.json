@@ -1,7 +1,25 @@
 {
- "generated_at": "2026-12-25T21:34:19.879167+00:00",
+ "generated_at": "2026-12-26T01:44:46.491700+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T01:15:47+00:00"
+   },
+   {
+    "title": "Faith leaders warn AI personhood would harm society",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-25T17:23:20-05:00"
+   },
    {
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -10,15 +28,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-25T21:15:05+00:00"
-   },
-   {
-    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-25T21:14:34+00:00"
    },
    {
     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -100,15 +109,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-25T05:00:00-05:00"
-   },
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-    "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T04:47:36-05:00"
    }
   ],
   "Markets & Money": [
