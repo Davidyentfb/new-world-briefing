@@ -1,15 +1,24 @@
 {
- "generated_at": "2026-12-26T01:44:46.491700+00:00",
+ "generated_at": "2026-12-26T08:34:24.135208+00:00",
  "boards": {
   "Top News": [
    {
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
     "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-26T01:15:47+00:00"
+    "published": "2026-12-26T07:32:20+00:00"
+   },
+   {
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T07:05:51+00:00"
    },
    {
     "title": "Faith leaders warn AI personhood would harm society",
@@ -46,6 +55,15 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-25T13:50:32-05:00"
+   },
+   {
+    "title": "Harry Potter fans and critics give their verdicts on new TV show",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-25T17:42:42+00:00"
    },
    {
     "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
@@ -91,27 +109,18 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-25T07:00:00-05:00"
-   },
-   {
-    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T05:56:42-05:00"
-   },
-   {
-    "title": "How 'love thy neighbor' became a political rallying cry",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-    "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-25T05:00:00-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+    "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "summary": "Syz Group\u2019s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-26T06:00:01+00:00"
+   },
    {
     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -194,6 +203,15 @@
     "published": "2026-12-25T02:26:05+00:00"
    },
    {
+    "title": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+    "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+    "summary": "Spotting AI\u2019s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-25T01:00:01+00:00"
+   },
+   {
     "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
     "summary": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
@@ -201,24 +219,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-25T00:22:25+00:00"
-   },
-   {
-    "title": "Business is booming in the year-round Christmas town",
-    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-    "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-24T22:35:24+00:00"
-   },
-   {
-    "title": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
-    "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-    "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together \u201cFOREVER.\u201d",
-    "image": "https://images.mktw.net/im-29429589",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-24T21:03:00+00:00"
    }
   ],
   "AI & Tech": [
