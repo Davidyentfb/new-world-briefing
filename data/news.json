@@ -1,7 +1,135 @@
 {
- "generated_at": "2026-12-26T19:41:39.986040+00:00",
+ "generated_at": "2026-12-26T23:37:11.532218+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-26T18:30:51-05:00"
+   },
+   {
+    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T23:19:31+00:00"
+   },
+   {
+    "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T23:03:13+00:00"
+   },
+   {
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T21:38:10+00:00"
+   },
+   {
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T20:45:16+00:00"
+   },
+   {
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T19:03:59+00:00"
+   },
+   {
+    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-26T12:13:16-05:00"
+   },
+   {
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T16:48:08+00:00"
+   },
+   {
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T16:14:23+00:00"
+   },
+   {
+    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-26T10:10:21-05:00"
+   },
+   {
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-26T13:05:14+00:00"
+   },
+   {
+    "title": "Perspective: Another year, another chat with the man in the big red suit",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+    "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-26T08:00:00-05:00"
+   }
+  ],
   "Markets & Money": [
+   {
+    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-26T21:04:40+00:00"
+   },
+   {
+    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
+    "image": "https://images.mktw.net/im-55163284",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-26T19:58:00+00:00"
+   },
    {
     "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
     "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -66,24 +194,6 @@
     "published": "2026-12-26T18:12:00+00:00"
    },
    {
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T18:00:00+00:00"
-   },
-   {
-    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-26T17:15:53+00:00"
-   },
-   {
     "title": "Buffett's children remain in control at Berkshire... for now",
     "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
@@ -109,116 +219,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-25T01:00:01+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T19:03:59+00:00"
-   },
-   {
-    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T18:27:47+00:00"
-   },
-   {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T18:18:43+00:00"
-   },
-   {
-    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T12:13:16-05:00"
-   },
-   {
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T16:48:08+00:00"
-   },
-   {
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T16:14:23+00:00"
-   },
-   {
-    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T15:19:58+00:00"
-   },
-   {
-    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T10:10:21-05:00"
-   },
-   {
-    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T13:05:14+00:00"
-   },
-   {
-    "title": "Perspective: Another year, another chat with the man in the big red suit",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-    "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T08:00:00-05:00"
-   },
-   {
-    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-    "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T12:10:29+00:00"
-   },
-   {
-    "title": "Boko Haram attack kills dozens of Chadian soldiers",
-    "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T06:32:03-05:00"
    }
   ],
   "AI & Tech": [
