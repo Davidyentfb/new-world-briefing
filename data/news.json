@@ -1,24 +1,96 @@
 {
- "generated_at": "2026-12-27T05:33:14.371515+00:00",
+ "generated_at": "2026-12-27T12:03:58.661232+00:00",
  "boards": {
   "Top News": [
    {
-    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+    "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+    "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T07:00:00-05:00"
+   },
+   {
+    "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+    "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+    "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T05:01:00-05:00"
+   },
+   {
+    "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+    "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+    "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T05:00:00-05:00"
+   },
+   {
+    "title": "The president is now in charge of picking the head of the Copyright Office",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+    "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T05:00:00-05:00"
+   },
+   {
+    "title": "Beirut flights to resume after street protests stopped air travel",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T09:18:03+00:00"
+   },
+   {
+    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T09:13:58+00:00"
+   },
+   {
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T08:33:11+00:00"
+   },
+   {
+    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T02:31:29-05:00"
+   },
+   {
+    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "summary": "A number of people died during a crowd surge before a stadium concert in Yaound\u00e9, officials say.",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
     "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-27T05:20:03+00:00"
+    "published": "2026-12-27T07:26:19+00:00"
    },
    {
     "title": "Hezbollah's top military commander killed in Israeli air strike",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-27T05:17:18+00:00"
+    "published": "2026-12-27T06:48:17+00:00"
    },
    {
     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -30,15 +102,6 @@
     "published": "2026-12-26T23:25:20-05:00"
    },
    {
-    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T00:40:13+00:00"
-   },
-   {
     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
     "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
     "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
@@ -46,72 +109,137 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-26T18:30:51-05:00"
+   }
+  ],
+  "AI & Tech": [
+   {
+    "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+    "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+    "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+    "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T12:00:00+00:00"
    },
    {
-    "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T23:03:13+00:00"
+    "title": "How China\u2019s EVs became an existential threat to the US",
+    "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-27T07:00:00-05:00"
    },
    {
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T19:03:59+00:00"
+    "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+    "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+    "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+    "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T11:30:00+00:00"
    },
    {
-    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T12:13:16-05:00"
+    "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+    "link": "https://www.wired.com/story/best-air-quality-monitors/",
+    "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home\u2019s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+    "image": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T11:05:00+00:00"
    },
    {
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T16:48:08+00:00"
+    "title": "Trump\u2019s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+    "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+    "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It\u2019s time for the Trump administration to lawyer up.",
+    "image": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T11:00:00+00:00"
    },
    {
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T16:14:23+00:00"
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+    "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T11:00:00+00:00"
    },
    {
-    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T10:10:21-05:00"
+    "title": "Climate Change Is Coming for Your Cup of Coffee",
+    "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+    "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+    "image": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T10:30:00+00:00"
    },
    {
-    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T13:05:14+00:00"
+    "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
+    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "summary": "After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T10:30:00+00:00"
+   },
+   {
+    "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+    "link": "https://www.wired.com/story/att-vs-verizon/",
+    "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+    "image": "https://media.wired.com/photos/6b2a065b2a46246f0c62f93f/master/pass/AT&T-vs.-Verizon--Comparing-Their-Offerings,-Strengths,-and-Weaknesses.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-27T10:00:00+00:00"
+   },
+   {
+    "title": "One company says Congress just gave it a green light for deep-sea mining",
+    "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-26T08:00:00-05:00"
+   },
+   {
+    "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
+    "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\"\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-26T07:00:00-05:00"
+   },
+   {
+    "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-25T08:00:00-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "summary": "\u201cI have no other income beyond Social Security, which I started receiving at 62.\u201d",
+    "image": "https://images.mktw.net/im-81259084",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T06:27:00+00:00"
+   },
+   {
+    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+    "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery\u2019s Jaecoo 7, which resembles the Evoque, has topped Britain\u2019s new-car charts.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-27T06:00:01+00:00"
+   },
    {
     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -185,15 +313,6 @@
     "published": "2026-12-26T18:15:00+00:00"
    },
    {
-    "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-    "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-    "summary": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
-    "image": "https://images.mktw.net/im-71332581",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T18:12:00+00:00"
-   },
-   {
     "title": "Buffett's children remain in control at Berkshire... for now",
     "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
@@ -210,125 +329,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-26T06:00:01+00:00"
-   },
-   {
-    "title": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
-    "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-    "summary": "Spotting AI\u2019s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-25T01:00:01+00:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "One company says Congress just gave it a green light for deep-sea mining",
-    "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-    "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-26T08:00:00-05:00"
-   },
-   {
-    "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-    "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-    "summary": "Apple\u2019s first folding phone supports the $79 Apple Pencil USB-C, but that doesn\u2019t mean you should buy one.",
-    "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T12:00:00+00:00"
-   },
-   {
-    "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
-    "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\"\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-26T07:00:00-05:00"
-   },
-   {
-    "title": "Best Puffer Jacket (2026): Patagonia, Arc\u2019teryx, REI",
-    "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-    "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-    "image": "https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T11:31:00+00:00"
-   },
-   {
-    "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-    "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
-    "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn\u2019t such a pain to use.",
-    "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T11:00:00+00:00"
-   },
-   {
-    "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-    "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-    "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-    "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T11:00:00+00:00"
-   },
-   {
-    "title": "Prediction Markets Are Ruining Reality TV",
-    "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-    "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses\u2014and Jeff Probst gets pissed.",
-    "image": "https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T11:00:00+00:00"
-   },
-   {
-    "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
-    "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-    "summary": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan.",
-    "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T10:30:00+00:00"
-   },
-   {
-    "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-    "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-    "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-    "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T10:30:00+00:00"
-   },
-   {
-    "title": "You\u2019ll Need to Update Your Phone More Often Now",
-    "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-    "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-    "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-26T10:00:00+00:00"
-   },
-   {
-    "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
-    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-25T08:00:00-05:00"
-   },
-   {
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-25T07:00:00-05:00"
    }
   ]
  },
