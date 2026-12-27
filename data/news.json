@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-26T23:37:11.532218+00:00",
+ "generated_at": "2026-12-27T05:33:14.371515+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "summary": "A number of people died during a crowd surge before a stadium concert in Yaound\u00e9, officials say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T05:20:03+00:00"
+   },
+   {
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T05:17:18+00:00"
+   },
+   {
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-26T23:25:20-05:00"
+   },
+   {
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T00:40:13+00:00"
+   },
    {
     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
     "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
@@ -12,15 +48,6 @@
     "published": "2026-12-26T18:30:51-05:00"
    },
    {
-    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
-    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T23:19:31+00:00"
-   },
-   {
     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
     "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
@@ -28,24 +55,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-26T23:03:13+00:00"
-   },
-   {
-    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T21:38:10+00:00"
-   },
-   {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-26T20:45:16+00:00"
    },
    {
     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -100,15 +109,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-26T13:05:14+00:00"
-   },
-   {
-    "title": "Perspective: Another year, another chat with the man in the big red suit",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-    "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T08:00:00-05:00"
    }
   ],
   "Markets & Money": [
@@ -304,10 +304,10 @@
     "published": "2026-12-26T10:30:00+00:00"
    },
    {
-    "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-    "link": "https://www.wired.com/story/att-vs-tmobile/",
-    "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-    "image": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
+    "title": "You\u2019ll Need to Update Your Phone More Often Now",
+    "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+    "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-26T10:00:00+00:00"
