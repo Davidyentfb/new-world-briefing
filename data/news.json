@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-27T18:00:22.185693+00:00",
+ "generated_at": "2026-12-27T22:08:19.304019+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T21:55:31+00:00"
+   },
+   {
+    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel D\u00edaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil\u2026",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T16:12:10-05:00"
+   },
+   {
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T21:08:48+00:00"
+   },
+   {
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T14:07:38-05:00"
+   },
+   {
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T18:18:37+00:00"
+   },
    {
     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -21,24 +66,6 @@
     "published": "2026-12-27T16:09:39+00:00"
    },
    {
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T16:00:48+00:00"
-   },
-   {
-    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T15:37:15+00:00"
-   },
-   {
     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
@@ -55,15 +82,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-27T13:34:38+00:00"
-   },
-   {
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T12:01:12+00:00"
    },
    {
     "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
@@ -91,27 +109,27 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-27T05:00:00-05:00"
-   },
-   {
-    "title": "The president is now in charge of picking the head of the Copyright Office",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-    "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-27T05:00:00-05:00"
-   },
-   {
-    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T09:13:58+00:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
+    "image": "https://images.mktw.net/im-55163284",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T21:54:00+00:00"
+   },
+   {
+    "title": "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway.",
+    "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+    "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+    "image": "https://images.mktw.net/im-70688151",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T18:29:00+00:00"
+   },
    {
     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
     "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -167,15 +185,6 @@
     "published": "2026-12-27T14:15:00+00:00"
    },
    {
-    "title": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?",
-    "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-    "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-    "image": "https://images.mktw.net/im-04397955",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-27T14:00:00+00:00"
-   },
-   {
     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
     "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
@@ -183,15 +192,6 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-27T13:42:06+00:00"
-   },
-   {
-    "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "summary": "\u201cHer employer does not offer any retirement plan.\u201d",
-    "image": "https://images.mktw.net/im-85577589",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-27T13:15:00+00:00"
    },
    {
     "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
