@@ -1,7 +1,70 @@
 {
- "generated_at": "2026-12-27T12:03:58.661232+00:00",
+ "generated_at": "2026-12-27T18:00:22.185693+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T17:51:10+00:00"
+   },
+   {
+    "title": "Historic Paris BHV department store closes after 170 years",
+    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T16:09:39+00:00"
+   },
+   {
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T16:00:48+00:00"
+   },
+   {
+    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T15:37:15+00:00"
+   },
+   {
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-27T09:56:47-05:00"
+   },
+   {
+    "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T13:34:38+00:00"
+   },
+   {
+    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-27T12:01:12+00:00"
+   },
    {
     "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
     "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
@@ -39,15 +102,6 @@
     "published": "2026-12-27T05:00:00-05:00"
    },
    {
-    "title": "Beirut flights to resume after street protests stopped air travel",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T09:18:03+00:00"
-   },
-   {
     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
@@ -55,63 +109,128 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-27T09:13:58+00:00"
+   }
+  ],
+  "Markets & Money": [
+   {
+    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T17:00:00+00:00"
    },
    {
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T08:33:11+00:00"
+    "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
+    "image": "https://images.mktw.net/im-83587290",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T16:45:00+00:00"
    },
    {
-    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-    "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+    "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+    "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+    "summary": "\u201cMy career was in finance, so I am savvier than many about money.\u201d",
+    "image": "https://images.mktw.net/im-49276467",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T16:25:00+00:00"
+   },
+   {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T15:30:00+00:00"
+   },
+   {
+    "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+    "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+    "summary": "Investors are often guilty of the \u2018gambler\u2019s fallacy.\u2019 But here\u2019s how the odds actually work.",
+    "image": "https://images.mktw.net/im-19513598",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T15:25:00+00:00"
+   },
+   {
+    "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "summary": "\u201cIf they can afford a $1,000 dog, they don\u2019t need my help.\u201d",
+    "image": "https://images.mktw.net/im-45176413",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T14:15:00+00:00"
+   },
+   {
+    "title": "Wall Street\u2019s big year-end worry: Will Santa skip town for the 4th year in a row?",
+    "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+    "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+    "image": "https://images.mktw.net/im-04397955",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T14:00:00+00:00"
+   },
+   {
+    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+    "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+    "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-27T02:31:29-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-27T13:42:06+00:00"
    },
    {
-    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T07:26:19+00:00"
+    "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "summary": "\u201cHer employer does not offer any retirement plan.\u201d",
+    "image": "https://images.mktw.net/im-85577589",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-27T13:15:00+00:00"
    },
    {
-    "title": "Hezbollah's top military commander killed in Israeli air strike",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-27T06:48:17+00:00"
-   },
-   {
-    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-    "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+    "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery\u2019s Jaecoo 7, which resembles the Evoque, has topped Britain\u2019s new-car charts.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T23:25:20-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-27T06:00:01+00:00"
    },
    {
-    "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-    "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
     "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-26T18:30:51-05:00"
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-26T21:04:40+00:00"
+   },
+   {
+    "title": "Buffett's children remain in control at Berkshire... for now",
+    "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+    "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-26T13:52:10+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
+    "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+    "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-27T09:00:00-05:00"
+   },
    {
     "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
     "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
@@ -210,125 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-26T07:00:00-05:00"
-   },
-   {
-    "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
-    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-25T08:00:00-05:00"
-   }
-  ],
-  "Markets & Money": [
-   {
-    "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "summary": "\u201cI have no other income beyond Social Security, which I started receiving at 62.\u201d",
-    "image": "https://images.mktw.net/im-81259084",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-27T06:27:00+00:00"
-   },
-   {
-    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-    "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-    "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery\u2019s Jaecoo 7, which resembles the Evoque, has topped Britain\u2019s new-car charts.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-27T06:00:01+00:00"
-   },
-   {
-    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-26T21:04:40+00:00"
-   },
-   {
-    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
-    "image": "https://images.mktw.net/im-55163284",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T19:58:00+00:00"
-   },
-   {
-    "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "summary": "\u201cHer employer does not offer any retirement plan.\u201d",
-    "image": "https://images.mktw.net/im-85577589",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T19:30:00+00:00"
-   },
-   {
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "summary": "\u201cI cannot get my head around spending.\u201d",
-    "image": "https://images.mktw.net/im-38260927",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T19:15:00+00:00"
-   },
-   {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T18:45:00+00:00"
-   },
-   {
-    "title": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack",
-    "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here\u2019s how to protect yourself if airfares drop.",
-    "image": "https://images.mktw.net/im-58821547",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T18:38:00+00:00"
-   },
-   {
-    "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "summary": "\u201cWe\u2019re both married, and over the decades we\u2019ve raised children.\u201d",
-    "image": "https://images.mktw.net/im-00924947",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T18:30:00+00:00"
-   },
-   {
-    "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
-    "image": "https://images.mktw.net/im-62481411",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-26T18:15:00+00:00"
-   },
-   {
-    "title": "Buffett's children remain in control at Berkshire... for now",
-    "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-    "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-26T13:52:10+00:00"
-   },
-   {
-    "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-    "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-    "summary": "Syz Group\u2019s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-26T06:00:01+00:00"
    }
   ]
  },
