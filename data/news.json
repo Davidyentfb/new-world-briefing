@@ -1,117 +1,299 @@
 {
- "generated_at": "2026-12-28T10:20:03.280863+00:00",
+ "generated_at": "2026-12-28T21:06:24.702406+00:00",
  "boards": {
   "Markets & Money": [
    {
-    "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-    "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+    "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+    "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president\u2019s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+    "image": "https://images.mktw.net/im-02068231",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-28T20:59:00+00:00"
+   },
+   {
+    "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+    "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+    "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets \u2014 any disruption could cause a supply glut",
+    "image": "https://images.mktw.net/im-24228057",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-28T20:55:00+00:00"
+   },
+   {
+    "title": "The housing market is still struggling, but prices keep rising. Here's why",
+    "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+    "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-28T10:16:06+00:00"
+    "published": "2026-12-28T19:56:55+00:00"
    },
    {
-    "title": "Check out the holiday decor of Jonathan Scott\u2019s and Zooey Deschanel\u2019s $9.5 million L.A. home",
-    "link": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-    "summary": "\u201cProperty Brothers\u201d star Jonathan Scott has opened the doors of the Los Angeles home he shares with fianc\u00e9, Zooey Deschanel, to show off the couple\u2019s lavish Christmas decorations.",
-    "image": "https://images.mktw.net/im-48991938",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T10:02:00+00:00"
-   },
-   {
-    "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-    "link": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-    "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
-    "image": "https://images.mktw.net/im-02388414",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T09:58:00+00:00"
-   },
-   {
-    "title": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
-    "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-    "summary": "The world\u2019s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+    "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-28T06:00:01+00:00"
+    "published": "2026-12-28T19:49:20+00:00"
    },
    {
-    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-    "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+    "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
+    "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+    "summary": "When picking dividend stocks, look beyond simply the yield",
+    "image": "https://images.mktw.net/im-63298659",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-28T19:31:00+00:00"
+   },
+   {
+    "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+    "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+    "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+    "image": "https://images.mktw.net/im-70958720",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-28T19:15:00+00:00"
+   },
+   {
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+    "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-28T04:04:59+00:00"
+    "published": "2026-12-28T19:13:57+00:00"
    },
    {
-    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-    "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "summary": "\u201cHe has given them until March 2027 to move out.\u201d",
+    "image": "https://images.mktw.net/im-64126630",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-28T19:00:00+00:00"
+   },
+   {
+    "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+    "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump\u2019s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+    "image": "https://images.mktw.net/im-38330495",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-28T18:13:00+00:00"
+   },
+   {
+    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+    "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-28T02:29:02+00:00"
+    "published": "2026-12-28T18:11:48+00:00"
    },
    {
-    "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "summary": "\u201cI have no other income beyond Social Security, which I started receiving at 62.\u201d",
-    "image": "https://images.mktw.net/im-81259084",
+    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+    "image": "https://images.mktw.net/im-76967397",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-28T01:02:00+00:00"
+    "published": "2026-12-28T17:45:00+00:00"
    },
    {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
-    "image": "https://images.mktw.net/im-88436405",
+    "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
+    "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+    "summary": "The new names are honest. The trust fund is not: the \u201cstandard\u201d benefit is scheduled to pay 78% in late 2032.",
+    "image": "https://images.mktw.net/im-32889412",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-28T00:30:00+00:00"
+    "published": "2026-12-28T17:06:00+00:00"
+   }
+  ],
+  "AI & Tech": [
+   {
+    "title": "The Truth About Cuba\u2019s \u2018Dangerous\u2019 Drone Program",
+    "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+    "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges\u2014including what appears to be a $200 hobbyist drone from China.",
+    "image": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/master/pass/AP26362618755223_sm.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-28T20:11:43+00:00"
    },
    {
-    "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
-    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "summary": "\u201cWe have been under a rate lock with a major car-insurance company for a couple of years.\u201d",
-    "image": "https://images.mktw.net/im-56326553",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T00:15:00+00:00"
+    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "summary": "If you didn\u2019t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off),\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T12:16:06-05:00"
    },
    {
-    "title": "Trump says he will let export-control bill become law without his signature",
-    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-    "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-27T22:58:31+00:00"
+    "title": "Everything We Know About the US Attack on Cuba",
+    "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+    "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+    "image": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-28T16:53:15+00:00"
    },
    {
-    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-    "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-    "image": "https://images.mktw.net/im-29492890",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-27T22:56:00+00:00"
+    "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
+    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T10:46:39-05:00"
    },
    {
-    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
-    "image": "https://images.mktw.net/im-55163284",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-27T21:54:00+00:00"
+    "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T10:13:10-05:00"
+   },
+   {
+    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+    "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+    "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T09:00:00-05:00"
+   },
+   {
+    "title": "I\u2019m ready to hand my inbox over to AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T08:00:00-05:00"
+   },
+   {
+    "title": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T07:30:00-05:00"
+   },
+   {
+    "title": "The 6 Best Laptops for Battery Life",
+    "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
+    "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+    "image": "https://media.wired.com/photos/6b298bd1a5204008a0a3d547/master/pass/The-Best-Laptops-for-Battery-Life.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-28T12:00:00+00:00"
+   },
+   {
+    "title": "How to Know Your Devices\u2019 Cameras and Microphones Aren\u2019t Spying on You",
+    "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+    "summary": "Do you always feel like somebody\u2019s watching you? You\u2019re not alone. Here\u2019s how to take precautions to know for sure that you aren\u2019t being surveilled.",
+    "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2026-12-28T12:00:00+00:00"
+   },
+   {
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware:\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T07:00:00-05:00"
+   },
+   {
+    "title": "The AI race to where?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-28T07:00:00-05:00"
    }
   ],
   "Top News": [
+   {
+    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T14:34:09-05:00"
+   },
+   {
+    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+    "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T14:30:58-05:00"
+   },
+   {
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T11:42:44-05:00"
+   },
+   {
+    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T10:00:24-05:00"
+   },
+   {
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T07:24:34-05:00"
+   },
+   {
+    "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+    "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T06:48:20-05:00"
+   },
+   {
+    "title": "Remembering the actors, writers and artists we lost in 2026",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+    "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year \u2014 the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T06:00:00-05:00"
+   },
+   {
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-28T10:58:53+00:00"
+   },
    {
     "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
     "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
@@ -120,51 +302,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-28T05:00:00-05:00"
-   },
-   {
-    "title": "How botched executions and a firing squad defined the death penalty in 2026",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-    "summary": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T05:00:00-05:00"
-   },
-   {
-    "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-    "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T05:00:00-05:00"
-   },
-   {
-    "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-    "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-    "summary": "This year we profiled people who are helping to make the world a better place \u2014 from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T05:00:00-05:00"
-   },
-   {
-    "title": "Could GLP-1s be a longevity drug \u2014 or is the hype ahead of the science?",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-    "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T05:00:00-05:00"
-   },
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
-    "summary": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T04:49:54-05:00"
    },
    {
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -176,15 +313,6 @@
     "published": "2026-12-28T08:29:23+00:00"
    },
    {
-    "title": "Trump says U.S. launched 'precision strike' against Cuba",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-    "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T03:20:42-05:00"
-   },
-   {
     "title": "Japan executes man who stabbed 19 people in a care home",
     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
@@ -194,15 +322,6 @@
     "published": "2026-12-28T07:15:27+00:00"
    },
    {
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-    "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T01:31:56-05:00"
-   },
-   {
     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
@@ -210,125 +329,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-28T03:37:58+00:00"
-   },
-   {
-    "title": "Serbia's student-led movement declares victory in presidential election",
-    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-28T03:10:33+00:00"
-   }
-  ],
-  "AI & Tech": [
-   {
-    "title": "The Most Dangerous People on the Internet in 2026",
-    "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-    "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-    "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-28T10:00:00+00:00"
-   },
-   {
-    "title": "This invisible light could make indoor air safer",
-    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-    "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or\u2014if new disease-zapping lamps catch on\u2014a beam of invisible\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-28T10:00:00+00:00"
-   },
-   {
-    "title": "What\u2019s next in space for 2027",
-    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik,\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-28T10:00:00+00:00"
-   },
-   {
-    "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
-    "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-    "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-27T09:00:00-05:00"
-   },
-   {
-    "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-    "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-    "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-    "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T12:00:00+00:00"
-   },
-   {
-    "title": "How China\u2019s EVs became an existential threat to the US",
-    "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-    "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-27T07:00:00-05:00"
-   },
-   {
-    "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-    "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-    "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-    "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T11:30:00+00:00"
-   },
-   {
-    "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-    "link": "https://www.wired.com/story/best-air-quality-monitors/",
-    "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home\u2019s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-    "image": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T11:05:00+00:00"
-   },
-   {
-    "title": "Trump\u2019s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-    "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
-    "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It\u2019s time for the Trump administration to lawyer up.",
-    "image": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T11:00:00+00:00"
-   },
-   {
-    "title": "Vibe Printing Is the Future of Manufacturing",
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-    "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T11:00:00+00:00"
-   },
-   {
-    "title": "Climate Change Is Coming for Your Cup of Coffee",
-    "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-    "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-    "image": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T10:30:00+00:00"
-   },
-   {
-    "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
-    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-    "summary": "After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-    "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-27T10:30:00+00:00"
    }
   ]
  },
