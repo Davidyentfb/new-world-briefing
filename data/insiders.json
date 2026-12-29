@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:11:09.080439+00:00",
+ "generated_at": "2026-12-29T20:00:11.703570+00:00",
  "source": "SEC EDGAR Form 4 filings (open-market purchases, last 7 days)",
  "items": [
   {
@@ -120,32 +120,6 @@
    "buys": 2
   },
   {
-   "insider": "Lesser David H",
-   "role": "CEO, CFO, Secretary, Treasurer",
-   "company": "Power REIT",
-   "ticker": "PW",
-   "shares": 1294,
-   "price": 5.34,
-   "value": 6912.1,
-   "date": "2026-12-24",
-   "filed": "2026-12-28",
-   "link": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226058465/0001493152-26-058465-index.html",
-   "buys": 2
-  },
-  {
-   "insider": "Equinox Partners Investment Management LLC",
-   "role": "10% Owner",
-   "company": "Silvercrest Asset Management Group Inc.",
-   "ticker": "SAMG",
-   "shares": 519,
-   "price": 10.0,
-   "value": 5190.0,
-   "date": "2026-12-23",
-   "filed": "2026-12-28",
-   "link": "https://www.sec.gov/Archives/edgar/data/1549966/000101359426001293/0001013594-26-001293-index.html",
-   "buys": 1
-  },
-  {
    "insider": "Warbington Timothy",
    "role": "President & CEO",
    "company": "Creative Medical Technology Holdings, Inc.",
@@ -156,6 +130,32 @@
    "date": "2026-12-24-05:00",
    "filed": "2026-12-28",
    "link": "https://www.sec.gov/Archives/edgar/data/1187953/000147793226007731/0001477932-26-007731-index.html",
+   "buys": 2
+  },
+  {
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "company": "American Shared Hospital Services",
+   "ticker": "AMS",
+   "shares": 1613,
+   "price": 1.05,
+   "value": 1693.65,
+   "date": "2026-12-22",
+   "filed": "2026-12-22",
+   "link": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040617/0001437749-26-040617-index.html",
+   "buys": 1
+  },
+  {
+   "insider": "Wang Chun Kai",
+   "role": "Chief Executive Officer",
+   "company": "Obook Holdings Inc.",
+   "ticker": "OWLS",
+   "shares": 3101,
+   "price": 0.48,
+   "value": 1483.41,
+   "date": "2026-12-28",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/2025416/000210933726000027/0002109337-26-000027-index.html",
    "buys": 2
   }
  ]
