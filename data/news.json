@@ -1,7 +1,79 @@
 {
- "generated_at": "2026-12-28T21:06:24.702406+00:00",
+ "generated_at": "2026-12-29T03:41:37.839303+00:00",
  "boards": {
   "Markets & Money": [
+   {
+    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+    "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T02:47:37+00:00"
+   },
+   {
+    "title": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?",
+    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T02:39:00+00:00"
+   },
+   {
+    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T01:30:00+00:00"
+   },
+   {
+    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "summary": "\u201cHe has given them until March 2027 to move out.\u201d",
+    "image": "https://images.mktw.net/im-64126630",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T01:15:00+00:00"
+   },
+   {
+    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T01:13:25+00:00"
+   },
+   {
+    "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+    "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+    "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+    "image": "https://images.mktw.net/im-14624165",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T00:50:00+00:00"
+   },
+   {
+    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T00:21:14+00:00"
+   },
+   {
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+    "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-28T22:02:35+00:00"
+   },
    {
     "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
@@ -37,78 +109,116 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-28T19:49:20+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "summary": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T00:02:30+00:00"
    },
    {
-    "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
-    "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-    "summary": "When picking dividend stocks, look beyond simply the yield",
-    "image": "https://images.mktw.net/im-63298659",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T19:31:00+00:00"
-   },
-   {
-    "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
-    "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-    "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-    "image": "https://images.mktw.net/im-70958720",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T19:15:00+00:00"
-   },
-   {
-    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-    "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
     "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-28T19:13:57+00:00"
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T18:12:47-05:00"
    },
    {
-    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
-    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "summary": "\u201cHe has given them until March 2027 to move out.\u201d",
-    "image": "https://images.mktw.net/im-64126630",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T19:00:00+00:00"
-   },
-   {
-    "title": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
-    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-    "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump\u2019s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-    "image": "https://images.mktw.net/im-38330495",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T18:13:00+00:00"
-   },
-   {
-    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-    "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+    "title": "Cuba vows defiance after U.S. military strikes",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+    "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
     "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-28T18:11:48+00:00"
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T16:59:07-05:00"
    },
    {
-    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-    "image": "https://images.mktw.net/im-76967397",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T17:45:00+00:00"
+    "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+    "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T16:56:21-05:00"
    },
    {
-    "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
-    "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-    "summary": "The new names are honest. The trust fund is not: the \u201cstandard\u201d benefit is scheduled to pay 78% in late 2032.",
-    "image": "https://images.mktw.net/im-32889412",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-28T17:06:00+00:00"
+    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T14:34:09-05:00"
+   },
+   {
+    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+    "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T14:30:58-05:00"
+   },
+   {
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T11:42:44-05:00"
+   },
+   {
+    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T10:00:24-05:00"
+   },
+   {
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-28T07:24:34-05:00"
+   },
+   {
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-28T08:29:23+00:00"
+   },
+   {
+    "title": "Japan executes man who stabbed 19 people to death in a care home",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-28T07:15:27+00:00"
+   },
+   {
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-28T03:37:58+00:00"
    }
   ],
   "AI & Tech": [
@@ -219,116 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-28T07:00:00-05:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T14:34:09-05:00"
-   },
-   {
-    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-    "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T14:30:58-05:00"
-   },
-   {
-    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T11:42:44-05:00"
-   },
-   {
-    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T10:00:24-05:00"
-   },
-   {
-    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T07:24:34-05:00"
-   },
-   {
-    "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-    "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T06:48:20-05:00"
-   },
-   {
-    "title": "Remembering the actors, writers and artists we lost in 2026",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-    "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year \u2014 the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T06:00:00-05:00"
-   },
-   {
-    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-28T10:58:53+00:00"
-   },
-   {
-    "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-28T05:00:00-05:00"
-   },
-   {
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-28T08:29:23+00:00"
-   },
-   {
-    "title": "Japan executes man who stabbed 19 people in a care home",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-28T07:15:27+00:00"
-   },
-   {
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-28T03:37:58+00:00"
    }
   ]
  },
