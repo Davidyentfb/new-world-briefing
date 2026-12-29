@@ -1,117 +1,290 @@
 {
- "generated_at": "2026-12-29T12:22:54.087580+00:00",
+ "generated_at": "2026-12-29T20:27:04.991968+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings \u2014 and villagers' health \u2014 at risk",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-29T15:01:21-05:00"
+   },
+   {
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T19:53:33+00:00"
+   },
+   {
+    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T18:33:55+00:00"
+   },
+   {
+    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T17:54:00+00:00"
+   },
+   {
+    "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+    "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+    "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-29T12:36:55-05:00"
+   },
+   {
+    "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+    "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-29T10:52:49-05:00"
+   },
+   {
+    "title": "One dead and five injured after California Sikh temple shooting",
+    "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T14:27:41+00:00"
+   },
+   {
+    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T13:52:30+00:00"
+   },
+   {
+    "title": "US strike on Havana in maps and images",
+    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T13:34:52+00:00"
+   },
+   {
+    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+    "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+    "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-29T07:28:58-05:00"
+   },
+   {
+    "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-29T06:20:54-05:00"
+   },
+   {
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T11:19:52+00:00"
+   }
+  ],
   "Markets & Money": [
    {
-    "title": "The race to build self-improving AI has an unconventional contender",
-    "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-    "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
-    "image": "https://images.mktw.net/im-40083558",
-    "source": "MarketWatch",
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+    "image": "",
+    "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-29T12:00:00+00:00"
+    "published": "2026-12-29T19:44:35+00:00"
    },
    {
-    "title": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
-    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "summary": "\u201cHe has given them until March 2027 to move out.\u201d",
-    "image": "https://images.mktw.net/im-64126630",
+    "title": "Dow and S&P 500 are on track for their first \u2018death crosses\u2019 since April 2025",
+    "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+    "summary": "The \u2018death cross\u2019 is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+    "image": "https://images.mktw.net/im-01060620",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-29T11:30:00+00:00"
+    "published": "2026-12-29T19:41:00+00:00"
    },
    {
-    "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+    "image": "https://images.mktw.net/im-76967397",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T19:33:00+00:00"
+   },
+   {
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T19:01:43+00:00"
+   },
+   {
+    "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
+    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+    "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+    "image": "https://images.mktw.net/im-73287394",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T18:43:00+00:00"
+   },
+   {
+    "title": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+    "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+    "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T18:28:32+00:00"
+   },
+   {
+    "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027.",
+    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+    "summary": "Stock-market declines between Christmas and New Year\u2019s aren\u2019t the kiss of death",
+    "image": "https://images.mktw.net/im-43294585",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T18:05:00+00:00"
+   },
+   {
+    "title": "Want to work less but not ready to retire? Here\u2019s how to make the shift.",
+    "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+    "summary": "Author of \u201cThe Shift Playbook\u201d and others who have made the switch share their advice on this big move.",
+    "image": "https://images.mktw.net/im-78457548",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T17:52:00+00:00"
+   },
+   {
+    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
     "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
     "image": "https://images.mktw.net/im-88436405",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-29T11:15:00+00:00"
+    "published": "2026-12-29T17:30:00+00:00"
    },
    {
-    "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
-    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "summary": "\u201cBoth of my brothers have struggled with mental illness throughout their lives.\u201d",
-    "image": "https://images.mktw.net/im-25044000",
+    "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+    "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+    "summary": "Aptiv\u2019s stock selloff this year just got it booted from the S&P 500 \u2014 it is going all the way down to the S&P SmallCap 600.",
+    "image": "https://images.mktw.net/im-22117393",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-29T11:15:00+00:00"
+    "published": "2026-12-29T17:26:00+00:00"
    },
    {
-    "title": "Taylor Swift\u2019s former Beverly Hills estate, where she wrote \u20181989,\u2019 sells for $6.9 million",
-    "link": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
-    "summary": "Taylor Swift\u2019s former California estate, which served as her home during one of the most transformative periods of her music career, has changed ownership for $6.9 million.",
-    "image": "https://images.mktw.net/im-95789924",
+    "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "summary": "Our home of 30 years isn\u2019t meant for aging in place, but we can\u2019t afford to leave it.",
+    "image": "https://images.mktw.net/im-55163284",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-29T10:03:00+00:00"
+    "published": "2026-12-29T17:04:00+00:00"
    },
    {
-    "title": "Singer B\u00f8rns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
-    "link": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
-    "summary": "\u201cElectric Love\u201d hitmaker B\u00f8rns has sold his California property for $1.3 million\u2014just two years after he purchased it.",
-    "image": "https://images.mktw.net/im-15467274",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T10:01:00+00:00"
-   },
-   {
-    "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-    "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+    "title": "Amazon shares are doing something unusual",
+    "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+    "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
     "image": "",
     "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2026-12-29T09:55:34+00:00"
-   },
-   {
-    "title": "Treasury yields rise as investors await Fed Minutes",
-    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-    "summary": "",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-29T09:23:15+00:00"
-   },
-   {
-    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-    "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-29T05:17:31+00:00"
-   },
-   {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T04:25:00+00:00"
-   },
-   {
-    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T01:30:00+00:00"
-   },
-   {
-    "title": "The housing market is still struggling, but prices keep rising. Here's why",
-    "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-    "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-28T19:56:55+00:00"
+    "published": "2026-12-29T16:55:33+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+    "summary": "If getting more exercise is on your list of New Year\u2019s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T11:30:00-05:00"
+   },
+   {
+    "title": "Wooting\u2019s 100HE is its next full-size keyboard, coming in 2027",
+    "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T11:04:50-05:00"
+   },
+   {
+    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+    "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons,\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T09:00:00-05:00"
+   },
+   {
+    "title": "A new app tries to redefine your relationship with phone calls",
+    "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+    "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about.\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T09:00:00-05:00"
+   },
+   {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T08:57:14-05:00"
+   },
+   {
+    "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T08:00:00-05:00"
+   },
+   {
+    "title": "A guide to Congress\u2019 big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2026-12-29T08:00:00-05:00"
+   },
    {
     "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
     "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
@@ -149,15 +322,6 @@
     "published": "2026-12-29T11:30:00+00:00"
    },
    {
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-29T06:11:29-05:00"
-   },
-   {
     "title": "I Wore Arc\u2019teryx\u2019s New Sperro SV Hard Shell for a Month: Here\u2019s What I Learned",
     "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
     "summary": "It\u2019s part of System 0, the brand\u2019s attempt to bring circular design and end-of-life support into its technical clothing.",
@@ -165,170 +329,6 @@
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-29T11:01:00+00:00"
-   },
-   {
-    "title": "Get Ready for AI in Your Brain",
-    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-    "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-    "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-29T11:00:00+00:00"
-   },
-   {
-    "title": "Getting Government Contracts Is the New Government Efficiency",
-    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-    "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-    "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-29T11:00:00+00:00"
-   },
-   {
-    "title": "AT&T Review: Reliable Service, No Frills",
-    "link": "https://www.wired.com/review/att-wireless/",
-    "summary": "AT&T\u2019s investment in its network has increased speeds and strengthened reliability, but it\u2019s held back in other areas, like customer service and perceived value.",
-    "image": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-29T10:30:00+00:00"
-   },
-   {
-    "title": "The Worst Hacks of 2026",
-    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-    "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-    "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-29T10:00:00+00:00"
-   },
-   {
-    "title": "How will we know when we\u2019ve found life beyond Earth?",
-    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-    "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars\u2019s\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-29T10:00:00+00:00"
-   },
-   {
-    "title": "Four predictions for cybersecurity in 2027",
-    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-    "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some\u2026",
-    "image": "",
-    "source": "MIT Technology Review",
-    "category": "AI & Tech",
-    "published": "2026-12-29T10:00:00+00:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-29T11:22:35+00:00"
-   },
-   {
-    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T06:20:54-05:00"
-   },
-   {
-    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-29T11:19:52+00:00"
-   },
-   {
-    "title": "In Memoriam 2026: The Musicians We Lost",
-    "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-    "summary": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T05:00:00-05:00"
-   },
-   {
-    "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-    "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T05:00:00-05:00"
-   },
-   {
-    "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-    "summary": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T05:00:00-05:00"
-   },
-   {
-    "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-    "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T05:00:00-05:00"
-   },
-   {
-    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-    "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T05:00:00-05:00"
-   },
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-    "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T04:44:54-05:00"
-   },
-   {
-    "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-    "summary": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-29T04:44:50-05:00"
-   },
-   {
-    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-29T09:13:04+00:00"
-   },
-   {
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-29T01:41:10+00:00"
    }
   ]
  },
