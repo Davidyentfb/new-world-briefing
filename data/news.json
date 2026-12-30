@@ -1,135 +1,7 @@
 {
- "generated_at": "2026-12-30T01:34:52.386467+00:00",
+ "generated_at": "2026-12-30T01:21:45.046864+00:00",
  "boards": {
-  "Markets & Money": [
-   {
-    "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-    "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-    "summary": "The \u2018death cross\u2019 is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-    "image": "https://images.mktw.net/im-01060620",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-30T01:31:00+00:00"
-   },
-   {
-    "title": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
-    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "summary": "\u201cHe has given them until March 2027 to move out.\u201d",
-    "image": "https://images.mktw.net/im-64126630",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-30T00:00:00+00:00"
-   },
-   {
-    "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-    "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-29T23:59:49+00:00"
-   },
-   {
-    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T23:45:00+00:00"
-   },
-   {
-    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "summary": "\u201cBoth of my brothers have struggled with mental illness throughout their lives.\u201d",
-    "image": "https://images.mktw.net/im-25044000",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T23:40:00+00:00"
-   },
-   {
-    "title": "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-    "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-    "summary": "Some experts see the coming hearings as just \u2018political theater,\u2019 while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-    "image": "https://images.mktw.net/im-22719879",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T23:11:00+00:00"
-   },
-   {
-    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-29T21:53:43+00:00"
-   },
-   {
-    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
-    "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-    "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-29T21:31:47+00:00"
-   },
-   {
-    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-    "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-29T21:08:46+00:00"
-   },
-   {
-    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-    "image": "https://images.mktw.net/im-76967397",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T19:33:00+00:00"
-   },
-   {
-    "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
-    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-    "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-    "image": "https://images.mktw.net/im-73287394",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T18:43:00+00:00"
-   },
-   {
-    "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027.",
-    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-    "summary": "Stock-market declines between Christmas and New Year\u2019s aren\u2019t the kiss of death",
-    "image": "https://images.mktw.net/im-43294585",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-29T18:05:00+00:00"
-   }
-  ],
   "Top News": [
-   {
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-30T01:21:28+00:00"
-   },
-   {
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-30T01:21:01+00:00"
-   },
    {
     "title": "The end of the world? Why some experts are worried - and others aren't",
     "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
@@ -212,6 +84,15 @@
     "published": "2026-12-29T21:34:32+00:00"
    },
    {
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-29T20:40:58+00:00"
+   },
+   {
     "title": "Spacewalk to replace faulty pump on ISS successful",
     "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
     "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk \u2014 their third in the last week \u2014 to repair a cooling system that failed last week on the International Space Station.",
@@ -219,6 +100,125 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-29T15:40:14-05:00"
+   },
+   {
+    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings \u2014 and villagers' health \u2014 at risk",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-29T15:01:21-05:00"
+   }
+  ],
+  "Markets & Money": [
+   {
+    "title": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
+    "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "summary": "\u201cHe has given them until March 2027 to move out.\u201d",
+    "image": "https://images.mktw.net/im-64126630",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-30T00:00:00+00:00"
+   },
+   {
+    "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+    "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T23:59:49+00:00"
+   },
+   {
+    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T23:45:00+00:00"
+   },
+   {
+    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "summary": "\u201cBoth of my brothers have struggled with mental illness throughout their lives.\u201d",
+    "image": "https://images.mktw.net/im-25044000",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T23:40:00+00:00"
+   },
+   {
+    "title": "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+    "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+    "summary": "Some experts see the coming hearings as just \u2018political theater,\u2019 while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+    "image": "https://images.mktw.net/im-22719879",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T23:11:00+00:00"
+   },
+   {
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T21:53:43+00:00"
+   },
+   {
+    "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+    "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+    "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T21:31:47+00:00"
+   },
+   {
+    "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+    "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+    "summary": "The \u2018death cross\u2019 is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+    "image": "https://images.mktw.net/im-01060620",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T21:12:00+00:00"
+   },
+   {
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-29T21:08:46+00:00"
+   },
+   {
+    "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+    "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+    "image": "https://images.mktw.net/im-76967397",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T19:33:00+00:00"
+   },
+   {
+    "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
+    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+    "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+    "image": "https://images.mktw.net/im-73287394",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T18:43:00+00:00"
+   },
+   {
+    "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027.",
+    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+    "summary": "Stock-market declines between Christmas and New Year\u2019s aren\u2019t the kiss of death",
+    "image": "https://images.mktw.net/im-43294585",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-29T18:05:00+00:00"
    }
   ],
   "AI & Tech": [
