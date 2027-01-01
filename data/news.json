@@ -1,7 +1,25 @@
 {
- "generated_at": "2027-01-01T01:38:03.735119+00:00",
+ "generated_at": "2027-01-01T03:11:28.586066+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T02:52:11+00:00"
+   },
+   {
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T01:43:18+00:00"
+   },
    {
     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
@@ -75,15 +93,6 @@
     "published": "2026-12-31T20:15:31+00:00"
    },
    {
-    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T17:53:40+00:00"
-   },
-   {
     "title": "2026 was the year that AI became impossible to ignore",
     "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
     "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
@@ -100,15 +109,6 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-31T12:24:51-05:00"
-   },
-   {
-    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T17:09:13+00:00"
    }
   ],
   "Markets & Money": [
@@ -295,19 +295,19 @@
     "published": "2026-12-31T11:15:00+00:00"
    },
    {
-    "title": "The Biggest Bet in Prediction Markets Isn\u2019t Sports. It\u2019s \u2018Perps\u2019",
-    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-    "summary": "Want to short a stock while avoiding brokerages? \u201cPerpetual futures\u201d let you do so on prediction markets. Seems fine.",
-    "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
+    "title": "WIRED\u2019s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+    "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-31T11:00:00+00:00"
    },
    {
-    "title": "WIRED\u2019s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-    "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-    "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+    "title": "The Biggest Bet in Prediction Markets Isn\u2019t Sports. It\u2019s \u2018Perps\u2019",
+    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+    "summary": "Want to short a stock while avoiding brokerages? \u201cPerpetual futures\u201d let you do so on prediction markets. Seems fine.",
+    "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2026-12-31T11:00:00+00:00"
