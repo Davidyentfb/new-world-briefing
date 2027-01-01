@@ -1,117 +1,88 @@
 {
- "generated_at": "2027-01-01T09:39:54.065919+00:00",
+ "generated_at": "2027-01-01T18:07:59.898668+00:00",
  "boards": {
-  "Top News": [
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-    "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T04:03:42-05:00"
-   },
-   {
-    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T07:50:49+00:00"
-   },
-   {
-    "title": "Trump says US working to get stranded Americans out of Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T07:43:07+00:00"
-   },
-   {
-    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-    "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T06:13:43+00:00"
-   },
-   {
-    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-    "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T00:22:10-05:00"
-   },
-   {
-    "title": "The year ahead: What the world can expect in 2027",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-    "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicol\u00e1s Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T00:00:00-05:00"
-   },
-   {
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T04:10:27+00:00"
-   },
-   {
-    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T02:52:11+00:00"
-   },
-   {
-    "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T01:08:55+00:00"
-   },
-   {
-    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T18:16:36-05:00"
-   },
-   {
-    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-    "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T17:52:55-05:00"
-   },
-   {
-    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-    "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T17:50:49-05:00"
-   }
-  ],
   "Markets & Money": [
+   {
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+    "image": "https://images.mktw.net/im-09217129",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T18:04:00+00:00"
+   },
+   {
+    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+    "summary": "\u201cAfter we married, we both started saving for retirement.\u201d",
+    "image": "https://images.mktw.net/im-73359758",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T18:04:00+00:00"
+   },
+   {
+    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
+    "image": "https://images.mktw.net/im-88187690",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T18:00:00+00:00"
+   },
+   {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T17:45:00+00:00"
+   },
+   {
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-01T17:22:10+00:00"
+   },
+   {
+    "title": "\u2018I don\u2019t want to blow this opportunity\u2019: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "summary": "\u201cThis is a luxury problem, I know.\u201d",
+    "image": "https://images.mktw.net/im-75736016",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T17:22:00+00:00"
+   },
+   {
+    "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+    "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+    "image": "https://images.mktw.net/im-13795157",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T17:15:00+00:00"
+   },
+   {
+    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T17:00:00+00:00"
+   },
+   {
+    "title": "My friend of 35 years is obsessed with other people\u2019s money. Should I end our friendship in the New Year?",
+    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "summary": "\u201cWe\u2019re both married, and over the decades we\u2019ve raised children.\u201d",
+    "image": "https://images.mktw.net/im-00924947",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T16:01:00+00:00"
+   },
    {
     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
     "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
@@ -131,24 +102,6 @@
     "published": "2027-01-01T05:01:01+00:00"
    },
    {
-    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T23:45:00+00:00"
-   },
-   {
-    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T23:31:00+00:00"
-   },
-   {
     "title": "Trump hikes Canada auto tariffs to 35%",
     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
@@ -156,72 +109,200 @@
     "source": "CNBC",
     "category": "Markets & Money",
     "published": "2026-12-31T23:22:08+00:00"
+   }
+  ],
+  "Top News": [
+   {
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T17:37:50+00:00"
    },
    {
-    "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-    "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "summary": "\u201cHe charges between 0.75% and 1% of the value of a client\u2019s portfolio, depending on its size.\u201d",
-    "image": "https://images.mktw.net/im-17085806",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T23:15:00+00:00"
-   },
-   {
-    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-    "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-    "summary": "Four of MarketWatch\u2019s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-    "image": "https://images.mktw.net/im-30559177",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T23:07:00+00:00"
-   },
-   {
-    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-    "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+    "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
     "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T21:18:13+00:00"
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T12:24:12-05:00"
    },
    {
-    "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-    "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-    "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-    "image": "https://images.mktw.net/im-79525034",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T20:59:00+00:00"
+    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T16:22:45+00:00"
    },
    {
-    "title": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-    "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal \u2014 but Nvidia\u2019s recent moves could be enough to turn the tide.",
-    "image": "https://images.mktw.net/im-65317343",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T20:35:00+00:00"
+    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T15:21:46+00:00"
    },
    {
-    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+    "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
     "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T20:07:56+00:00"
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T09:44:40-05:00"
    },
    {
-    "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-    "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-    "summary": "2026 was supposed to be a reset for the housing market. It wasn\u2019t.",
-    "image": "https://images.mktw.net/im-00756195",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T19:21:00+00:00"
+    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T07:23:19-05:00"
+   },
+   {
+    "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+    "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+    "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T06:50:49-05:00"
+   },
+   {
+    "title": "In pictures: World rings in new year with spectacular celebrations",
+    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T11:47:07+00:00"
+   },
+   {
+    "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T10:41:37+00:00"
+   },
+   {
+    "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+    "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T04:17:40-05:00"
+   },
+   {
+    "title": "New year, new chapter",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+    "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T04:17:05-05:00"
+   },
+   {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+    "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T04:03:42-05:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2027-01-01T11:56:47-05:00"
+   },
+   {
+    "title": "Bela Lugosi\u2019s Dracula and Boris Karloff\u2019s Frankenstein are now in the public domain",
+    "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2027-01-01T09:00:00-05:00"
+   },
+   {
+    "title": "Meet the new tech laws of 2027",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2027-01-01T08:00:00-05:00"
+   },
+   {
+    "title": "What to expect at CES 2027",
+    "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2027-01-01T08:00:00-05:00"
+   },
+   {
+    "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+    "link": "https://www.wired.com/review/hyte-y50/",
+    "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+    "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T12:00:00+00:00"
+   },
+   {
+    "title": "Best Humidifier for Home, Travel & More (2026)",
+    "link": "https://www.wired.com/story/best-humidifiers/",
+    "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I\u2019d use again.",
+    "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T11:34:00+00:00"
+   },
+   {
+    "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+    "link": "https://www.wired.com/story/best-portable-blenders-2027/",
+    "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+    "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T11:09:00+00:00"
+   },
+   {
+    "title": "The 17 Best EVs Coming in 2027",
+    "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
+    "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi\u2014among others\u2014arriving this year, EV fans are spoiled for choice. Here are the incoming rides we\u2019re most excited about.",
+    "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T10:30:00+00:00"
+   },
+   {
+    "title": "How to Start (and Keep) a Healthy Habit (2027)",
+    "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+    "summary": "Whether you want to run a marathon or learn to play the guitar, here\u2019s how to set yourself up for success.",
+    "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T10:00:00+00:00"
+   },
    {
     "title": "30% Off Canon Promo Codes | January 2026",
     "link": "https://www.wired.com/story/canon-promo-code/",
@@ -248,89 +329,10 @@
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-    "link": "https://www.wired.com/story/google-workspace-promo-code/",
-    "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-    "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "Paramount+ Coupon Codes and Deals for January 2027",
-    "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
-    "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-    "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "B&H Photo Promo Codes and Deals This January 2027",
-    "link": "https://www.wired.com/story/bh-photo-coupon/",
-    "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-    "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "Chewy Promo Codes: 50% Off January 2027",
-    "link": "https://www.wired.com/story/chewy-promo-code/",
-    "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
-    "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "Dell Coupon Codes: 20% Off for January 2027",
-    "link": "https://www.wired.com/story/dell-coupon-code/",
-    "summary": "Get 20% off with verified Dell promo code, plus today\u2019s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-    "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "What made California storms bad enough to postpone the Rose Parade",
-    "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-    "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\"\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-31T14:24:54-05:00"
-   },
-   {
-    "title": "2026: a year in art on The Verge",
-    "link": "https://www.theverge.com/tech/1063368/art-2026-best",
-    "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-31T08:00:00-05:00"
-   },
-   {
-    "title": "2026\u2019s biggest power play",
-    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-31T07:00:00-05:00"
-   },
-   {
-    "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-    "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-    "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of\u2026",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "source": "The Verge",
-    "category": "AI & Tech",
-    "published": "2026-12-31T07:00:00-05:00"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "MIT Technology Review: not well-formed (invalid token): line 262, column 245"
+ ]
 }
