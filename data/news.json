@@ -1,15 +1,78 @@
 {
- "generated_at": "2026-12-31T20:11:35.435952+00:00",
+ "generated_at": "2027-01-01T01:38:03.735119+00:00",
  "boards": {
   "Top News": [
    {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T01:08:55+00:00"
+   },
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-31T23:49:15+00:00"
+   },
+   {
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-31T18:16:36-05:00"
+   },
+   {
+    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-31T17:52:55-05:00"
+   },
+   {
+    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+    "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2026-12-31T17:50:49-05:00"
+   },
+   {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-31T21:46:27+00:00"
+   },
+   {
+    "title": "'The toughest year for Cubans' - BBC reports from Havana",
+    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2026-12-31T21:09:02+00:00"
+   },
+   {
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
     "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2026-12-31T20:05:30+00:00"
+    "published": "2026-12-31T20:15:31+00:00"
    },
    {
     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -46,72 +109,36 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2026-12-31T17:09:13+00:00"
-   },
-   {
-    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T12:33:17+00:00"
-   },
-   {
-    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-    "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-    "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T07:23:21-05:00"
-   },
-   {
-    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-    "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T06:13:35-05:00"
-   },
-   {
-    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-    "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T11:08:35+00:00"
-   },
-   {
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T10:52:37+00:00"
-   },
-   {
-    "title": "4 tiny tweaks to help you get back into an old hobby",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-    "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T05:00:00-05:00"
-   },
-   {
-    "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-    "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T05:00:00-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-31T23:45:00+00:00"
+   },
+   {
+    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-31T23:31:00+00:00"
+   },
+   {
+    "title": "Trump hikes Canada auto tariffs to 35%",
+    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-31T23:22:08+00:00"
+   },
    {
     "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
     "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
@@ -119,7 +146,52 @@
     "image": "https://images.mktw.net/im-17085806",
     "source": "MarketWatch",
     "category": "Markets & Money",
-    "published": "2026-12-31T20:00:00+00:00"
+    "published": "2026-12-31T23:15:00+00:00"
+   },
+   {
+    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+    "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+    "summary": "Four of MarketWatch\u2019s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+    "image": "https://images.mktw.net/im-30559177",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-31T23:07:00+00:00"
+   },
+   {
+    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+    "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-31T21:18:13+00:00"
+   },
+   {
+    "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+    "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+    "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+    "image": "https://images.mktw.net/im-79525034",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-31T20:59:00+00:00"
+   },
+   {
+    "title": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+    "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal \u2014 but Nvidia\u2019s recent moves could be enough to turn the tide.",
+    "image": "https://images.mktw.net/im-65317343",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2026-12-31T20:35:00+00:00"
+   },
+   {
+    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2026-12-31T20:07:56+00:00"
    },
    {
     "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
@@ -147,78 +219,6 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-31T18:43:00+00:00"
-   },
-   {
-    "title": "How the stock market has been transformed heading into 2027",
-    "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-    "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist\u2019s advice on how to worry less when you are retired.",
-    "image": "https://images.mktw.net/im-11712378",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T18:16:00+00:00"
-   },
-   {
-    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "summary": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T18:15:00+00:00"
-   },
-   {
-    "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-    "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-    "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T18:06:35+00:00"
-   },
-   {
-    "title": "Internet access is an \u2018essential tool for life\u2019 \u2014 but the cost is keeping older people offline and putting them at risk",
-    "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-    "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected \u2014 at a time when more services, from Social Security to banking to medical care, are carried out online.",
-    "image": "https://images.mktw.net/im-97531327",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T18:01:00+00:00"
-   },
-   {
-    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T18:00:00+00:00"
-   },
-   {
-    "title": "Want to work less but not ready to retire? Here\u2019s how to make the shift.",
-    "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-    "summary": "Author of \u201cThe Shift Playbook\u201d and others who have made the switch share their advice on this big move.",
-    "image": "https://images.mktw.net/im-78457548",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T17:57:00+00:00"
-   },
-   {
-    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-    "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-    "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T17:37:44+00:00"
-   },
-   {
-    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T17:03:21+00:00"
    }
   ],
   "AI & Tech": [
