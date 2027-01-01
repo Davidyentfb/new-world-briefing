@@ -1,7 +1,70 @@
 {
- "generated_at": "2027-01-01T03:11:28.586066+00:00",
+ "generated_at": "2027-01-01T09:39:54.065919+00:00",
  "boards": {
   "Top News": [
+   {
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+    "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T04:03:42-05:00"
+   },
+   {
+    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T07:50:49+00:00"
+   },
+   {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T07:43:07+00:00"
+   },
+   {
+    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T06:13:43+00:00"
+   },
+   {
+    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+    "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T00:22:10-05:00"
+   },
+   {
+    "title": "The year ahead: What the world can expect in 2027",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+    "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicol\u00e1s Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T00:00:00-05:00"
+   },
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T04:10:27+00:00"
+   },
    {
     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -12,15 +75,6 @@
     "published": "2027-01-01T02:52:11+00:00"
    },
    {
-    "title": "At least 60 dead after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T01:43:18+00:00"
-   },
-   {
     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
     "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
@@ -28,15 +82,6 @@
     "source": "BBC World",
     "category": "Top News",
     "published": "2027-01-01T01:08:55+00:00"
-   },
-   {
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T23:49:15+00:00"
    },
    {
     "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
@@ -64,54 +109,27 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2026-12-31T17:50:49-05:00"
-   },
-   {
-    "title": "Trump says US working to get stranded Americans out of Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T21:46:27+00:00"
-   },
-   {
-    "title": "'The toughest year for Cubans' - BBC reports from Havana",
-    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T21:09:02+00:00"
-   },
-   {
-    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2026-12-31T20:15:31+00:00"
-   },
-   {
-    "title": "2026 was the year that AI became impossible to ignore",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-    "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T12:31:03-05:00"
-   },
-   {
-    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2026-12-31T12:24:51-05:00"
    }
   ],
   "Markets & Money": [
+   {
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-01T08:05:30+00:00"
+   },
+   {
+    "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+    "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-01T05:01:01+00:00"
+   },
    {
     "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
     "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
@@ -194,15 +212,6 @@
     "published": "2026-12-31T20:07:56+00:00"
    },
    {
-    "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
-    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-    "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T19:21:31+00:00"
-   },
-   {
     "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
     "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
     "summary": "2026 was supposed to be a reset for the housing market. It wasn\u2019t.",
@@ -210,18 +219,81 @@
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2026-12-31T19:21:00+00:00"
-   },
-   {
-    "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-    "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-    "summary": "\u201cAt some point, something is going to crack,\u201d says one economist \u2014 and that\u2019s when the bond market is going to rally.",
-    "image": "https://images.mktw.net/im-85447883",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2026-12-31T18:43:00+00:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "30% Off Canon Promo Codes | January 2026",
+    "link": "https://www.wired.com/story/canon-promo-code/",
+    "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+    "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Columbia Promo Codes: 15% Off | January 2027",
+    "link": "https://www.wired.com/story/columbia-promo-code/",
+    "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Peacock Promo Codes: 40% Off January 2027",
+    "link": "https://www.wired.com/story/peacock-promo-code/",
+    "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+    "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+    "link": "https://www.wired.com/story/google-workspace-promo-code/",
+    "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+    "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Paramount+ Coupon Codes and Deals for January 2027",
+    "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
+    "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+    "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "B&H Photo Promo Codes and Deals This January 2027",
+    "link": "https://www.wired.com/story/bh-photo-coupon/",
+    "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+    "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Chewy Promo Codes: 50% Off January 2027",
+    "link": "https://www.wired.com/story/chewy-promo-code/",
+    "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+    "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
+   {
+    "title": "Dell Coupon Codes: 20% Off for January 2027",
+    "link": "https://www.wired.com/story/dell-coupon-code/",
+    "summary": "Get 20% off with verified Dell promo code, plus today\u2019s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+    "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-01T06:00:00+00:00"
+   },
    {
     "title": "What made California storms bad enough to postpone the Rose Parade",
     "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
@@ -241,15 +313,6 @@
     "published": "2026-12-31T08:00:00-05:00"
    },
    {
-    "title": "6 App Settings I Changed for a Better New Year",
-    "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-    "summary": "You don\u2019t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-    "image": "https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/master/pass/GettyImages-2304112659.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T12:00:00+00:00"
-   },
-   {
     "title": "2026\u2019s biggest power play",
     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion\u2026",
@@ -266,69 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2026-12-31T07:00:00-05:00"
-   },
-   {
-    "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-    "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-    "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-    "image": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T11:30:00+00:00"
-   },
-   {
-    "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-    "link": "https://www.wired.com/story/best-air-purifiers/",
-    "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-    "image": "https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T11:30:00+00:00"
-   },
-   {
-    "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-    "link": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-    "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-    "image": "https://media.wired.com/photos/6b2b5d86b3c79f39b85df57b/master/pass/Review--Sennheiser-Momentum-True-Wireless-5.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T11:15:00+00:00"
-   },
-   {
-    "title": "WIRED\u2019s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-    "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-    "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T11:00:00+00:00"
-   },
-   {
-    "title": "The Biggest Bet in Prediction Markets Isn\u2019t Sports. It\u2019s \u2018Perps\u2019",
-    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-    "summary": "Want to short a stock while avoiding brokerages? \u201cPerpetual futures\u201d let you do so on prediction markets. Seems fine.",
-    "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T11:00:00+00:00"
-   },
-   {
-    "title": "I\u2019m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-    "summary": "AI will likely be in the room to record and transcribe your next doctor\u2019s appointment. Here\u2019s what to know about the benefits, risks, and what your rights are as a patient.",
-    "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T10:30:00+00:00"
-   },
-   {
-    "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-    "link": "https://www.wired.com/gallery/best-travel-cameras/",
-    "summary": "We\u2019ve found the best travel cameras\u2014from point-and-shoot to full-frame\u2014to help you bring home the perfect vacation photos.",
-    "image": "https://media.wired.com/photos/68c1e7369f996c85f0188f7a/master/pass/The%207%20Best%20Travel%20Cameras.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2026-12-31T10:15:00+00:00"
    }
   ]
  },
