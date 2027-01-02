@@ -1,75 +1,295 @@
 {
- "generated_at": "2027-01-02T06:06:23.337022+00:00",
+ "generated_at": "2027-01-02T13:38:55.753806+00:00",
  "boards": {
+  "Top News": [
+   {
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-02T13:36:05+00:00"
+   },
+   {
+    "title": "Trump to hold news conference on renewed attacks on Iran",
+    "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-02T08:06:16-05:00"
+   },
+   {
+    "title": "What to do if you're having trouble getting your estrogen patch",
+    "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+    "summary": "Do call your pharmacist and doctor \u2014 but don't just cut the patch in half.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-02T05:00:00-05:00"
+   },
+   {
+    "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+    "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+    "summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-02T05:00:00-05:00"
+   },
+   {
+    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-02T06:53:12+00:00"
+   },
+   {
+    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+    "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-02T06:01:22+00:00"
+   },
+   {
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T22:38:24-05:00"
+   },
+   {
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-02T03:28:53+00:00"
+   },
+   {
+    "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+    "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-02T02:33:52+00:00"
+   },
+   {
+    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T20:13:46-05:00"
+   },
+   {
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T18:48:46-05:00"
+   },
+   {
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T22:20:53+00:00"
+   }
+  ],
+  "Markets & Money": [
+   {
+    "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "summary": "\u201cI don\u2019t like the idea of him being retired while I\u2019m still working.\u201d",
+    "image": "https://images.mktw.net/im-35585606",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-02T13:15:00+00:00"
+   },
+   {
+    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-02T13:09:40+00:00"
+   },
+   {
+    "title": "AI-driven layoffs jumped 160% in 2026 \u2014 but there\u2019s a bigger worry for job seekers in 2027",
+    "link": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+    "summary": "AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.",
+    "image": "https://images.mktw.net/im-31748287",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-02T13:00:00+00:00"
+   },
+   {
+    "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+    "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+    "summary": "\u201cHe charges between 0.75% and 1% of the value of a client\u2019s portfolio, depending on its size.\u201d",
+    "image": "https://images.mktw.net/im-17085806",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-02T12:15:00+00:00"
+   },
+   {
+    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+    "summary": "\u201cAfter we married, we both started saving for retirement.\u201d",
+    "image": "https://images.mktw.net/im-73359758",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-02T11:15:00+00:00"
+   },
+   {
+    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+    "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-02T10:42:00+00:00"
+   },
+   {
+    "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+    "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+    "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-02T10:28:23+00:00"
+   },
+   {
+    "title": "Domain experts: How industry experience can help you land your dream AI job",
+    "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+    "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+    "image": "",
+    "source": "CNBC",
+    "category": "Markets & Money",
+    "published": "2027-01-02T05:01:01+00:00"
+   },
+   {
+    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year\u2019s Day holiday.",
+    "image": "https://images.mktw.net/im-46905603",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-02T02:26:00+00:00"
+   },
+   {
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+    "image": "https://images.mktw.net/im-09217129",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T18:04:00+00:00"
+   },
+   {
+    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
+    "image": "https://images.mktw.net/im-88187690",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T18:00:00+00:00"
+   },
+   {
+    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
+    "image": "https://images.mktw.net/im-88436405",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T17:45:00+00:00"
+   }
+  ],
   "AI & Tech": [
+   {
+    "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+    "link": "https://www.wired.com/story/best-gaming-monitors/",
+    "summary": "After your PC, there\u2019s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
+    "image": "https://media.wired.com/photos/6b2b289d63d1ee8addbf44a4/master/pass/The-Best-Gaming-Monitors-to-Buy-Right-Now.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T12:00:00+00:00"
+   },
+   {
+    "title": "Exoskeletons Are Coming for Your Knees",
+    "link": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+    "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
+    "image": "https://media.wired.com/photos/6b169e2a800cc7e8616ba3ef/master/pass/vastnaut_04.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T11:30:00+00:00"
+   },
+   {
+    "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+    "link": "https://www.wired.com/story/best-handheld-vacuums/",
+    "summary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
+    "image": "https://media.wired.com/photos/6b23759038cdba2e77f9dcef/master/pass/Do-You-Need-a-Handheld-Vacuum-.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T11:30:00+00:00"
+   },
+   {
+    "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+    "link": "https://www.wired.com/gallery/the-best-juicer-2027/",
+    "summary": "The best glass of juice is the one you\u2019ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
+    "image": "https://media.wired.com/photos/6b29e913bd83223339231958/master/pass/The-7-Best-Juicers-of-2027.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T11:03:00+00:00"
+   },
+   {
+    "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+    "link": "https://www.wired.com/story/best-laptops/",
+    "summary": "I\u2019ve tested laptops for more than a decade, and here\u2019s my advice for finding the right laptop for you.",
+    "image": "https://media.wired.com/photos/6b30b6681544e39f1878cbc2/master/pass/macbook-neo-08.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T10:30:00+00:00"
+   },
+   {
+    "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+    "link": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
+    "summary": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that \u201cnobody gives a shit about\u201d meant catching the perpetrators.",
+    "image": "https://media.wired.com/photos/6b1ac02c219cec4e676efcac/master/pass/header-wildlife-hospital-legal-action.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T10:30:00+00:00"
+   },
+   {
+    "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+    "link": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+    "summary": "Google\u2019s location-tracking service can be used to keep tabs on anything, even if it doesn\u2019t have a tracker attached. Gemini can help quickly add things to your list, too.",
+    "image": "https://media.wired.com/photos/6b28caf4604032d8b20cc614/master/pass/GettyImages-1485963354.jpg",
+    "source": "WIRED",
+    "category": "AI & Tech",
+    "published": "2027-01-02T10:00:00+00:00"
+   },
    {
     "title": "Nike Promo Codes and Discounts: 30% for January 2027",
     "link": "https://www.wired.com/story/nike-promo-code/",
     "summary": "Check out our deals for Nike this January 2027, including 15% off select purchases.",
     "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "Udemy Coupon Codes: 20% Off January 2027",
-    "link": "https://www.wired.com/story/udemy-promo-code/",
-    "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
-    "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "Lenovo Coupon Codes: 15% Off in January 2027",
-    "link": "https://www.wired.com/story/lenovo-coupon-code/",
-    "summary": "Whether you\u2019re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-    "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
-    "link": "https://www.wired.com/story/nomad-discount-code/",
-    "summary": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
-    "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "Hoka Coupon Codes: 30% Off in January 2027",
-    "link": "https://www.wired.com/story/hoka-coupon-code/",
-    "summary": "Unlock free expedited shipping or 10% off with today\u2019s Hoka discount codes, plus save up to 30% with the best discounts for January 2027.",
-    "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "20% Off Brooks Promo Code | January 2027",
-    "link": "https://www.wired.com/story/brooks-promo-code/",
-    "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
-    "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "LG Promo Code: 20% Off for January 2027",
-    "link": "https://www.wired.com/story/lg-promo-code/",
-    "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-    "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-02T06:00:00+00:00"
-   },
-   {
-    "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
-    "link": "https://www.wired.com/story/nordvpn-coupon/",
-    "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
-    "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2027-01-02T06:00:00+00:00"
@@ -109,226 +329,6 @@
     "source": "The Verge",
     "category": "AI & Tech",
     "published": "2027-01-01T09:00:00-05:00"
-   }
-  ],
-  "Top News": [
-   {
-    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-    "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
-    "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T22:38:24-05:00"
-   },
-   {
-    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
-    "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T20:13:46-05:00"
-   },
-   {
-    "title": "The U.S. and Israel have launched new strikes against Iran",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T18:48:46-05:00"
-   },
-   {
-    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T23:42:46+00:00"
-   },
-   {
-    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T22:20:53+00:00"
-   },
-   {
-    "title": "Truck explosion in New York City injures eight people",
-    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T20:38:39+00:00"
-   },
-   {
-    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T18:18:02+00:00"
-   },
-   {
-    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T17:37:50+00:00"
-   },
-   {
-    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-    "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T12:24:12-05:00"
-   },
-   {
-    "title": "Inside Havana shipyard targeted by US strikes",
-    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T17:12:38+00:00"
-   },
-   {
-    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T15:21:46+00:00"
-   },
-   {
-    "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-    "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T09:44:40-05:00"
-   }
-  ],
-  "Markets & Money": [
-   {
-    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year\u2019s Day holiday.",
-    "image": "https://images.mktw.net/im-46905603",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-02T02:26:00+00:00"
-   },
-   {
-    "title": "Trump says the U.S. has launched airstrikes against Iran",
-    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2027-01-02T01:47:44+00:00"
-   },
-   {
-    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-    "summary": "\u201cAfter we married, we both started saving for retirement.\u201d",
-    "image": "https://images.mktw.net/im-73359758",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T20:30:00+00:00"
-   },
-   {
-    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
-    "image": "https://images.mktw.net/im-09217129",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T18:04:00+00:00"
-   },
-   {
-    "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-    "image": "https://images.mktw.net/im-88187690",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T18:00:00+00:00"
-   },
-   {
-    "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "summary": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T17:45:00+00:00"
-   },
-   {
-    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2027-01-01T17:22:10+00:00"
-   },
-   {
-    "title": "\u2018I don\u2019t want to blow this opportunity\u2019: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "summary": "\u201cThis is a luxury problem, I know.\u201d",
-    "image": "https://images.mktw.net/im-75736016",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T17:22:00+00:00"
-   },
-   {
-    "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-    "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-    "image": "https://images.mktw.net/im-13795157",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T17:15:00+00:00"
-   },
-   {
-    "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "image": "https://images.mktw.net/im-88436405",
-    "source": "MarketWatch",
-    "category": "Markets & Money",
-    "published": "2027-01-01T17:00:00+00:00"
-   },
-   {
-    "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
-    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-    "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2027-01-01T05:01:01+00:00"
-   },
-   {
-    "title": "Trump hikes Canada auto tariffs to 35%",
-    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2026-12-31T23:22:08+00:00"
    }
   ]
  },
