@@ -1,21 +1,30 @@
 {
- "generated_at": "2027-01-01T18:07:59.898668+00:00",
+ "generated_at": "2027-01-02T00:06:34.617941+00:00",
  "boards": {
   "Markets & Money": [
    {
-    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
-    "image": "https://images.mktw.net/im-09217129",
-    "source": "MarketWatch",
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "summary": "",
+    "image": "",
+    "source": "CNBC",
     "category": "Markets & Money",
-    "published": "2027-01-01T18:04:00+00:00"
+    "published": "2027-01-02T00:06:15+00:00"
    },
    {
     "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
     "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
     "summary": "\u201cAfter we married, we both started saving for retirement.\u201d",
     "image": "https://images.mktw.net/im-73359758",
+    "source": "MarketWatch",
+    "category": "Markets & Money",
+    "published": "2027-01-01T20:30:00+00:00"
+   },
+   {
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+    "image": "https://images.mktw.net/im-09217129",
     "source": "MarketWatch",
     "category": "Markets & Money",
     "published": "2027-01-01T18:04:00+00:00"
@@ -84,15 +93,6 @@
     "published": "2027-01-01T16:01:00+00:00"
    },
    {
-    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-    "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-    "image": "",
-    "source": "CNBC",
-    "category": "Markets & Money",
-    "published": "2027-01-01T08:05:30+00:00"
-   },
-   {
     "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
     "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
     "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
@@ -113,6 +113,51 @@
   ],
   "Top News": [
    {
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "image": "",
+    "source": "NPR",
+    "category": "Top News",
+    "published": "2027-01-01T18:48:46-05:00"
+   },
+   {
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T23:42:46+00:00"
+   },
+   {
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T22:20:53+00:00"
+   },
+   {
+    "title": "Truck explosion in New York City injures eight people",
+    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T20:38:39+00:00"
+   },
+   {
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+    "source": "BBC World",
+    "category": "Top News",
+    "published": "2027-01-01T18:18:02+00:00"
+   },
+   {
     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
     "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -131,13 +176,13 @@
     "published": "2027-01-01T12:24:12-05:00"
    },
    {
-    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
     "source": "BBC World",
     "category": "Top News",
-    "published": "2027-01-01T16:22:45+00:00"
+    "published": "2027-01-01T17:12:38+00:00"
    },
    {
     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -174,54 +219,27 @@
     "source": "NPR",
     "category": "Top News",
     "published": "2027-01-01T06:50:49-05:00"
-   },
-   {
-    "title": "In pictures: World rings in new year with spectacular celebrations",
-    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T11:47:07+00:00"
-   },
-   {
-    "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
-    "source": "BBC World",
-    "category": "Top News",
-    "published": "2027-01-01T10:41:37+00:00"
-   },
-   {
-    "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-    "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T04:17:40-05:00"
-   },
-   {
-    "title": "New year, new chapter",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-    "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T04:17:05-05:00"
-   },
-   {
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-    "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
-    "image": "",
-    "source": "NPR",
-    "category": "Top News",
-    "published": "2027-01-01T04:03:42-05:00"
    }
   ],
   "AI & Tech": [
+   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2027-01-01T16:08:31-05:00"
+   },
+   {
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has\u2026",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "source": "The Verge",
+    "category": "AI & Tech",
+    "published": "2027-01-01T13:03:32-05:00"
+   },
    {
     "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -308,24 +326,6 @@
     "link": "https://www.wired.com/story/canon-promo-code/",
     "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
     "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "Columbia Promo Codes: 15% Off | January 2027",
-    "link": "https://www.wired.com/story/columbia-promo-code/",
-    "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-    "source": "WIRED",
-    "category": "AI & Tech",
-    "published": "2027-01-01T06:00:00+00:00"
-   },
-   {
-    "title": "Peacock Promo Codes: 40% Off January 2027",
-    "link": "https://www.wired.com/story/peacock-promo-code/",
-    "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
-    "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
     "source": "WIRED",
     "category": "AI & Tech",
     "published": "2027-01-01T06:00:00+00:00"
